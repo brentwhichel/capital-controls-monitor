@@ -4859,14 +4859,14 @@
   "intl-lebanon-withdrawal-limits-2026-11": {
    "id": "intl-lebanon-withdrawal-limits-2026-11",
    "section": "international",
-   "headline": "Lebanon raises monthly withdrawal limits on dollar deposits frozen since 2019 from Dec 1, and talks with the IMF on a law to repay deposits make some progress",
-   "date": "2026-11-13",
+   "headline": "Lebanon's higher monthly withdrawal limits on dollar deposits frozen since 2019 take effect Dec 1, while work on a law to repay deposits continues",
+   "date": "2026-12-01",
    "org": "Banque du Liban (Lebanon's central bank)",
-   "what_changed": "After an IMF staff visit to Beirut on Nov 10-13, 2026, the IMF said there was progress in clarifying the approaches under consideration, but that more work is needed to agree on a bank-restructuring strategy, including criteria to maximize deposit repayments and a draft deposit-recovery law, now before Parliament, that respects the order in which losses are absorbed. Finance Minister Yassine Jaber said a small committee of the government, the central bank and the IMF will try to finish the law's wording before the end of the year, aiming for a law ready to apply before March 2027 and an IMF program in the first quarter of 2027. Separately, from Dec 1 the central bank's Nov 3 circulars raise the monthly amounts depositors can draw from frozen dollar accounts.",
+   "what_changed": "Update, Dec 1: The higher monthly limits set by Banque du Liban's Intermediate Circulars 780 and 781 apply from Dec 1, 2026: eligible depositors can draw up to $1,200 a month under Basic Circular 158 (from $1,000) and $600 under Basic Circular 166 (from $500). The extra amounts are paid through card payments at points of sale, so the cash portions stay at $800 and $400, Libnanews reported in an article updated Nov 30. The limits run until June 30, 2027 unless changed. Earlier: After an IMF staff visit to Beirut on Nov 10-13, 2026, the IMF said there was progress in clarifying the approaches under consideration, but that more work is needed to agree on a bank-restructuring strategy, including criteria to maximize deposit repayments and a draft deposit-recovery law, now before Parliament, that respects the order in which losses are absorbed. Finance Minister Yassine Jaber said a small committee of the government, the central bank and the IMF will try to finish the law's wording before the end of the year, aiming for a law ready to apply before March 2027 and an IMF program in the first quarter of 2027. Separately, from Dec 1 the central bank's Nov 3 circulars raise the monthly amounts depositors can draw from frozen dollar accounts.",
    "summary": "Lebanese banks have limited depositors' access to their dollar savings since the 2019 financial collapse. On Nov 3, 2026, Banque du Liban issued Intermediate Circulars 780 and 781, raising the monthly amounts eligible depositors can draw from frozen dollar accounts to $1,200 from $1,000 under Basic Circular 158, and to $600 from $500 under Basic Circular 166; the cash portions stay at $800 and $400, and the increases apply only to card payments at points of sale. The changes take effect Dec 1, 2026 and run until June 30, 2027 unless modified or renewed, and amounts paid will be deducted from any future repayment under the deposit law. Jaber said that around 90% of depositors could get their money in cash or 'fresh' dollars in a first phase, with remaining deposits handled through central-bank bonds paid in later stages; he said details are still being worked out. According to a Lebanese news analysis, the circulars have cost the central bank about $6.1 billion since they began.",
    "control_type": "Prohibition",
    "affected": "Sector or group",
-   "stage": "Adopted",
+   "stage": "In effect",
    "tier": 3,
    "signal_numbers": [
     13
@@ -4877,8 +4877,8 @@
    "why_it_might_not": "It loosens existing limits rather than adding new ones, and it stems from Lebanon's own 2019 banking collapse and frozen dollar deposits, conditions that don't exist in the U.S.",
    "us_link": "No direct link. U.S. deposits are insured up to $250,000 per depositor at each insured bank, and no U.S. withdrawal limits are in place or proposed.",
    "next_milestone": {
-    "what": "Higher withdrawal limits take effect (they run until June 30, 2027 unless changed); a government, central bank and IMF committee aims to finish the deposit-repayment law's wording by the end of 2026",
-    "date": "2026-12-01"
+    "what": "Government, central bank and IMF committee aims to finish the deposit-repayment law's wording by the end of 2026 (stated target); the higher limits run until June 30, 2027 unless changed",
+    "date": "2026-12-31"
    },
    "sources": [
     {
@@ -4894,6 +4894,13 @@
      "publisher": "Banque du Liban",
      "date": "2026-11-03",
      "primary": true
+    },
+    {
+     "title": "Retraits bancaires : la hausse passe par la carte (Bank withdrawals: the increase goes through the card; in French)",
+     "url": "https://libnanews.com/retraits-bancaires-la-hausse-passe-par-la-carte/",
+     "publisher": "Libnanews",
+     "date": "2026-11-30",
+     "primary": false
     },
     {
      "title": "Intermediate Circular 781",
@@ -4943,9 +4950,9 @@
     "source_url": ""
    },
    "first_seen": "2026-11-10",
-   "updated_on": "2026-11-14",
-   "last_change": "2026-11-13",
-   "status": "ADVANCED",
+   "updated_on": "2026-12-01",
+   "last_change": "2026-12-01",
+   "status": "EASED",
    "open": true,
    "status_history": [
     {
@@ -4957,9 +4964,14 @@
      "date": "2026-11-14",
      "status": "ADVANCED",
      "stage": "Adopted"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "EASED",
+     "stage": "In effect"
     }
    ],
-   "plain": "Lebanon, in the Middle East, has limited bank withdrawals since 2019. From Dec 1, savers can use up to $1,200 a month, with the extra for cards only. Talks on a law to repay savings moved forward."
+   "plain": "Lebanon, in the Middle East, has limited bank withdrawals since 2019. Since Dec 1, savers can use up to $1,200 a month, with the extra for card payments only."
   },
   "us-sofi-consumer-tokenized-deposit": {
    "id": "us-sofi-consumer-tokenized-deposit",
@@ -5467,12 +5479,12 @@
   },
   "intl-russia-retail-crypto-caps-2026-11": {
    "section": "international",
-   "headline": "Russia's cap on ordinary investors' purchases of bitcoin, ether and USDT, 300,000 rubles a year per firm, takes effect Nov 17",
-   "date": "2026-11-17",
+   "headline": "Russia's regulated crypto trading opens on the Moscow and SPB exchanges on Dec 1, with ordinary investors capped at 300,000 rubles a year per firm",
+   "date": "2026-12-01",
    "org": "Bank of Russia",
-   "what_changed": "A Bank of Russia ordinance published Nov 6, 2026 took effect Nov 17. It lists bitcoin, ether and the dollar stablecoin USDT as the crypto assets non-qualified (ordinary) investors may buy through brokers, trust managers or crypto exchange offices, on exchanges or over the counter, and caps their purchases through any one intermediary at 300,000 rubles (about $3,700) a year. Qualified investors face no cap, and every investor must first pass a test and acknowledge the risks. A separate ordinance letting exchanges run organized crypto trading took effect Nov 22, but each exchange must first get the central bank's approval of its trading rules, and we found no announcement that any has; Moscow Exchange plans a pilot from Dec 1.",
+   "what_changed": "Update, Dec 1: The Moscow Exchange and the SPB Exchange began trading bitcoin, ether and USDT against the ruble on Dec 1, Interfax reported, under the cap that took effect Nov 17: ordinary (non-qualified) investors may buy up to 300,000 rubles (about $3,700) a year through any one intermediary after passing a test, while qualified investors have no cap. Exporters and importers may use crypto for international payments without limit. Several brokers said they would not offer access on day one, and Sber said it would open access gradually from Dec 1. The same day, a separate Bank of Russia ban on crypto purchases by non-residents from 'unfriendly' countries, including the U.S., took effect (tracked separately). Earlier: A Bank of Russia ordinance published Nov 6, 2026 took effect Nov 17. It lists bitcoin, ether and the dollar stablecoin USDT as the crypto assets non-qualified (ordinary) investors may buy through brokers, trust managers or crypto exchange offices, on exchanges or over the counter, and caps their purchases through any one intermediary at 300,000 rubles (about $3,700) a year. Qualified investors face no cap, and every investor must first pass a test and acknowledge the risks. A separate ordinance letting exchanges run organized crypto trading took effect Nov 22, but each exchange must first get the central bank's approval of its trading rules, and we found no announcement that any has; Moscow Exchange plans a pilot from Dec 1.",
    "summary": "The rules build on a law signed Aug 4, 2026 that set up a regulated crypto market under central bank oversight. As of Nov 18, the central bank's register listed 30 licensed crypto exchange operators, up from 4 on Oct 6, including Sberbank and VTB, Russia's largest lenders. Moscow Exchange's Dec 1 pilot is to clear through its National Clearing Centre; both have been under U.S. sanctions since 2024. Cointelegraph, citing the Bank of Russia, reported that transfers from regulated accounts to personal (self-custody) wallets are already banned, that peer-to-peer crypto trading will be banned from July 1, 2027, and that paying for goods with crypto remains banned. Russia also runs a digital ruble with a monthly top-up cap (tracked). SPB Exchange has sent its trading and clearing rules to the Bank of Russia for approval and is running test trades, and the central bank expects actual trading to begin after Dec 1, bne IntelliNews reported on Nov 22, citing Russian media.",
-   "plain": "Starting Nov 17, people in Russia can buy bitcoin and two other digital coins from licensed firms. Buyers who are not pros can spend up to 300,000 rubles (about $3,700) a year at each firm.",
+   "plain": "Russia opened crypto trading on its main stock exchanges on Dec 1. Regular buyers can spend up to 300,000 rubles (about $3,700) a year at each firm.",
    "control_type": "Prohibition",
    "affected": "Sector or group",
    "stage": "In effect",
@@ -5486,10 +5498,17 @@
    "why_it_might_not": "It mainly opens a legal route for Russians to buy crypto, and qualified investors face no cap. It doesn't affect Americans.",
    "us_link": "No direct link. U.S. rules set no cap on how much crypto Americans may buy, and FinCEN withdrew its proposed reporting rule for transfers to personal crypto wallets on Oct 5, 2026 (tracked).",
    "next_milestone": {
-    "what": "Moscow Exchange plans to start pilot trading in bitcoin, ether and USDT",
-    "date": "2026-12-01"
+    "what": "Peer-to-peer crypto trading ban takes effect, per the Bank of Russia (as reported); the non-resident purchase ban ends May 31, 2027 unless extended",
+    "date": "2027-07-01"
    },
    "sources": [
+    {
+     "title": "Moscow, St. Petersburg exchanges launch cryptocurrency trading",
+     "url": "https://interfax.com/newsroom/top-stories/120087/",
+     "publisher": "Interfax",
+     "date": "2026-12-01",
+     "primary": false
+    },
     {
      "title": "Russia permits exchange crypto trading from November 22 as digital ruble expands in 2027",
      "url": "https://finance.yahoo.com/markets/crypto/articles/russia-permits-exchange-crypto-trading-193624058.html",
@@ -5560,8 +5579,8 @@
     "source_url": ""
    },
    "first_seen": "2026-11-13",
-   "updated_on": "2026-11-23",
-   "last_change": "2026-11-17",
+   "updated_on": "2026-12-01",
+   "last_change": "2026-12-01",
    "status": "ADVANCED",
    "status_history": [
     {
@@ -5571,6 +5590,11 @@
     },
     {
      "date": "2026-11-17",
+     "status": "ADVANCED",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-01",
      "status": "ADVANCED",
      "stage": "In effect"
     }
@@ -6216,15 +6240,15 @@
   "intl-china-ndrc-outbound-investment-2026-12": {
    "id": "intl-china-ndrc-outbound-investment-2026-12",
    "section": "international",
-   "headline": "China's revised outbound investment rules, effective Dec 1, cover individuals for the first time and widen reporting on money invested abroad",
-   "date": "2026-10-22",
+   "headline": "China's revised outbound investment rules take effect Dec 1, covering individuals for the first time and widening reporting on money invested abroad",
+   "date": "2026-12-01",
    "org": "National Development and Reform Commission (China's top economic planner)",
-   "what_changed": "Newly added to this tracker. On Oct 22, 2026, China's National Development and Reform Commission released revised Measures for the Administration of Outbound Investment, which take effect Dec 1, 2026 and replace the 2017 rules for enterprises. For the first time they expressly include resident individuals as outbound investors: individuals file with the provincial planning office where they are registered or live, and sensitive investments need national approval.",
+   "what_changed": "Update, Dec 1: The revised Measures for the Administration of Outbound Investment (NDRC Order No. 49) took effect on Dec 1, 2026 as scheduled, replacing the 2017 rules for enterprises; law-firm summaries from Reed Smith and Herbert Smith Freehills Kramer confirm the date and the new coverage of resident individuals. We found no published implementing rules yet on how individuals will make such investments, including foreign-exchange rules. Earlier: Newly added to this tracker. On Oct 22, 2026, China's National Development and Reform Commission released revised Measures for the Administration of Outbound Investment, which take effect Dec 1, 2026 and replace the 2017 rules for enterprises. For the first time they expressly include resident individuals as outbound investors: individuals file with the provincial planning office where they are registered or live, and sensitive investments need national approval.",
    "summary": "According to a CMS law-firm review, the approval and filing system stays largely the same, but reporting widens: a report 10 working days before major preliminary steps on projects of $100 million or more or with diplomatic implications; reports on any reinvestment through controlled offshore companies, whatever the size; completion and exit reports within 10 working days; immediate reports of major adverse events; and an annual report by June 30. Investing without a required approval or filing can bring fines of 0.1% to 0.5% of the amount, rising to 0.5% to 1% plus an order to sell if not corrected, and bans on outbound investment of one to three years. Investments through QDII funds, Stock Connect or the Wealth Management Connect are generally exempt unless they bring control or stakes of 10% or more. Rules on how individuals will actually make such investments, including foreign-exchange rules, haven't been published yet.",
-   "plain": "From Dec 1, people in China, not just firms, must file with the state or get its OK before they invest in firms abroad. The rule does not apply to Americans.",
+   "plain": "Since Dec 1, people in China, not just firms, must file with the state or get its OK before they invest in firms abroad. The rule does not apply to Americans.",
    "control_type": "Permission",
    "affected": "Sector or group",
-   "stage": "Adopted",
+   "stage": "In effect",
    "tier": 1,
    "signal_numbers": [
     3
@@ -6235,8 +6259,8 @@
    "why_it_matters": "It extends government sign-off and reporting to individuals' investments abroad in the world's second-largest economy, a clear example of tighter controls on money leaving a country.",
    "why_it_might_not": "China has long controlled money leaving the country, so this formalizes and extends existing rules; portfolio channels such as Stock Connect are generally exempt, and the details for individuals aren't out yet. It doesn't apply to Americans.",
    "next_milestone": {
-    "what": "Revised rules take effect; implementing rules for individuals and foreign-exchange rules still to come",
-    "date": "2026-12-01"
+    "what": "Implementing rules for individuals and any foreign-exchange rules (no date set)",
+    "date": null
    },
    "sources": [
     {
@@ -6252,17 +6276,29 @@
      "publisher": "CMS",
      "date": "2026-11-02",
      "primary": false
+    },
+    {
+     "title": "China's NDRC issues new Measures for the Administration of Outbound Investment",
+     "url": "https://www.reedsmith.com/articles/china-s-ndrc-issues-new-measures-for-the-administration-of-outbound-investment/",
+     "publisher": "Reed Smith",
+     "date": null,
+     "primary": false
     }
    ],
    "first_seen": "2026-11-16",
-   "updated_on": "2026-11-16",
-   "last_change": "2026-10-22",
-   "status": "NEW",
+   "updated_on": "2026-12-01",
+   "last_change": "2026-12-01",
+   "status": "ADVANCED",
    "status_history": [
     {
      "date": "2026-11-16",
      "status": "NEW",
      "stage": "Adopted"
+    },
+    {
+     "date": "2026-12-01",
+     "status": "ADVANCED",
+     "stage": "In effect"
     }
    ],
    "open": true
@@ -8350,6 +8386,72 @@
      "stage": "In effect"
     }
    ]
+  },
+  "intl-russia-nonresident-crypto-ban-2026-12": {
+   "id": "intl-russia-nonresident-crypto-ban-2026-12",
+   "section": "international",
+   "headline": "Russia bars people and companies from 'unfriendly' countries, including the U.S., from buying crypto through Russian firms from Dec 1 to May 31, 2027",
+   "date": "2026-11-30",
+   "org": "Bank of Russia",
+   "what_changed": "On Nov 30, 2026, the Bank of Russia announced that, from Dec 1, 2026 through May 31, 2027, non-residents from countries it calls 'unfriendly' (including the United States, the United Kingdom, EU member states and Ukraine) may not buy cryptocurrencies or foreign digital assets through Russian intermediaries or transfer digital rights abroad, including through accounts held abroad. It also suspended placing digital rights on information systems that operate under foreign law when the first buyers are from those countries. Foreigners from those countries who work in Russia may still buy crypto up to the amount of wages paid into their Russian bank accounts.",
+   "summary": "The ban started the same day Russia's regulated crypto market opened on the Moscow Exchange and SPB Exchange (tracked). The central bank's first deputy governor, Vladimir Chistyukhin, told the RBC news outlet the step was preemptive: a new instrument that isn't subject to Russia's existing limits would be used to move capital out of the country. Russia has limited what non-residents from 'unfriendly' countries can take out since 2022; in September 2026 the central bank extended its ban on such non-residents moving money abroad from Russian brokerage and trust accounts to April 2027, Russian media reported. The new rule extends those limits to crypto.",
+   "plain": "Russia now stops people from the U.S. and some other countries from buying digital coins through Russian firms until May 31, 2027. Russia says it wants to keep money from leaving the country.",
+   "control_type": "Prohibition",
+   "affected": "Sector or group",
+   "stage": "In effect",
+   "tier": 2,
+   "signal_numbers": [
+    12,
+    14
+   ],
+   "direction": "Toward controls",
+   "evidence": "Credible reporting",
+   "us_link": "It applies to Americans only inside Russia's market, where U.S. sanctions already limit most dealings. It is not a U.S. rule, and no U.S. rule limits Americans' crypto purchases.",
+   "why_it_matters": "It shows a government closing a new route for money to leave the country as soon as that route opens, by stretching its existing limits on moving money abroad to crypto.",
+   "why_it_might_not": "It extends Russia's wartime limits on foreigners from countries it considers hostile, it is temporary (six months), and few Americans can use Russian financial firms anyway because of sanctions.",
+   "next_milestone": {
+    "what": "The ban ends unless the Bank of Russia extends it",
+    "date": "2027-05-31"
+   },
+   "sources": [
+    {
+     "title": "Russian Central Bank Suspends Crypto Operations for 'Unfriendly' Foreigners",
+     "url": "https://www.themoscowtimes.com/2026/11/30/russian-central-bank-suspends-crypto-operations-for-unfriendly-foreigners-a812412",
+     "publisher": "The Moscow Times",
+     "date": "2026-11-30",
+     "primary": false
+    },
+    {
+     "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+     "url": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+     "publisher": "CoinDesk",
+     "date": "2026-12-01",
+     "primary": false
+    },
+    {
+     "title": "Bank of Russia extends restrictions on withdrawal of non-residents' funds to April 2027 (in Russian)",
+     "url": "https://finestia.ru/news/cb-rf-prodlil-ogranicheniya-na-vyvod-sredstv-nerezidentov-do-aprelya-2027-goda",
+     "publisher": "Finestia",
+     "date": "2026-09-24",
+     "primary": false
+    }
+   ],
+   "quote": {
+    "text": "",
+    "source_url": ""
+   },
+   "first_seen": "2026-12-01",
+   "updated_on": "2026-12-01",
+   "last_change": "2026-11-30",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-01",
+     "status": "NEW",
+     "stage": "In effect"
+    }
+   ]
   }
  },
  "levels": [
@@ -8460,55 +8562,55 @@
   {
    "date": "2026-11-30",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-01",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; today's new items are abroad: South Korea agreed to enlarge its stock-buying fund, and Delhi paused paying women's aid through digital rupee wallets after glitches.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review (the GENIUS Act takes effect Jan 18); FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closes for comment Dec 7; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed, while the MEXC transfer ban, effective Dec 10, names one foreign company, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails. Nothing new raises it: South Korea's and China's steps support stock buying rather than limiting sales or transfers; Delhi's digital-rupee wallet covers government aid, not people's own money, and is paused; no tracked bill on transfers abroad has had a hearing, markup or vote; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Expanded: at a Nov 30 emergency meeting, South Korea's financial industry agreed to enlarge the 10.76 trillion won stock-market stabilization fund (size not yet set) and began paying in pledged money, and China's lower 80% margin requirement for buying stocks with borrowed money took effect; neither limits selling or moving money. New: Mint reported Nov 28 that Delhi will pay its 2,500-rupee monthly aid for low-income women into fixed deposits until January 2027 after its central bank digital currency wallets reached only 53 women. Also updated: Iran's rial passed 3 million per dollar on the open market on Nov 29 (official rate about 1.96 million), and Paraguay expected to finish the list of Ueno Bank deposits to move to other banks on Nov 30, with the guarantee fund's final payouts due Dec 2. Also checked, as of about 6:20 AM CST: the White House regulatory office's Nov 30 list of rules under review shows the same Treasury, FinCEN and banking-agency entries; Treasury, OFAC, FinCEN, the Fed, the FDIC, the SEC, the CFTC, the CFPB and the White House posted nothing new on limits on money; the Fed's comment period on its GENIUS Act proposals closes today; the House hearing with the heads of the Fed's supervision arm, the OCC, the NCUA and the FDIC is Dec 1; and Glenn Beck's latest videos made no claims about limits on money.",
-  "flags_lede": "What's new or changed since the previous report on Nov 29, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; today's changes are abroad: Russia barred buyers from the U.S. and other 'unfriendly' countries from purchasing crypto through Russian firms as its regulated crypto market opened, China's rules requiring individuals to file or get approval before investing abroad took effect, and Lebanon's higher withdrawal limits on frozen deposits began.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review (the GENIUS Act takes effect Jan 18); FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closes for comment Dec 7; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed, while the MEXC transfer ban, effective Dec 10, names one foreign company, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails. Nothing new raises it: Russia's crypto purchase ban is a foreign measure aimed at named countries inside Russia's market; China's outbound rules and Lebanon's eased limits apply only there; the written testimony of the Fed, OCC, FDIC and NCUA heads for today's House hearing proposes no limits on deposits, withdrawals or transfers; no tracked bill on transfers abroad has had a hearing, markup or vote; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. New: on Nov 30 the Bank of Russia barred non-residents from 'unfriendly' countries, including the U.S., from buying crypto through Russian intermediaries or moving digital rights abroad from Dec 1 through May 31, 2027, saying crypto would otherwise be used to get around its limits on moving money out of Russia. Moved forward: Russia's regulated crypto trading opened on the Moscow and SPB exchanges on Dec 1 under its 300,000-ruble yearly cap for ordinary investors, and China's revised outbound investment rules, which cover individuals for the first time, took effect Dec 1. Eased: Lebanon's higher monthly withdrawal limits on frozen dollar deposits ($1,200 and $600) took effect Dec 1. Also checked, as of about 6:20 AM CST: the White House regulatory office's Dec 1 list of rules under review shows the same Treasury, FinCEN and banking-agency entries; Treasury, OFAC, FinCEN, the Fed, the FDIC, the SEC, the CFTC, the CFPB and the White House posted nothing new on limits on money; written testimony for today's House hearing with the heads of the Fed's supervision arm, the OCC, the NCUA and the FDIC covers supervision, capital, debanking and stablecoin rules, with nothing on limits on deposits or withdrawals; Treasury's Nov 30 notice of its routine five-year survey of U.S. holdings of foreign securities applies to large custodians and investors and limits nothing; India's central bank partly unwound its special dollar window for state oil refiners as the rupee recovered; and Glenn Beck's latest shows and videos made no claims about limits on money.",
+  "flags_lede": "What's new or changed since the previous report on Nov 30, 2026.",
   "flags": [
    {
-    "id": "intl-india-delhi-cbdc-welfare-wallet-2026-11",
+    "id": "intl-russia-nonresident-crypto-ban-2026-12",
     "movement": "NEW"
    },
    {
-    "id": "intl-asia-market-support-2026-11-06",
-    "movement": "EXPANDED"
+    "id": "intl-russia-retail-crypto-caps-2026-11",
+    "movement": "ADVANCED"
+   },
+   {
+    "id": "intl-china-ndrc-outbound-investment-2026-12",
+    "movement": "ADVANCED"
+   },
+   {
+    "id": "intl-lebanon-withdrawal-limits-2026-11",
+    "movement": "EASED"
    }
   ],
-  "sources_checked_through": "2026-11-30T06:20:00-06:00",
-  "refreshed_at": "2026-11-30T06:22:20-06:00",
+  "sources_checked_through": "2026-12-01T06:20:00-06:00",
+  "refreshed_at": "2026-12-01T06:23:34-06:00",
   "plain": {
-   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. The only new items today are in other countries.",
-   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Today's new items are about South Korea, China and India.",
+   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's changes are all in other countries.",
+   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Today's new items are about Russia, China and Lebanon.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or holds on accounts when a bank fails.",
     "A written rule that stops people or firms from putting money into other countries."
    ],
-   "changes_lede": "Two changes, both outside the U.S. South Korea will grow its stock-buying fund, and a city in India paused paying aid in digital money."
+   "changes_lede": "Four changes, all in other countries. Russia stopped Americans from buying digital coins there. China's rule on money sent abroad began. Lebanon let savers use more cash."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
-  {
-   "date": "2026-11-30",
-   "what": "Fed comment deadline on GENIUS Act issuer proposals (R-1899)",
-   "item_id": "genius-implementation-2026",
-   "url": "https://www.federalreserve.gov/apps/proposals/FR-2026-0033-01/details"
-  },
-  {
-   "date": "2026-11-30",
-   "what": "Former United Fidelity Bank branches open for normal business hours as First Citizens branches",
-   "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
-   "item_id": "fdic-united-fidelity-2026-11-27"
-  },
   {
    "date": "2026-12-01",
    "what": "China's revised outbound investment rules take effect, covering individuals for the first time",
@@ -8517,7 +8619,7 @@
   },
   {
    "date": "2026-12-01",
-   "what": "House Financial Services Committee hearing, 'Oversight of Prudential Regulators,' with Fed Vice Chair for Supervision Bowman, Comptroller Gould, NCUA Chairman Crews and FDIC Chairman Hill",
+   "what": "House Financial Services Committee hearing, 'Oversight of Prudential Regulators,' with Fed Vice Chair for Supervision Bowman, Comptroller Gould, NCUA Chairman Crews and FDIC Chairman Hill (written testimony posted Nov 30)",
    "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119615"
   },
   {
@@ -8528,9 +8630,9 @@
   },
   {
    "date": "2026-12-01",
-   "what": "Moscow Exchange plans to start crypto trading (reported plan)",
+   "what": "Moscow Exchange and SPB Exchange start crypto trading (bitcoin, ether, USDT); Russia's ban on crypto purchases by 'unfriendly' non-residents takes effect",
    "item_id": "intl-russia-retail-crypto-caps-2026-11",
-   "url": "https://bravenewcoin.com/insights/russia-crypto-rules-retail-bitcoin"
+   "url": "https://interfax.com/newsroom/top-stories/120087/"
   },
   {
    "date": "2026-12-02",
@@ -8722,6 +8824,12 @@
    "url": "https://en.infomaxai.com/news/articleView.html?idxno=149920"
   },
   {
+   "date": "2027-05-31",
+   "what": "Russia's ban on crypto purchases by non-residents from 'unfriendly' countries, including the U.S., ends unless extended",
+   "item_id": "intl-russia-nonresident-crypto-ban-2026-12",
+   "url": "https://www.themoscowtimes.com/2026/11/30/russian-central-bank-suspends-crypto-operations-for-unfriendly-foreigners-a812412"
+  },
+  {
    "date": "2027-06-30",
    "what": "Clearing House tokenized-deposit network targeted launch (first half 2027, per reporting)",
    "item_id": "us-tch-tokenized-deposit-network",
@@ -8775,190 +8883,190 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "The list was offline until 8:45 AM Eastern on Nov 30. Monday's issue includes the FDIC's extension of comments on its large-bank deposit insurance and provisional-hold proposal to Feb 3 (tracked); no FinCEN or OFAC rule on deposits, withdrawals or transfers.",
-   "last_success": "2026-11-30"
+   "note": "Lists for Dec 1-2 publication: an FDIC request for information on IT exams, a Fed change-in-control notice, SEC exchange filings and a Commerce ICTS determination; no FinCEN, OFAC or banking-agency rule on deposits, withdrawals or transfers.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Searches found no new FinCEN, OFAC or banking-agency rules on transfers or withdrawals.",
-   "last_success": "2026-11-30"
+   "note": "Nov 30 issue: the FDIC's comment extension to Feb 3 (tracked) and Treasury's notice of its routine survey of U.S. ownership of foreign securities as of Dec 31, 2026 (large custodians and investors report; it limits nothing). No new FinCEN or OFAC rules.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Checked",
-   "note": "The Nov 30 list shows the same Treasury, FinCEN and banking-agency entries: FinCEN's AML/CFT and stablecoin AML final rules, the OCC, FDIC and NCUA AML/CFT final rules, the FDIC's GENIUS Act rule, the IRS crypto-reporting (CARF) proposal and the Labor Department's 401(k) rule; other financial entries (SEC crypto broker-dealer and short-sale reporting rules, CFPB data-rights reconsideration) don't limit moving money.",
-   "last_success": "2026-11-30"
+   "note": "The Dec 1 list shows the same Treasury, FinCEN and banking-agency entries: FinCEN's AML/CFT and stablecoin-issuer AML/sanctions final rules, the OCC, FDIC and NCUA AML/CFT final rules, the FDIC GENIUS Act final rule, the IRS CARF proposal and the Labor Department's 401(k) investment-choice final rule (all tracked).",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "The 2026 agenda is still current; nothing new beyond the entries already tracked.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
-   "note": "Home page only. The Fed's GENIUS Act proposals take comments until today, Nov 30; Treasury's outbound-investment docket closes Dec 7; FinCEN's customer due diligence docket stays open until Jan 19, 2027; the FDIC's large-bank proposal runs to Feb 3, 2027.",
-   "last_success": "2026-11-30"
+   "note": "Home page only. Treasury's outbound-investment docket closes Dec 7; FinCEN's customer due diligence docket closes Jan 19; the FDIC deposit insurance proposal closes Feb 3.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Nothing after the Nov 23 Iran shadow-banking actions (named parties).",
-   "last_success": "2026-11-30"
+   "note": "Nothing after the Nov 20-23 Iran actions (named parties). The Secretary's Nov 30 social-media remarks on Iran's currency are tracked under Iran.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "Page unchanged: the COINS Act proposal takes comments until Dec 7; no extension found.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
    "note": "Nothing after the Nov 23 Iran-related designations (named parties).",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
    "note": "Nothing after the Nov 24 filing-relief order; filing deadlines stay delayed to Dec 30.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "Landing page only; nothing new on limits on money.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "No new remarks on stablecoins, payments or capital flows.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
    "note": "Nothing after the Nov 24 discount-rate minutes.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
-   "note": "Nothing after Vice Chair for Supervision Bowman's Nov 25 video remarks; she testifies to the House Financial Services Committee on Dec 1.",
-   "last_success": "2026-11-30"
+   "note": "Vice Chair for Supervision Bowman's Dec 1 written testimony covers stress tests, the SVB review, supervisory restructuring, GENIUS Act proposals and Basel capital rules; nothing on limits on deposits or withdrawals.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "The November 2026 report (posted Nov 13) is tracked; nothing newer.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
    "status": "Checked",
    "note": "No new release since Nov 27 (tracked); next release Dec 3.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Nothing after the Nov 27 releases on United Fidelity Bank, IT examinations and October enforcement actions.",
-   "last_success": "2026-11-30"
+   "note": "Only a Nov 30 CRA exam schedule after the Nov 27 United Fidelity releases. Chairman Hill's Dec 1 written testimony covers supervision reform, capital, mergers and GENIUS Act resolution of uninsured stablecoin issuers; nothing on deposit holds or withdrawal limits.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
    "note": "No failure after United Fidelity Bank (Nov 27), the seventh of 2026.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
    "note": "Nothing after FIL-73-2026 (Nov 27) on IT examinations; nothing on deposits or withdrawals.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Partial",
-   "note": "The home page loaded but lists no new news; searches found nothing new.",
-   "last_success": "2026-11-30"
+   "note": "Home page and bulletins feed loaded; no new news on limits on money. Comptroller Gould's Dec 1 written testimony urges Congress to pass the FIRM Act to bar reputation-risk debanking (tracked under Good news).",
+   "last_success": "2026-12-01"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Nothing after the Nov 25 notice of a Dec 3 investor advisory committee meeting.",
-   "last_success": "2026-11-30"
+   "note": "Nothing after the Nov 20 Consolidated Audit Trail proposal (tracked).",
+   "last_success": "2026-12-01"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
    "note": "Only Nov 24-25 anti-scam and threshold notices; nothing on limits on money.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "Nothing after the Nov 23 crypto-collateral advisory and event-contract reporting rule.",
-   "last_success": "2026-11-30"
+   "note": "Nothing after the Nov 23 event-contract reporting rule; a December roundtable on 24/7 trading is scheduled.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Nothing after the Nov 25 Thanksgiving proclamation. No action on limits on money.",
-   "last_success": "2026-11-30"
+   "note": "Nothing after the Nov 30 Thanksgiving proclamation and Nov 25 memorandum on capital sentences. No action on limits on money.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "Congress returns this week; searches found no new action on tracked bills. The Dec 11 funding deadline remains.",
-   "last_success": "2026-11-30"
+   "note": "Searches found no new action on tracked bills. The Dec 11 funding deadline remains.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
-   "note": "The Dec 1 prudential-regulators hearing (Bowman, Gould, Crews, Hill) and the Dec 2 full-committee hearing are still set; written testimony not yet posted; no markups.",
-   "last_success": "2026-11-30"
+   "note": "Written testimony for the Dec 1 prudential-regulators hearing (Bowman, Gould, Crews, Hill) was posted Nov 30 and proposes no limits on money; the Dec 2 full-committee hearing on the future of financial services is still set; no markup scheduled.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Checked",
-   "note": "No new hearings beyond the Dec 3 export-controls hearing; a Nov 25 minority letter to the SEC on crypto and tokenized securities doesn't concern limits on money.",
-   "last_success": "2026-11-30"
+   "note": "A Dec 1 executive session on nominations and the Dec 3 export-controls hearing; nothing on limits on money.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Checked",
-   "note": "Newest reports (through Nov 23) cover Medicare, retirement plans and AI; nothing on payments or bank access.",
-   "last_success": "2026-11-30"
+   "note": "Nov 30 reports cover the Energy Department workforce, TRICARE, HUD and Defense fraud risks; nothing on payments or bank access.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "CRS reports",
@@ -8972,175 +9080,175 @@
    "url": "https://legiscan.com/",
    "status": "Partial",
    "note": "Home page only; searches found only the tracked Texas prefiled bills.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
-   "note": "IMF news loaded (Nov 24-27: Türkiye, Australia, Bolivia, Guinea, Ecuador); the eLibrary didn't load. Nothing new on capital flow measures.",
-   "last_success": "2026-11-30"
+   "note": "IMF news loaded (Nov 24-30: Angola, Türkiye, Australia, Bolivia, Guinea); the eLibrary didn't load. Nothing new on capital flow measures.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Checked",
-   "note": "Nov 26-27 items: a working paper on cross-border bank lending and a paper on big tech in open finance; nothing on payment limits.",
-   "last_success": "2026-11-30"
+   "note": "Nov 26-30 items: working papers on Chinese shocks and inflation and on cross-border bank lending, and a paper on big tech in open finance; nothing on payment limits.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
-   "note": "Nothing after the 2026 G-SIB list and its 2027 priorities.",
-   "last_success": "2026-11-30"
+   "note": "Only a Nov 30 report on OTC derivatives reforms since the G-SIB list; nothing on payment limits.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Checked",
    "note": "No new statements on payment rules since the October plenary.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Checked",
    "note": "No trilogue deal yet; the page highlights the merchant call for the digital euro pilot. The holding cap is still undecided.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Checked",
    "note": "No decision yet; the page still describes the design phase.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "Nothing on payment limits; no new action on Bill S-8.",
-   "last_success": "2026-11-30"
+   "note": "Only Nov 25 repo-market items; nothing on payment limits and no new action on Bill S-8.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Checked",
    "note": "Nothing new; its Dec 3 industry day is still scheduled.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Checked",
    "note": "Still last updated May 2026.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
-   "status": "Checked",
-   "note": "No new papers on capital controls or payment limits.",
-   "last_success": "2026-11-30"
+   "status": "Partial",
+   "note": "The papers page loaded without a list; searches found no new papers on capital controls or payment limits.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Latest posts (Nov 25 monetary essay, a policing post) don't concern financial privacy or limits on money.",
-   "last_success": "2026-11-30"
+   "note": "Latest posts (Nov 25) include an essay on the Right to Financial Privacy Act and a monetary essay; no new proposals on limits on money.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Checked",
    "note": "Nothing after the Nov 25 paper on Treasury market resilience.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Partial",
-   "note": "Home page loaded without dated items; searches found nothing on capital controls.",
-   "last_success": "2026-11-30"
+   "note": "Home page loaded; latest items (to Nov 23) cover tariffs and China's taxes. Nothing on capital controls.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Checked",
    "note": "Nothing relevant; latest is a Nov 23 post on Nvidia and Congress.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "Nothing on capital controls.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Nothing after Nov 23.",
-   "last_success": "2026-11-30"
+   "note": "Nov 30 comment letters on impersonation scams; nothing on limits on money.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
    "note": "No posts after Nov 6.",
-   "last_success": "2026-11-30"
+   "last_success": "2026-12-01"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Partial",
-   "note": "Home page only; no relevant law-firm alerts beyond those tracked. A Nov 29 crypto-law roundup covers SEC and CFTC staff relief and Binance-hack forfeitures, not limits on users.",
-   "last_success": "2026-11-30"
+   "note": "Home page only; no relevant law-firm alerts beyond those tracked.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Checked",
-   "note": "The latest videos (Nov 22-29) cover politics, religion, culture and recent tech outages; none claims new limits on money. The tracked 'Capital Controls' special is still his main video on the subject.",
-   "last_success": "2026-11-30"
+   "note": "The latest videos (Nov 23-30) cover politics, religion and culture; none claims new limits on money. The tracked 'Capital Controls' special stays rated.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "glennbeck.com",
    "url": null,
    "status": "Partial",
-   "note": "Blocked as usual; search found no new show segments on limits on money.",
-   "last_success": "2026-11-30"
+   "note": "Blocked as usual; Nov 30 show summaries on radio-station sites cover socialism and housing, with no claims about limits on money.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "IRS remittance tax guidance",
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Checked",
-   "note": "No final regulations; the April proposal is still the latest. IRS news through Nov 24 has nothing on remittances.",
-   "last_success": "2026-11-30"
+   "note": "No final regulations; IRS news through Nov 30 (tax security week) has nothing on remittances.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "No new claims from widely followed commentators that U.S. capital controls are coming; 'financial repression' episodes found are older or general explainers.",
-   "last_success": "2026-11-30"
+   "note": "No new claims from widely followed commentators that U.S. capital controls are coming; a Nov 30 Dow Jones Risk Journal column on outbound investment rules is analysis, not a new proposal.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals. Former United Fidelity branches open as First Citizens on Nov 30; money fund assets were flat at $7.98 trillion; Binance's withdrawals stayed open.",
-   "last_success": "2026-11-30"
+   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals. Paraguay's Ueno Bank deposit transfers and fund redemptions (capped at 30 million guaranies a week) were expected to start this week; no confirmation yet.",
+   "last_success": "2026-12-01"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "South Korea agreed to enlarge its stock-market fund and China's margin cut took effect (Asia item updated); Delhi paused CBDC wallet payments of women's aid (new item); Iran's rial passed 3 million per dollar (item updated); Paraguay's Ueno transfers start this week (item updated). Türkiye's central bank suspended one-week repo auctions on Nov 26 to support the lira, a monetary step, not a capital control.",
-   "last_success": "2026-11-30"
+   "note": "Russia barred 'unfriendly' non-residents from buying crypto (new item) as its crypto market opened; China's outbound rules and Lebanon's higher withdrawal limits took effect; India partly unwound its dollar window for state oil refiners; Vietnam's amended central-bank law restating its ban on using foreign currency in domestic payments took effect Dec 1 (long-standing policy).",
+   "last_success": "2026-12-01"
   }
  ],
  "raise_level_triggers": [
