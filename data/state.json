@@ -3877,7 +3877,7 @@
    "why_it_might_not": "Falling prices don't limit anyone's access to their money. Markets stayed open, and money market fund assets held steady through Nov 24.",
    "next_milestone": {
     "what": "Next money market fund data (regular Thursday release) and weekly Fed balance sheet",
-    "date": "2026-12-03"
+    "date": "2026-12-10"
    },
    "sources": [
     {
@@ -4069,7 +4069,7 @@
      "stage": "In effect"
     }
    ],
-   "updated_on": "2026-11-29",
+   "updated_on": "2026-12-04",
    "plain": "Stock prices fell hard this month, then had their best week since April 2025. Markets stayed open, and we found no U.S. bank or fund that limited withdrawals."
   },
   "dol-1210-AC38-401k-alternatives": {
@@ -4577,10 +4577,10 @@
   "paraguay-ueno-bank-resolution-2026-11": {
    "id": "paraguay-ueno-bank-resolution-2026-11",
    "section": "banking_stress",
-   "headline": "Paraguay's central bank plans to start moving failed Ueno Bank's frozen deposits to other banks the week of Nov 30, which it says could cover more than 99% of depositors, and to start paying out Ueno's money funds",
-   "date": "2026-11-26",
+   "headline": "Paraguay moves failed Ueno Bank deposits of up to 250 million guaraníes (about $40,000) per person to other banks on Dec 4 and opens a tender to raise the cap to about $790,000",
+   "date": "2026-12-03",
    "org": "Banco Central del Paraguay (Paraguay's central bank) and its banking and securities supervisors",
-   "what_changed": "Update, Nov 29-30: Paraguayan media reported that the central bank's exclusion balance, which decides which deposits move to other banks, was due Monday, Nov 30, with transfers through a competitive tender expected that week; about 1,100 depositors, including small and mid-sized businesses, could get access to balances of up to 5 billion guaraníes each at their new bank, while about 160 large depositors, mostly public institutions, wait for a later stage. ABC Color reported that the deadline for the guarantee fund to pay the rest of its coverage (35 more monthly minimum wages) was extended to Wednesday, Dec 2. The central bank called the dates expectations, not fixed deadlines. Earlier: On Nov 26, 2026, Paraguay's central bank (BCP) said it plans to start moving Ueno's remaining deposits to other banks the week of Nov 30: banks and finance companies that take lots of Ueno's sound assets in a tender will take on matching deposits, and those depositors will become their customers with free use of their money. Coverage would start at up to 2 billion guaraníes (about $311,000) per depositor and could rise to 5 billion (about $777,000), which officials said would cover more than 99% of depositors, leaving about 100 to 160 large depositors for a later stage; the exclusion balance is due Nov 30, and officials hope to make the first transfers between Nov 30 and Dec 2. The transfers need no new money from the Deposit Guarantee Fund, which has paid out about $644 million; account types and maturities stay the same, though receiving banks may renegotiate interest rates toward market averages. Separately, about 30,000 investors in Ueno's money funds can request redemptions of up to 30 million guaraníes (about $4,700) a week from the week of Nov 30 through the broker Investor Casa de Bolsa, and the central bank sent the executive branch a bill creating a faster out-of-court liquidation of what remains, lasting up to 180 days and extendable by six months, that would also pay other creditors, including bondholders; Congress must pass it. Earlier: On Nov 12, 2026, central bank president Jorge Schreiner said auditors had preliminarily found about $600 million in sound assets at Ueno, more than the bank owes to pension funds such as the Social Security Institute (IPS), whose deposits and investments there total about $516 million. After a review of 8 to 10 days to draw up an 'exclusion balance' of sound assets against liabilities, the central bank plans to tender Ueno's assets and deposits in lots to several local banks, so no single bank takes on more than it can handle, with the Deposit Guarantee Fund able to cover any gap. If accounts move before pending payouts are made, their holders would become customers of the receiving bank instead of being paid out. Pension funds have legal priority. This follows the Nov 11 completion of advances of up to 40 monthly minimum wages (about $19,000) to all 1,812,348 savers the fund covers. On Nov 16, ABC Color reported that the central bank said all eligible savers had now been credited the advances, about $645 million in total, though some accounts, mainly savings certificates, were still being verified. The legal 15-day deadline to prepare the 'exclusion balance' separating Ueno's sound assets and liabilities fell on Nov 16; the central bank then plans to invite the banks and finance companies that fund the deposit guarantee to bid for parts of Ueno's portfolio, using the proceeds to pay the rest of the guarantee and the pension funds. A central bank director said the aim is a full diagnosis by the end of November.",
+   "what_changed": "Update, Dec 3-4: Paraguay's central bank said deposits of up to 250 million guaraníes (almost $40,000) per person would be transferred to other banks on Friday, Dec 4, the second stage of returning frozen deposits a month after Ueno Bank was taken over on Nov 3; together with the first stage, coverage reaches about $59,000. Other banks and finance companies offered $279 million in a tender to take on Ueno's sound assets and matching deposits. The central bank said it would launch a second tender on Dec 4 to raise the cap to about $790,000 per depositor, which it expects to cover more than 98% of Ueno's customers, and that transferable assets of about $1.5 billion could repay all private-sector and pension-fund deposits. Earlier (Nov 26-30): the central bank planned transfers through a competitive tender, with initial coverage of up to 2 billion guaraníes and a later stage for large depositors; Ueno's money-fund investors could redeem up to 30 million guaraníes a week from the week of Nov 30. ",
    "summary": "Paraguay's central bank put Ueno, a digital lender that said it had about 3 million customers, into resolution (a state-run wind-down) on Nov 3 after its solvency ratio fell below half the legal minimum, freezing accounts except for guarantee-fund payouts. AFP reported that Ueno held about $2.8 billion when it was taken over. By Nov 11, all covered savers had received advances of up to 40 monthly minimum wages (about $19,000); the new plan is the first route for larger balances, which until now had no announced payout. The amounts are plans and depend on how many of Ueno's loans the receiving banks agree to take. The guarantee excludes the bank's directors and shareholders. Paraguay's Senate removed President Santiago Peña on Nov 6 over his links to the bank, and prosecutors are investigating; officials said seized assets can't be used to repay savers until a final court ruling.",
    "control_type": "Prohibition",
    "affected": "Sector or group",
@@ -4589,15 +4589,22 @@
    "signal_numbers": [
     11
    ],
-   "direction": "Neutral",
+   "direction": "Away from controls",
    "evidence": "Official document",
    "why_it_matters": "It shows in real time what a large bank failure can mean for savers: accounts frozen for weeks, covered money returned first, and larger balances and money-fund shares returned only when other banks take over the failed bank's assets, with weekly caps on fund payouts. That is the kind of situation U.S. failed-bank rules, such as the FDIC's pending 'provisional hold' proposal for the largest banks, are designed to handle.",
    "why_it_might_not": "It is one failed bank in another country, handled under Paraguay's own deposit-guarantee law, and the new plan moves toward returning nearly all savers' money. In the U.S., deposits are insured up to at least $250,000 per depositor at each FDIC-insured bank, and the FDIC's list shows no U.S. bank failures since Sept 25.",
    "next_milestone": {
-    "what": "First deposit transfers to other banks and the guarantee fund's remaining payouts (Dec 2 deadline); money-fund redemptions of up to 30 million guaraníes a week; Congress must pass the liquidation bill",
-    "date": "2026-12-02"
+    "what": "Second tender to raise the transfer cap to about $790,000 per depositor; receiving banks contact depositors (no completion date set)",
+    "date": null
    },
    "sources": [
+    {
+     "title": "BCP inicia la segunda etapa de devolución de depósitos tras la crisis de Ueno Bank",
+     "url": "https://www.lanacion.com.py/negocios/2026/12/04/bcp-inicia-la-segunda-etapa-de-devolucion-de-depositos-tras-la-crisis-de-ueno-bank/",
+     "publisher": "La Nación (Paraguay)",
+     "date": "2026-12-04",
+     "primary": false
+    },
     {
      "title": "BCP inicia este lunes los procesos para transferir depósitos y recuperar fondos de Ueno Bank",
      "url": "https://www.lanacion.com.py/negocios/2026/11/29/bcp-inicia-este-lunes-los-procesos-para-transferir-depositos-y-recuperar-fondos-de-ueno-bank/",
@@ -4751,7 +4758,7 @@
     "source_url": ""
    },
    "first_seen": "2026-11-09",
-   "last_change": "2026-11-26",
+   "last_change": "2026-12-03",
    "status": "EASED",
    "open": true,
    "status_history": [
@@ -4779,10 +4786,15 @@
      "date": "2026-11-27",
      "status": "EASED",
      "stage": "In effect"
+    },
+    {
+     "date": "2026-12-04",
+     "status": "EASED",
+     "stage": "In effect"
     }
    ],
-   "updated_on": "2026-11-30",
-   "plain": "Paraguay plans to start moving savers' money from Ueno, a failed bank, to other banks the week of Nov 30. Officials say this could cover more than 99% of its savers."
+   "updated_on": "2026-12-04",
+   "plain": "Paraguay moved savings of up to about $40,000 per person from a failed bank, Ueno, to other banks on Dec 4 so people can use them again. This is in Paraguay, not the U.S."
   },
   "intl-china-market-support-2026-11": {
    "id": "intl-china-market-support-2026-11",
@@ -8104,13 +8116,13 @@
   "h41-2026-11-25-discount-window": {
    "id": "h41-2026-11-25-discount-window",
    "section": "banking_stress",
-   "headline": "Fed H.4.1 (Nov 27, 2026): primary credit averaged about $8.8 billion; no emergency facility usage",
-   "date": "2026-11-27",
+   "headline": "Fed H.4.1 (Dec 3, 2026): primary credit averaged about $9.3 billion; no emergency facility usage",
+   "date": "2026-12-03",
    "org": "Federal Reserve Board",
    "who": "Federal Reserve",
-   "what_changed": "Week ended Nov 25, 2026 (released Friday, Nov 27, after Thanksgiving): primary credit averaged $8,810 million (-$556 million on the week, +$1,927 million year over year); secondary credit averaged $11 million (up from $0); seasonal credit $8 million; other credit extensions $0.",
-   "summary": "Discount-window borrowing eased slightly in a week when stocks rebounded. Secondary credit, the Fed's lending to banks that don't qualify for its standard loans, rose from zero to a small $11 million average; the release doesn't name borrowers. Total borrowing remains small relative to the banking system, and no emergency lending facility is active.",
-   "plain": "A weekly report from the Fed, the nation's central bank, shows its short-term loans to banks averaged about $8.8 billion. That is a little less than the week before, with no emergency lending.",
+   "what_changed": "Week ended Dec 2, 2026 (released Dec 3): primary credit averaged $9,266 million (+$456 million on the week, +$1,260 million year over year); secondary credit $29 million; seasonal credit $7 million; other credit extensions $0. Repurchase agreements with banks and dealers averaged $21,105 million over the month-end week but stood at $2,604 million on Wednesday, Dec 2. Previous week (Nov 25): primary credit averaged $8,810 million.",
+   "summary": "Discount-window borrowing edged up but remains small relative to the banking system. Repo lending jumped over the month-end week and fell back by Wednesday, a common month-end pattern. No emergency lending facility is active.",
+   "plain": "A weekly Fed report shows its short-term loans to banks averaged about $9.3 billion, a little more than the week before. There was no emergency lending.",
    "control_type": "None",
    "affected": "Sector or group",
    "stage": "In effect",
@@ -8124,14 +8136,14 @@
    "why_it_might_not": "Levels are low and fell on the week; the year-over-year rise may reflect Fed efforts to make the window a normal tool rather than stress.",
    "next_milestone": {
     "what": "Next weekly H.4.1 release",
-    "date": "2026-12-03"
+    "date": "2026-12-10"
    },
    "sources": [
     {
-     "title": "H.4.1 Factors Affecting Reserve Balances, Nov 27, 2026",
-     "url": "https://www.federalreserve.gov/releases/h41/20261127/",
+     "title": "H.4.1 Factors Affecting Reserve Balances, Dec 3, 2026",
+     "url": "https://www.federalreserve.gov/releases/h41/20261203/",
      "publisher": "Federal Reserve Board",
-     "date": "2026-11-27",
+     "date": "2026-12-03",
      "primary": true
     }
    ],
@@ -8140,8 +8152,8 @@
     "source_url": ""
    },
    "first_seen": "2026-11-28",
-   "updated_on": "2026-11-28",
-   "last_change": "2026-11-27",
+   "updated_on": "2026-12-04",
+   "last_change": "2026-12-03",
    "status": "BASELINE",
    "open": true,
    "status_history": [
@@ -8274,33 +8286,48 @@
   "intl-iran-rial-fx-rationing-2026-11": {
    "id": "intl-iran-rial-fx-rationing-2026-11",
    "section": "international",
-   "headline": "Iran's rial falls to a record low near 3 million per dollar as its central bank chief says foreign currency shortages are real and dollars go first to essential imports",
-   "date": "2026-11-28",
+   "headline": "Iran's central bank freezes online withdrawals at eight crypto exchanges for three days, Dec 5-8, as the rial trades near a record low of 3 million per dollar",
+   "date": "2026-12-03",
    "org": "Central Bank of Iran",
-   "what_changed": "Update: Xinhua reported on Nov 30 that the rial fell above 3 million per dollar on the open market on Sunday, Nov 29, trading as weak as 3.04 million, while the central bank's official rate stood near 1.96 million; it recovered slightly to about 2.98 million on Monday. No new limits were announced. Earlier: In an open letter released Friday, Nov 27, Iran's central bank governor, Abdolnaser Hemmati, said the country's foreign currency shortages are real and that rising prices are hurting families. He said the central bank has supplied more than $32 billion in foreign currency for official imports, with priority for essential goods and production, without saying over what period. He blamed sanctions, the U.S. naval blockade, higher trade costs and limited access to Iran's own funds. On Nov 28, Reuters reported the rial hit a record low near 3 million per U.S. dollar on the open market; it traded above 2.93 million on Nov 27, compared with about 1.6 million in early April, a loss of about 45%. The letter announced no new measures.",
-   "summary": "Iran has long run a system in which the central bank decides who gets foreign currency at official rates, mainly importers of essential goods, while ordinary people trade at a much weaker open-market rate. The governor's letter confirms that rationing continues under heavy sanctions and a naval blockade. Consumer prices in October were 88.7% higher than a year earlier, according to Iran's statistics agency. No new limit on withdrawals or transfers was announced. On Dec 2 Treasury marked 100 days of its Iran sanctions campaign, saying it has sanctioned over 280 targets, tied the rial's late-November low (about 3 million per dollar) to the campaign, and that more measures are coming; these target Iran and named parties, not Americans' ordinary transfers.",
-   "plain": "Iran's money, the rial, fell to a record low. Iran's central bank chief said the country is short of dollars and gives them first to buyers of key goods. This is in Iran, not the U.S.",
+   "what_changed": "Update, Dec 3: Iran's central bank announced that online withdrawals from eight unnamed crypto platforms will be blocked from midday Saturday, Dec 5, to midday Tuesday, Dec 8, citing breaches of its rules, including what it called arbitrary stablecoin pricing. Trading on the platforms is not banned, and the notice does not mention seizing balances. It follows a November crackdown that halted three exchanges and restricted six others, and a cap of 2,000 USDT (a dollar stablecoin) per user per day imposed in September and October, according to crypto trade press. Earlier: the rial fell above 3 million per dollar on the open market on Nov 29 (Xinhua), and on Nov 27 the central bank governor said foreign currency shortages are real and dollars go first to essential imports.",
+   "summary": "Iran has long run a system in which the central bank decides who gets foreign currency at official rates, mainly importers of essential goods, while ordinary people trade at a much weaker open-market rate. Many Iranians use dollar stablecoins on local crypto exchanges to protect savings from inflation above 100% a year, and the stablecoin price on those exchanges acts as a live reading of the rial's value. The new step stops people from taking money off eight platforms for three days. It is a temporary, government-imposed withdrawal block on one type of platform, not on bank accounts. On Dec 2 Treasury said its Iran sanctions campaign has hit over 280 targets; those measures target Iran and named parties, not Americans' ordinary transfers.",
+   "plain": "Iran's central bank will stop people from taking money out of eight crypto apps from Dec 5 to 8, as Iran's money stays very weak. This is in Iran, not the U.S.",
    "quote": {
     "text": "",
     "source_url": ""
    },
-   "control_type": "Permission",
+   "control_type": "Prohibition",
    "affected": "Sector or group",
    "stage": "In effect",
-   "tier": 2,
+   "tier": 3,
    "signal_numbers": [
-    8
+    8,
+    13
    ],
    "direction": "Neutral",
    "evidence": "Credible reporting",
    "us_link": "None. Iran is under broad U.S. sanctions, and its currency rationing reflects that situation. No U.S. rule requires approval to buy or convert foreign currency.",
-   "why_it_matters": "It shows how currency rationing works when a country runs short of dollars: the central bank decides who gets foreign currency first, and everyone else pays a much worse market rate.",
-   "why_it_might_not": "Iran's rules are long-standing and tied to sanctions, a blockade and very high inflation; nothing new was imposed, and the situation has no parallel in the U.S.",
+   "why_it_matters": "It shows the step-by-step pattern of controls in a currency crisis: first caps on how much people can buy, then penalties on platforms, then short freezes on withdrawals from the places people keep dollar savings.",
+   "why_it_might_not": "Iran is under broad sanctions, a naval blockade and very high inflation, and has had currency controls for years; the freeze is short, covers eight crypto platforms, and has no parallel in U.S. law or proposals.",
    "next_milestone": {
-    "what": "Watch for new Iranian limits on currency purchases, withdrawals or transfers (none announced)",
-    "date": null
+    "what": "Whether withdrawals at the eight platforms resume as scheduled at midday Dec 8, or the freeze is extended or widened",
+    "date": "2026-12-08"
    },
    "sources": [
+    {
+     "title": "Iran's central bank freezes online withdrawals at eight crypto exchanges",
+     "url": "https://cryptobriefing.com/iran-central-bank-suspends-crypto-exchange-withdrawals/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-03",
+     "primary": false
+    },
+    {
+     "title": "Iran blocks withdrawals for three days at eight exchanges",
+     "url": "https://observatorioblockchain.com/en/regulation-cbdc/iran-banco-central-retiradas-exchanges/",
+     "publisher": "Observatorio Blockchain",
+     "date": "2026-12-04",
+     "primary": false
+    },
     {
      "title": "Iran's currency hits record low",
      "url": "https://english.news.cn/20261130/d34c4c3abbc049498bd7813a149d30aa/c.html",
@@ -8331,14 +8358,19 @@
     }
    ],
    "first_seen": "2026-11-29",
-   "updated_on": "2026-12-02",
-   "last_change": "2026-11-28",
-   "status": "NEW",
+   "updated_on": "2026-12-04",
+   "last_change": "2026-12-03",
+   "status": "EXPANDED",
    "open": true,
    "status_history": [
     {
      "date": "2026-11-29",
      "status": "NEW",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-04",
+     "status": "EXPANDED",
      "stage": "In effect"
     }
    ]
@@ -8480,7 +8512,7 @@
    "headline": "Fed finalizes rule letting banks use intermediaries on FedNow, opening its instant-payment system to the U.S. leg of cross-border payments",
    "date": "2026-12-01",
    "org": "Federal Reserve Board",
-   "what_changed": "On Dec 1, 2026, the Federal Reserve Board finalized amendments to Regulation J that let U.S. banks and credit unions use intermediaries to send funds through the FedNow Service. Until now a FedNow transfer could involve only two U.S. banks. The final rule matches the April 2026 proposal and takes effect 30 days after it is published in the Federal Register.",
+   "what_changed": "On Dec 1, 2026, the Federal Reserve Board finalized amendments to Regulation J that let U.S. banks and credit unions use intermediaries to send funds through the FedNow Service. Until now a FedNow transfer could involve only two U.S. banks. The final rule matches the April 2026 proposal and takes effect 30 days after it is published in the Federal Register. Update, Dec 4: The final rule was published in the Federal Register on Dec 4, 2026 (document 2026-24595), so it takes effect 30 days later, on Jan 3, 2027 (computed). The Board says receiving cross-border payments on FedNow will be optional until at least 2028.",
    "summary": "The Fed says the change supports new private-sector uses, for example letting a FedNow participant send money to a correspondent bank that handles the international part of a cross-border payment. It adds capacity to move money quickly; it does not add reporting, holds, caps or approval steps for senders.",
    "plain": "The Fed (the U.S. central bank) made a final rule that lets banks use its instant payment system with help from other banks. This can make sending money to other countries faster.",
    "control_type": "Visibility",
@@ -8495,8 +8527,8 @@
    "why_it_matters": "It widens the government-run instant payment rail instead of narrowing it, including for the U.S. part of payments abroad, which runs against the idea of new limits on moving money.",
    "why_it_might_not": "It is a technical plumbing change that banks may adopt slowly; existing anti-money-laundering and sanctions screening still apply to every transfer, and it does not change any rule on who may send money or how much.",
    "next_milestone": {
-    "what": "Rule takes effect 30 days after Federal Register publication (date not yet set)",
-    "date": null
+    "what": "Rule takes effect (30 days after Dec 4 publication; computed)",
+    "date": "2027-01-03"
    },
    "sources": [
     {
@@ -8505,6 +8537,13 @@
      "publisher": "Federal Reserve Board",
      "date": "2026-12-01",
      "primary": true
+    },
+    {
+     "title": "Regulation J final rule: FedNow intermediaries",
+     "url": "https://www.federalregister.gov/d/2026-24595",
+     "publisher": "Federal Register",
+     "date": "2026-12-04",
+     "primary": true
     }
    ],
    "quote": {
@@ -8512,7 +8551,7 @@
     "source_url": ""
    },
    "first_seen": "2026-12-02",
-   "updated_on": "2026-12-02",
+   "updated_on": "2026-12-04",
    "last_change": "2026-12-01",
    "status": "NEW",
    "open": true,
@@ -8527,12 +8566,12 @@
   "fincen-1506-AB79-ubl-uae": {
    "id": "fincen-1506-AB79-ubl-uae",
    "section": "official_us",
-   "headline": "FinCEN proposes cutting the UAE branches of Pakistan's United Bank Limited off from U.S. correspondent banking over Iran sanctions evasion",
-   "date": "2026-12-02",
+   "headline": "FinCEN's proposal to cut the UAE branches of Pakistan's United Bank Limited off from U.S. correspondent banking is published; comments due Jan 4, 2027",
+   "date": "2026-12-04",
    "org": "FinCEN (Treasury)",
-   "what_changed": "On Dec 2, 2026, FinCEN issued a notice of proposed rulemaking under section 311 of the USA PATRIOT Act (RIN 1506-AB79) finding the United Arab Emirates branches of United Bank Limited to be a foreign financial institution of primary money laundering concern. Comments are due 30 days after the notice is published in the Federal Register; it was not yet on public inspection as of the Dec 3 list. OFAC the same day designated one employee of the bank.",
+   "what_changed": "Update, Dec 4: The proposal was published in the Federal Register on Dec 4, 2026 (document 2026-24633, docket FINCEN-2026-0331), starting the comment period; written comments are due by Jan 4, 2027. The published text matches the Dec 2 announcement. Earlier: On Dec 2, 2026, FinCEN issued a notice of proposed rulemaking under section 311 of the USA PATRIOT Act (RIN 1506-AB79) finding the United Arab Emirates branches of United Bank Limited to be a foreign financial institution of primary money laundering concern. OFAC the same day designated one employee of the bank. On Dec 3 the bank said it had started an internal investigation.",
    "summary": "The proposed special measure would (1) bar U.S. financial institutions from opening or keeping a correspondent account for or on behalf of United Bank Limited UAE, (2) require them to take reasonable steps not to process transactions for a foreign bank's U.S. correspondent account that involve it, and (3) require special due diligence on foreign correspondent accounts to guard against such transactions. Treasury estimates the branches processed more than $775 million since January 2024 for companies that may be part of Iranian shadow-banking networks. It is part of Treasury's 'Operation Economic Outcast' against Iran and follows the MEXC Global order effective Dec 10.",
-   "plain": "FinCEN (a Treasury office that fights money crimes) proposed a rule to stop U.S. banks from working with one foreign bank's branches in the UAE. Treasury says they helped Iran. It doesn't limit regular people's accounts or transfers.",
+   "plain": "FinCEN (a Treasury office that fights money crimes) published its plan to stop U.S. banks from working with one foreign bank's UAE branches, with comments due Jan 4. It doesn't limit regular people's accounts.",
    "control_type": "Prohibition",
    "affected": "Named parties",
    "stage": "Proposal",
@@ -8543,10 +8582,17 @@
    "why_it_matters": "It is another use of an anti-money-laundering power to cut a named foreign institution out of the U.S. dollar system, the second such step in a month after MEXC Global. Any American bank or payment firm would have to stop handling transfers that touch these branches.",
    "why_it_might_not": "It names one foreign bank's branches tied by Treasury to Iran sanctions evasion. It does not cap, delay or require approval for ordinary Americans' transfers abroad, and section 311 has been used against named foreign banks for two decades.",
    "next_milestone": {
-    "what": "Publication in the Federal Register starts a 30-day comment period (date not yet set)",
-    "date": null
+    "what": "Comment deadline; a final rule would follow (no date set)",
+    "date": "2027-01-04"
    },
    "sources": [
+    {
+     "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+     "url": "https://www.federalregister.gov/d/2026-24633",
+     "publisher": "Federal Register",
+     "date": "2026-12-04",
+     "primary": true
+    },
     {
      "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/434d00b",
@@ -8574,15 +8620,212 @@
     "source_url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/434d00b"
    },
    "first_seen": "2026-12-03",
-   "updated_on": "2026-12-03",
-   "last_change": "2026-12-02",
-   "status": "NEW",
+   "updated_on": "2026-12-04",
+   "last_change": "2026-12-04",
+   "status": "ADVANCED",
    "open": true,
    "status_history": [
     {
      "date": "2026-12-03",
      "status": "NEW",
      "stage": "Proposal"
+    },
+    {
+     "date": "2026-12-04",
+     "status": "ADVANCED",
+     "stage": "Proposal"
+    }
+   ]
+  },
+  "intl-fatf-us-mutual-evaluation-2026-12": {
+   "id": "intl-fatf-us-mutual-evaluation-2026-12",
+   "section": "international",
+   "headline": "FATF's review of the U.S. finds a strong anti-money-laundering system but low marks on company-ownership transparency and on lawyers, accountants and real estate agents; U.S. placed under enhanced follow-up",
+   "date": "2026-12-01",
+   "org": "Financial Action Task Force (FATF), with the Asia/Pacific Group and the Caribbean FATF",
+   "what_changed": "On Dec 1, 2026, the FATF published its mutual evaluation of the United States, based on an on-site visit in March 2026. It rated the U.S. highly or substantially effective in nine of 11 areas but low on beneficial-ownership transparency and on supervision of non-financial businesses and professions. It gave the U.S. a roadmap of key recommended actions to address within three years, including extending baseline anti-money-laundering duties to lawyers, accountants, company service providers and real estate agents, and restoring broader access to verified ownership information covering domestic companies and U.S. owners of foreign companies. Trade press reports the U.S. was placed under enhanced follow-up.",
+   "summary": "The FATF is the global standard-setter for anti-money-laundering rules; its peer reviews shape what countries change next. The report says recent FinCEN rules narrowed company-ownership reporting by excluding domestic companies and U.S. persons, and that some investment advisers stay outside anti-money-laundering rules until 2028. It notes more than 460 agencies can query over 250 million Bank Secrecy Act reports. The recommendations are about who must collect and report information; none proposes limits on withdrawals, transfers or currency conversion.",
+   "plain": "The FATF (a global group that sets rules against money crimes) graded the U.S. and wants more reporting on who owns companies. It didn't call for limits on moving money.",
+   "control_type": "Visibility",
+   "affected": "Sector or group",
+   "stage": "Study or pilot",
+   "tier": 1,
+   "signal_numbers": [
+    1
+   ],
+   "direction": "Toward controls",
+   "evidence": "Official document",
+   "us_link": "Direct: the report assesses the U.S. and asks it to widen reporting duties within three years. Any change would need new FinCEN rules or laws from Congress; FinCEN's customer due diligence proposal (comments due Jan 19, 2027) is already open.",
+   "why_it_matters": "International peer pressure has driven past U.S. reporting rules. The roadmap points toward more ownership reporting and more professions filing reports, a Tier 1 visibility signal.",
+   "why_it_might_not": "It is a review with recommendations, not a rule; the current administration has narrowed ownership reporting, and the recommendations concern information, not limits on Americans' ability to move or withdraw money.",
+   "next_milestone": {
+    "what": "U.S. follow-up reports to the FATF under enhanced follow-up; any FinCEN rule or bill acting on the roadmap (none scheduled)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "FATF/APG/CFATF Mutual Evaluation Report of the United States 2026",
+     "url": "https://www.fatf-gafi.org/en/publications/Mutualevaluations/united-states-mer-2026.html",
+     "publisher": "FATF",
+     "date": "2026-12-01",
+     "primary": true
+    },
+    {
+     "title": "FATF Identifies Gaps in the United States' AML Framework",
+     "url": "https://amlwatcher.com/news/fatf-identifies-gaps-in-the-united-states-aml-framework/",
+     "publisher": "AML Watcher",
+     "date": "2026-12-01",
+     "primary": false
+    },
+    {
+     "title": "FATF: 2026 U.S. Mutual Evaluation",
+     "url": "https://fincrime.news.blog/2026/12/01/fatf-2026-u-s-mutual-evaluation/",
+     "publisher": "Financial Crime News Briefs",
+     "date": "2026-12-01",
+     "primary": false
+    }
+   ],
+   "quote": {
+    "text": "",
+    "source_url": ""
+   },
+   "first_seen": "2026-12-04",
+   "updated_on": "2026-12-04",
+   "last_change": "2026-12-01",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-04",
+     "status": "NEW",
+     "stage": "Study or pilot"
+    }
+   ]
+  },
+  "intl-korea-crypto-fx-reporting-2026-12": {
+   "id": "intl-korea-crypto-fx-reporting-2026-12",
+   "section": "international",
+   "headline": "South Korea's revised foreign exchange law takes effect: crypto firms must register and report every transfer abroad or to a personal wallet to the Bank of Korea",
+   "date": "2026-12-03",
+   "org": "Ministry of Finance and Economy and Bank of Korea (South Korea)",
+   "what_changed": "On Dec 3, 2026, amendments to South Korea's Foreign Exchange Transactions Act, its enforcement decree (approved by the Cabinet on Dec 1) and related regulations took effect. Crypto firms that move coins between Korea and abroad, or between a Korean platform and a personal wallet, must register in advance with the finance minister and report each transfer to the Bank of Korea's foreign exchange network; the data is shared with the tax, customs and financial supervisory agencies and the financial intelligence unit. The ministry said 26 firms began operating as registered transfer providers that day. The same package eased some rules: prepaid foreign-currency payment tools can now be passed to others within $1,000 per transfer, $5,000 a day and $10,000 a year, and small overseas remittances from prepaid tools are allowed up to $100,000 a year. Penalties for payments that break exchange-control procedures rise to up to one year in prison or a fine of up to 100 million won.",
+   "summary": "The change brings crypto transfers out of Korea into the same foreign-exchange reporting system that covers bank transfers. Under the central bank's reporting manual, firms report each day's transfers by 11 a.m. the next business day, including date, coin, amount in won, fees, and sender and recipient details. Transfers made directly between personal wallets, with no Korean firm involved, are not reported. A separate rule taking effect Feb 19, 2027, bars transfers to high-risk foreign exchanges and allows transfers to other foreign exchanges and personal wallets only when the sender and recipient are the same person, according to a Korean law firm.",
+   "plain": "South Korea now makes crypto companies report each coin transfer sent abroad to its central bank. It lets the government see transfers but doesn't apply in the U.S.",
+   "control_type": "Visibility",
+   "affected": "Sector or group",
+   "stage": "In effect",
+   "tier": 1,
+   "signal_numbers": [
+    1
+   ],
+   "direction": "Toward controls",
+   "evidence": "Official document",
+   "us_link": "The U.S. already requires crypto firms to keep travel-rule records on larger transfers, but has no rule requiring each crypto transfer abroad to be reported to the Fed or Treasury; FinCEN withdrew its proposed self-hosted (unhosted) wallet reporting rule in October 2026.",
+   "why_it_matters": "It is a clear example of a country extending capital-flow reporting from bank transfers to crypto, including transfers to personal wallets, and pairing it with stiffer penalties for breaking exchange-control procedures. From Feb 19, 2027, separate limits on where coins may be sent take effect.",
+   "why_it_might_not": "The new law requires registration and reporting; it does not cap amounts or require approval for each transfer, and it eases several foreign-currency payment rules at the same time. South Korea has long had a foreign-exchange reporting system that the U.S. does not.",
+   "next_milestone": {
+    "what": "Separate rule limiting crypto transfers to high-risk foreign exchanges and to other people takes effect",
+    "date": "2027-02-19"
+   },
+   "sources": [
+    {
+     "title": "Amendments to the Foreign Exchange Transactions Act and Related Regulations Take Effect to Enhance Monitoring of Cross-Border Virtual Asset Transfers",
+     "url": "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2019824&type=N&insttCode=A260122",
+     "publisher": "Korea.net (Ministry of Economy and Finance)",
+     "date": "2026-12-04",
+     "primary": true
+    },
+    {
+     "title": "South Korea mandates registration, reporting for cross-border virtual asset transfers",
+     "url": "https://biz.heraldcorp.com/article/10957758",
+     "publisher": "The Herald Business",
+     "date": "2026-12-03",
+     "primary": false
+    },
+    {
+     "title": "Crypto Transfers Abroad Must Be Reported to Central Bank From December",
+     "url": "https://en.sedaily.com/economy/2026/10/23/crypto-transfers-abroad-must-be-reported-to-central-bank",
+     "publisher": "Seoul Economic Daily",
+     "date": "2026-10-23",
+     "primary": false
+    },
+    {
+     "title": "Cross-Border Crypto Transfers in Korea: FX Act Registration from December 3",
+     "url": "https://chakwon.com/en/insights/cross-border-crypto-transfers-korea-fx-act-registration/",
+     "publisher": "Cha & Kwon",
+     "date": "2026-11-26",
+     "primary": false
+    }
+   ],
+   "quote": {
+    "text": "",
+    "source_url": ""
+   },
+   "first_seen": "2026-12-04",
+   "updated_on": "2026-12-04",
+   "last_change": "2026-12-03",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-04",
+     "status": "NEW",
+     "stage": "In effect"
+    }
+   ]
+  },
+  "private-credit-withdrawal-caps-2026-q4": {
+   "id": "private-credit-withdrawal-caps-2026-q4",
+   "section": "banking_stress",
+   "headline": "Private credit funds keep capping investor withdrawals: Cliffwater's $30 billion fund pays out 5% of shares against requests of about 15%, its fourth straight quarter of limits",
+   "date": "2026-12-03",
+   "org": "Private credit funds (Cliffwater Corporate Lending Fund and others), per Bloomberg reporting",
+   "what_changed": "On Dec 3, 2026, Bloomberg reported, citing people familiar with the matter, that the Cliffwater Corporate Lending Fund, a private credit fund with about $30 billion in net assets at the end of September, would buy back 5% of its shares this quarter while investors asked to withdraw roughly 15%, the fourth quarter in a row it has capped redemptions. Across private credit funds tracked by Bloomberg that had announced fourth-quarter results, withdrawal requests totaled almost 10% of about $133 billion in net assets, roughly double the level three months earlier.",
+   "summary": "These funds sell shares mainly to wealthy individuals and promise to buy back only a set share, often 5% a quarter, so caps are part of their own terms, not a government order. The Fed's November Financial Stability Report already noted that some private-credit funds were limiting withdrawals. The caps don't touch bank deposits or money market funds; ICI data released Dec 3 showed money market fund assets rose $96.74 billion to $8.08 trillion in the week to Dec 2.",
+   "plain": "Some private loan funds, mostly sold to wealthy investors, again paid out only part of what people asked to withdraw, under the funds' own rules. Bank accounts aren't affected.",
+   "control_type": "None",
+   "affected": "Sector or group",
+   "stage": "In effect",
+   "tier": null,
+   "signal_numbers": [],
+   "direction": "Neutral",
+   "evidence": "Credible reporting",
+   "why_it_matters": "Rising withdrawal requests and repeated caps show strain in a fast-growing, lightly regulated corner of finance; if losses spread to banks that lend to these funds, regulators could face pressure to act.",
+   "why_it_might_not": "The caps are contractual features of interval and tender-offer funds that investors agree to up front; no regulator has imposed or proposed them, and they don't apply to bank accounts, money market funds or ordinary mutual funds.",
+   "next_milestone": {
+    "what": "Other private credit funds report fourth-quarter withdrawal results; any SEC or bank-regulator statement on fund liquidity (none announced)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "Cliffwater again caps withdrawals from its $30B private credit fund at 5%",
+     "url": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
+     "publisher": "StockAnalysis (citing Bloomberg)",
+     "date": "2026-12-03",
+     "primary": false
+    },
+    {
+     "title": "Money Market Fund Assets, Dec 3, 2026",
+     "url": "https://www.iciglobal.org/research/stats/mmf",
+     "publisher": "Investment Company Institute",
+     "date": "2026-12-03",
+     "primary": true
+    }
+   ],
+   "quote": {
+    "text": "",
+    "source_url": ""
+   },
+   "first_seen": "2026-12-04",
+   "updated_on": "2026-12-04",
+   "last_change": "2026-12-03",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-04",
+     "status": "NEW",
+     "stage": "In effect"
     }
    ]
   }
@@ -8707,67 +8950,74 @@
   {
    "date": "2026-12-03",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-04",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; the one new item is a Treasury proposal to cut one foreign bank's UAE branches, which it ties to Iran sanctions evasion, off from U.S. banks.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review (the GENIUS Act takes effect Jan 18); FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closes for comment Dec 7; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. Today's new FinCEN proposal against United Bank Limited UAE, like the MEXC transfer ban effective Dec 10, names one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Dec 2 House hearing on the future of financial services proposed no limits on money; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. New: on Dec 2 FinCEN proposed a section 311 special measure that would bar U.S. banks from keeping correspondent accounts for, or processing transactions involving, the UAE branches of Pakistan's United Bank Limited, which Treasury says processed more than $775 million for possible Iranian shadow-banking fronts since January 2024; comments will be due 30 days after Federal Register publication. Also checked, as of about 7:20 AM EST: the Federal Register's Dec 3 issue and public-inspection list hold routine items, including an OFAC sanctions notice and the yearly continuations of the drug-trade and human-rights national emergencies; the White House regulatory office's Dec 3 list shows no new Treasury or banking-agency entries; the Fed, FDIC, SEC, CFPB and CFTC posted nothing on limits on money (the OCC's Dec 2 venture-capital guidance and the FDIC's new consumer-exam approach are unrelated); Paraguay's central bank had not yet announced the transfer of frozen Ueno Bank deposits after its Dec 2 deadline; Binance's Dec 1 withdrawal pause lasted about 34 minutes; and Glenn Beck's latest videos made no claims about limits on money.",
-  "flags_lede": "What's new or changed since the previous report on Dec 2, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; today's changes are a published comment deadline for Treasury's proposal against one foreign bank, new crypto-transfer reporting in South Korea, a global review urging more U.S. ownership reporting, and a three-day crypto withdrawal freeze in Iran.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review (the GENIUS Act takes effect Jan 18); FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closes for comment Dec 7; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's United Bank Limited UAE proposal (comments due Jan 4) and the MEXC transfer ban effective Dec 10 each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. The FATF's review of the U.S. asks for more reporting, not limits. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; Iran's and South Korea's steps are abroad; private credit funds' withdrawal caps are their own contract terms; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Changes since the Dec 3 report: FinCEN's United Bank Limited UAE proposal was published in the Federal Register on Dec 4, with comments due Jan 4, 2027 (advanced); on Dec 3 Iran's central bank said it will block online withdrawals at eight unnamed crypto exchanges from Dec 5 to Dec 8 (expanded); South Korea's revised foreign exchange law took effect Dec 3, requiring registered crypto firms to report each transfer abroad or to a personal wallet to the Bank of Korea (new); the FATF published its Dec 1 review of the U.S., which urges wider ownership reporting and anti-money-laundering duties for lawyers, accountants and real estate agents (new); Paraguay moved Ueno Bank deposits of up to about $40,000 per person to other banks on Dec 4 (eased); and Bloomberg reported that Cliffwater's $30 billion private credit fund again capped withdrawals at 5% of shares against requests of about 15% (new, fund terms, not a government limit). Also checked, as of about 7:45 AM EST: the Fed published its FedNow intermediaries rule on Dec 4, so it takes effect Jan 3, 2027; the Fed's Dec 3 balance sheet showed primary credit averaging about $9.3 billion with no emergency lending; money market fund assets rose to $8.08 trillion; the White House regulatory office's Dec 3 list shows no new Treasury or banking-agency entries; the FDIC, SEC, CFPB and White House posted nothing on limits on money, and the CFTC's Dec 3 retail-protection proposal concerns trading, not withdrawals; government funding still runs out Dec 11; and Glenn Beck's latest videos made no claims about limits on money.",
+  "flags_lede": "What's new or changed since the previous report on Dec 3, 2026.",
   "flags": [
    {
     "id": "fincen-1506-AB79-ubl-uae",
+    "movement": "ADVANCED"
+   },
+   {
+    "id": "intl-iran-rial-fx-rationing-2026-11",
+    "movement": "EXPANDED"
+   },
+   {
+    "id": "intl-korea-crypto-fx-reporting-2026-12",
+    "movement": "NEW"
+   },
+   {
+    "id": "intl-fatf-us-mutual-evaluation-2026-12",
+    "movement": "NEW"
+   },
+   {
+    "id": "paraguay-ueno-bank-resolution-2026-11",
+    "movement": "EASED"
+   },
+   {
+    "id": "private-credit-withdrawal-caps-2026-q4",
     "movement": "NEW"
    }
   ],
-  "sources_checked_through": "2026-12-03T07:20:00-05:00",
-  "refreshed_at": "2026-12-03T06:21:16-06:00",
+  "sources_checked_through": "2026-12-04T07:45:00-05:00",
+  "refreshed_at": "2026-12-04T06:23:56-06:00",
   "plain": {
-   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's one new item is aimed at a single foreign bank.",
-   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. The new step targets one bank in another country.",
+   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's changes are mostly in other countries or are about reports, not limits.",
+   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. The biggest new limit is a three-day freeze on some crypto apps in Iran.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or holds on accounts when a bank fails.",
-    "Bans like today's reaching payment apps or coin firms that many Americans use, not just firms abroad."
+    "Bans on foreign banks or firms reaching payment apps or coin firms that many Americans use."
    ],
-   "changes_lede": "One change. Treasury wants U.S. banks to stop working with one foreign bank it says helped Iran."
+   "changes_lede": "Six changes. Most are in other countries, and none limits how Americans use their money."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
   {
-   "date": "2026-12-03",
-   "what": "EU digital euro trilogue round (holding-limit procedure among open issues); reported date",
-   "item_id": "intl-ecb-digital-euro-holding-limits",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
-  },
-  {
-   "date": "2026-12-03",
-   "what": "Next weekly Fed balance sheet (H.4.1), 3:30 PM CST: discount-window and emergency lending",
-   "url": "https://www.federalreserve.gov/releases/h41/",
-   "item_id": "h41-2026-11-25-discount-window"
-  },
-  {
-   "date": "2026-12-03",
-   "what": "Next weekly money market fund data from the Investment Company Institute (regular Thursday release)",
-   "url": "https://www.iciglobal.org/research/stats/mmf",
-   "item_id": "us-stocks-selloff-2026-11-05"
-  },
-  {
-   "date": "2026-12-03",
-   "what": "Senate Banking Committee hearing, 'Protecting America's AI Advantage: Oversight of U.S. Export Controls,' with Nvidia's chief executive testifying (export controls cover technology, not money)",
-   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-  },
-  {
    "date": "2026-12-07",
    "what": "Comments due on Treasury COINS Act outbound investment proposed rule",
    "item_id": "2026-21786",
    "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21786/outbound-investment-security-program-regulations"
+  },
+  {
+   "date": "2026-12-08",
+   "what": "Iran's three-day freeze on online withdrawals at eight crypto exchanges is due to end at midday",
+   "item_id": "intl-iran-rial-fx-rationing-2026-11",
+   "url": "https://observatorioblockchain.com/en/regulation-cbdc/iran-banco-central-retiradas-exchanges/"
   },
   {
    "date": "2026-12-09",
@@ -8780,6 +9030,18 @@
    "what": "FinCEN's order barring U.S. transfers to or from MEXC Global takes effect",
    "item_id": "fincen-9714-mexc-global",
    "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global"
+  },
+  {
+   "date": "2026-12-10",
+   "what": "Next weekly Fed balance sheet (H.4.1): discount-window and emergency lending",
+   "item_id": "h41-2026-11-25-discount-window",
+   "url": "https://www.federalreserve.gov/releases/h41/"
+  },
+  {
+   "date": "2026-12-10",
+   "what": "Next weekly money market fund data from the Investment Company Institute",
+   "item_id": "us-stocks-selloff-2026-11-05",
+   "url": "https://www.iciglobal.org/research/stats/mmf"
   },
   {
    "date": "2026-12-11",
@@ -8842,6 +9104,18 @@
    "url": "https://www.congress.gov/119/bills/hr8995/BILLS-119hr8995ih.pdf"
   },
   {
+   "date": "2027-01-03",
+   "what": "Fed's FedNow intermediaries rule takes effect (30 days after Dec 4 publication; computed)",
+   "item_id": "fed-fednow-intermediaries-2026-12-01",
+   "url": "https://www.federalregister.gov/d/2026-24595"
+  },
+  {
+   "date": "2027-01-04",
+   "what": "Comments due on FinCEN's proposal to cut United Bank Limited UAE off from U.S. correspondent banking (docket FINCEN-2026-0331)",
+   "item_id": "fincen-1506-AB79-ubl-uae",
+   "url": "https://www.federalregister.gov/d/2026-24633"
+  },
+  {
    "date": "2027-01-12",
    "what": "Texas Legislature's 2027 session begins; prefiled bills to ban crypto ATMs (SB 181, HB 271, HB 1082) and to require a gold- and silver-backed payment system (HB 165) can then go to committees",
    "item_id": "tx-crypto-atm-ban-bills-90r",
@@ -8887,6 +9161,12 @@
    "what": "Christine Lagarde's ECB term ends; nominee Pablo Hernández de Cos expected to succeed her after consultations (reported date)",
    "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
    "item_id": "intl-ecb-digital-euro-holding-limits"
+  },
+  {
+   "date": "2027-02-19",
+   "what": "South Korea's limits on crypto transfers to high-risk foreign exchanges and to other people's wallets take effect",
+   "item_id": "intl-korea-crypto-fx-reporting-2026-12",
+   "url": "https://chakwon.com/en/insights/cross-border-crypto-transfers-korea-fx-act-registration/"
   },
   {
    "date": "2027-02-23",
@@ -8989,372 +9269,372 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Lists for Dec 3-4 publication: an OFAC sanctions notice, an FDIC list of institutions in liquidation, SEC notices, and yearly continuations of the drug-trade and human-rights national emergencies; FinCEN's United Bank Limited UAE proposal is not yet listed.",
-   "last_success": "2026-12-03"
+   "note": "Dec 4 issue includes FinCEN's United Bank Limited UAE proposal (2026-24633, comments due Jan 4), the Fed's FedNow intermediaries final rule (2026-24595), an OFAC Cuba-related determination and SEC proxy guidance; nothing else on limits on money.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Dec 3 issue (117 documents) has no FinCEN, Fed or banking-agency rule on deposits, withdrawals or transfers.",
-   "last_success": "2026-12-03"
+   "note": "Searches confirm the Dec 4 publication of the UBL UAE proposal; no other FinCEN, Fed or banking-agency rule on deposits, withdrawals or transfers.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Checked",
-   "note": "The Dec 3 list adds no new Treasury, FinCEN or banking-agency entries; the stablecoin AML/sanctions final rule, the AML/CFT program final rules and the FDIC GENIUS Act final rule remain under review.",
-   "last_success": "2026-12-03"
+   "note": "The Dec 3 list shows no new Treasury, FinCEN or banking-agency entries; the stablecoin AML/sanctions final rule, the AML/CFT program final rules and the FDIC GENIUS Act final rule remain under review.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "The 2026 agenda is still current; nothing new beyond the entries already tracked.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
-   "note": "Home page only. Treasury's outbound-investment docket closes Dec 7; FinCEN's customer due diligence docket closes Jan 19; the FDIC deposit insurance proposal closes Feb 3.",
-   "last_success": "2026-12-03"
+   "note": "Home page only. Dockets: outbound investment closes Dec 7; UBL UAE (FINCEN-2026-0331) Jan 4; customer due diligence Jan 19; FDIC deposit insurance Feb 3.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Dec 2: FinCEN proposal and OFAC designation targeting United Bank Limited UAE (new item); Dec 2 Iran '100 Days' statement (tracked context).",
-   "last_success": "2026-12-03"
+   "note": "The list page shows nothing newer than the Dec 2 UBL UAE action (tracked).",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "Page unchanged: the COINS Act proposal takes comments until Dec 7; no extension found.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Dec 2: Iran-related designation (one bank employee, named party).",
-   "last_success": "2026-12-03"
+   "note": "Nothing after the Dec 2 Iran-related designation; a Cuba-related determination is on public inspection for Dec 4 (named country).",
+   "last_success": "2026-12-04"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Dec 2: United Bank Limited UAE section 311 proposal (new item). Filing deadlines stay delayed to Dec 30.",
-   "last_success": "2026-12-03"
+   "note": "Nothing after Dec 2 on the news page; the UBL UAE proposal was published Dec 4. Filing deadlines stay delayed to Dec 30.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "Landing page only; nothing new on limits on money.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "No new remarks on stablecoins, payments or capital flows beyond the Dec 2 Iran statements.",
-   "last_success": "2026-12-03"
+   "note": "No new remarks on stablecoins, payments or capital flows.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "The list page shows nothing after the Dec 1 FedNow rule (tracked); nothing on limits on money.",
-   "last_success": "2026-12-03"
+   "note": "The list page shows nothing after the Dec 1 FedNow rule, which was published Dec 4 (effective Jan 3, 2027).",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
    "note": "No new speeches after Nov 25.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
-   "note": "The November 2026 report (posted Nov 13) is tracked; nothing newer.",
-   "last_success": "2026-12-03"
+   "note": "The November 2026 report is tracked; nothing newer.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
    "status": "Checked",
-   "note": "Latest release Nov 27 (tracked); next release today, Dec 3, after this check.",
-   "last_success": "2026-12-03"
+   "note": "Dec 3 release: primary credit averaged $9.3 billion, secondary credit $29 million, no emergency facility; month-end repo averaged $21.1 billion but was $2.6 billion on Dec 2.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Dec 2: new approach to consumer compliance exams (unrelated). Nothing on deposit holds or withdrawal limits.",
-   "last_success": "2026-12-03"
+   "note": "Dec 3: household banking survey (96% of households banked in 2025); nothing on deposit holds or withdrawal limits.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
    "note": "No failure after United Fidelity Bank (Nov 27), the seventh of 2026.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
-   "note": "Nothing after FIL-73-2026 (Nov 27); nothing on deposits or withdrawals.",
-   "last_success": "2026-12-03"
+   "note": "Dec 2: disaster relief letters for Ohio, Texas and West Virginia and the new consumer-exam approach; nothing on deposits or withdrawals.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
-   "note": "Dec 2: guidance on banks investing in venture capital funds; Dec 1: lower assessment rates and CRA evaluations. Nothing on limits on money.",
-   "last_success": "2026-12-03"
+   "note": "News page didn't load; searches found only the Dec 2 venture-capital guidance. Nothing on limits on money.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
    "note": "Nothing after Nov 20 on the list page; nothing on fund redemptions or limits on money.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
    "note": "Nothing after the Nov 24 anti-scam release.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "Nothing after the Dec 1 24/7 trading roundtable participants.",
-   "last_success": "2026-12-03"
+   "note": "Dec 3: proposed rule on protecting retail market participants (trading, not withdrawals).",
+   "last_success": "2026-12-04"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Nothing after Nov 30 on the page; the Dec 3 Federal Register carries routine continuations of two national emergencies (drug trade, human-rights abuse). No action on limits on money.",
-   "last_success": "2026-12-03"
+   "note": "Nothing after Nov 30 on the page; no action on limits on money.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "Searches found no new action on tracked bills. Current funding runs through Dec 11 (P.L. 119-103).",
-   "last_success": "2026-12-03"
+   "note": "Searches found no new action on tracked bills. Government funding runs through Dec 11; none of the 12 regular spending bills is law.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
-   "note": "The Dec 2 hearing on the future of financial services (fintech, bank and consumer-group witnesses) proposed no limits on money; no markup scheduled.",
-   "last_success": "2026-12-03"
+   "note": "No events after the Dec 1-2 hearings; no markup scheduled.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Checked",
-   "note": "Today's (Dec 3) hearing covers technology export controls with Nvidia's chief executive, not money.",
-   "last_success": "2026-12-03"
+   "note": "Dec 3 hearing covered technology export controls. Ranking Member's Dec 2 letter and Sen. Banks's Dec 1 letter asked regulators about the United Fidelity failure (context).",
+   "last_success": "2026-12-04"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Partial",
-   "note": "The reports page blocked automated reading; searches found only the Nov 18 legal decision on the OCC stablecoin rule (tracked context).",
-   "last_success": "2026-12-03"
+   "note": "The reports page blocked automated reading; searches found nothing new on payments or deposits.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Not checked",
-   "note": "Site didn't load; searches found no new reports on payments, stablecoins or capital flows.",
+   "note": "Site didn't load and searches returned nothing.",
    "last_success": "2026-11-29"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Partial",
-   "note": "Searches found only the tracked Texas prefiled bills.",
-   "last_success": "2026-12-03"
+   "note": "Searches found only tracked Texas prefiled bills and older CBDC bills.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
-   "note": "IMF news loaded (Dec 2: AI and monetary policy, country reviews including the Philippines, Sri Lanka and Syria); the eLibrary wasn't read. Nothing new on capital flow measures.",
-   "last_success": "2026-12-03"
+   "note": "IMF news loaded (Dec 2-3: Sri Lanka, Philippines, AI and monetary policy); the eLibrary wasn't read. Nothing new on capital flow measures.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Checked",
-   "note": "Dec 1-2 working papers on high public debt and GDP data; nothing on payment limits.",
-   "last_success": "2026-12-03"
+   "note": "Nothing new on payment limits since the Dec 1-2 working papers.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
-   "note": "No items beyond those already noted (G-SIB list, 2027 priorities, cross-border payments report).",
-   "last_success": "2026-12-03"
+   "note": "No items beyond those already noted.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Checked",
-   "note": "No new statements on payment rules since the October plenary.",
-   "last_success": "2026-12-03"
+   "note": "Dec 1: Mutual Evaluation Report of the United States (new item).",
+   "last_success": "2026-12-04"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Checked",
-   "note": "No change since the Dec 2 progress report; no holding cap set. Trilogue rounds reported for Dec 3 and Dec 16.",
-   "last_success": "2026-12-03"
+   "note": "No change since the Dec 2 progress report; no holding cap set. No public outcome found for the reported Dec 3 trilogue round; next round reported for Dec 16.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Checked",
    "note": "No decision yet; the Bank and HM Treasury still say they will set out next steps in 2026.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
    "note": "Home page loaded; nothing on payment limits.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Checked",
-   "note": "News page shows nothing after Nov 19; nothing on payment limits.",
-   "last_success": "2026-12-03"
+   "note": "Nothing new on payment limits.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Checked",
    "note": "Still last updated May 2026.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
    "note": "Searches found no new papers on capital controls or payment limits.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Dec 1 posts on a UN shipping carbon tax and Walter Williams; nothing on limits on money.",
-   "last_success": "2026-12-03"
+   "note": "No new posts on limits on money.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Checked",
-   "note": "Dec 1-2 posts on Fed leadership and state disaster incentives; nothing on limits on money.",
-   "last_success": "2026-12-03"
+   "note": "Nothing new on limits on money.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Partial",
    "note": "Searches found nothing new on capital controls.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
    "note": "Searches found nothing relevant.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "Nothing on capital controls.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Nov 30 comment letter asking the Fed to clarify capital treatment of stablecoin exposures; nothing proposing limits on money.",
-   "last_success": "2026-12-03"
+   "note": "Dec 2-4 items on stress testing and the prudential regulators hearing; nothing proposing limits on money.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
-   "note": "No posts after Nov 6.",
-   "last_success": "2026-12-03"
+   "note": "No new posts.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Partial",
-   "note": "Searches found no new law-firm alerts beyond those tracked; a Dec 2 regulatory digest listed the Dec 1 hearing and a House task-force staff report on Treasury-market resilience (no limits on money).",
-   "last_success": "2026-12-03"
+   "note": "Searches found no new law-firm alerts beyond tracked FinCEN items.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Checked",
-   "note": "The latest videos (Nov 26 to Dec 3) cover politics, culture, phone security and gun rights; none claims new limits on money.",
-   "last_success": "2026-12-03"
+   "note": "Latest videos (to Dec 4) cover politics, culture, phone security and gun rights; the Dec 3 radio hour on bank encryption makes no claim about limits on money.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "glennbeck.com",
    "url": null,
    "status": "Partial",
    "note": "Blocked as usual; searches found only the tracked 'Capital Controls' special.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "IRS remittance tax guidance",
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Checked",
    "note": "No final regulations found.",
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "No new claims from widely followed commentators that U.S. capital controls are coming.",
-   "last_success": "2026-12-03"
+   "note": "No new claims from widely followed commentators that U.S. capital controls are coming; results repeat older Odd Lots, Grant Williams and Napier segments.",
+   "last_success": "2026-12-04"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals. Binance's Dec 1 pause lasted about 34 minutes (technical). Paraguay had not yet announced Ueno Bank deposit transfers after its Dec 2 deadline.",
-   "last_success": "2026-12-03"
+   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals. Iran froze withdrawals at eight crypto exchanges for Dec 5-8; Cliffwater capped private credit fund withdrawals (both tracked).",
+   "last_success": "2026-12-04"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "No new currency or capital measures found beyond tracked items; Iran's rial kept weakening.",
-   "last_success": "2026-12-03"
+   "note": "New: South Korea's crypto transfer reporting (Dec 3) and Iran's crypto withdrawal freeze; Paraguay moved more Ueno deposits. No other new measures found.",
+   "last_success": "2026-12-04"
   }
  ],
  "raise_level_triggers": [
@@ -9378,7 +9658,8 @@
   "Officials proposing withdrawal delays, 'speed bumps' or caps on fast or automated (AI-driven) deposit outflows, rather than faster Fed lending to banks, in response to quicker bank runs.",
   "Any U.S. proposal to cap stablecoin transfers or to require approval to convert dollars into stablecoins or send them abroad, as Thailand and Nigeria have done.",
   "A final customer due diligence rule or guidance that requires banks to close or refuse accounts based on immigration status, rather than only allowing risk-based questions.",
-  "An executive order, rule or bill that carries out the President's Nov 20 plan to bar or tax U.S. companies' data centers abroad, or any similar limit that reaches individuals' investments or transfers abroad."
+  "An executive order, rule or bill that carries out the President's Nov 20 plan to bar or tax U.S. companies' data centers abroad, or any similar limit that reaches individuals' investments or transfers abroad.",
+  "A U.S. rule or bill requiring crypto firms to report every transfer to a self-hosted wallet or abroad, as South Korea now does, or limiting where Americans may send coins."
  ],
  "live_page": "https://brentwhichel.github.io/capital-controls-monitor/"
 }
