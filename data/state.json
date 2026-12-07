@@ -288,7 +288,7 @@
    "why_it_matters": "This is the only live federal framework that requires advance notice for, or outright bans, Americans' investments abroad. It now rests on a statute instead of an executive order, so it is more durable. The proposal widens the countries and sectors covered and lets Treasury add more technology categories through notice and comment. It also reaches indirect routes (fund-of-funds and LP stakes, structures that hide a U.S. person's role) and makes 'reasonable and diligent inquiry' a compliance duty.",
    "why_it_might_not": "It is targeted at national security. It covers only specified technology activities by entities linked to six named countries, and it does not limit ordinary payments, bank lending, custody or deposits. Treasury reports only about 100 notifications in roughly 21 months of the existing program. For most Americans it limits nothing about moving or holding money.",
    "next_milestone": {
-    "what": "Comment deadline; final rule and effective date to follow (date unconfirmed)",
+    "what": "Comment period closes today; a final rule and effective date would follow (no date set)",
     "date": "2026-12-07"
    },
    "sources": [
@@ -329,7 +329,7 @@
      "stage": "Proposal"
     }
    ],
-   "updated_on": "2026-11-04",
+   "updated_on": "2026-12-07",
    "plain": "A federal plan would bar Americans from some investments in tech firms tied to six countries and make them report others. It does not limit normal payments or bank accounts."
   },
   "brookings-liang-neiman-stablecoins-after-genius": {
@@ -8964,6 +8964,72 @@
      "stage": "In effect"
     }
    ]
+  },
+  "intl-nigeria-fx-dealer-tiers-2026-12": {
+   "id": "intl-nigeria-fx-dealer-tiers-2026-12",
+   "section": "international",
+   "headline": "Nigeria's central bank sorts currency dealers into three tiers, caps what non-bank dealers may sell each resident at $100,000 a quarter, and bans currency brokers",
+   "date": "2026-12-02",
+   "org": "Central Bank of Nigeria",
+   "what_changed": "On Dec 2, 2026, the Central Bank of Nigeria (CBN) issued a circular, effective the same day, that splits foreign-exchange dealers into three categories: banks (Category 1), non-bank dealers with at least 20 billion naira of capital (Category 2) and non-bank dealers with at least 10 billion naira (Category 3). Category 2 dealers may sell a resident up to $100,000 a quarter, on at most two new Form Cs of $50,000 each, with limits counted against the resident's Bank Verification Number across the whole financial system. Brokerage, aggregation and intermediation in the official currency market are banned, all dealers must report in real time, and earlier approvals for non-bank cross-border currency dealing lapse on Feb 28, 2027. A second Dec 2 circular sets a framework for foreign money transfer operators to send money into Nigeria through approved partners.",
+   "summary": "The CBN says the goals are better price discovery and transparency, more formal remittance inflows and 'full transaction visibility.' The rules open a licensed route for payment companies and fintechs to sell foreign currency outside banks, but they also put a system-wide cap on what that route may sell each person, require real-time reporting and route all naira from these deals through designated accounts. Personal travel and school-fee allowances under Nigeria's existing foreign-exchange manual are unchanged, according to a fintech explainer. No company is yet operating as a Category 2 dealer, since firms need the capital and CBN approval first. This follows Nigeria's Nov 5 rule requiring approval to swap naira for dollar stablecoins (tracked).",
+   "plain": "Nigeria set new rules for companies that sell dollars. Some can now sell each person up to $100,000 every three months, and middlemen are banned. This is in Nigeria, not the U.S.",
+   "control_type": "Permission",
+   "affected": "Sector or group",
+   "stage": "In effect",
+   "tier": 2,
+   "signal_numbers": [
+    7,
+    8
+   ],
+   "direction": "Neutral",
+   "evidence": "Official document",
+   "us_link": "None. Nigeria has long rationed foreign currency; no U.S. rule caps how many dollars or foreign currency a person may buy, or ties such limits to a national ID number.",
+   "why_it_matters": "It shows a common pattern in currency-control countries: a new channel for buying dollars is opened, but with a per-person cap tracked by a national ID across every provider, real-time reporting and a ban on middlemen.",
+   "why_it_might_not": "It mainly restructures who may deal in foreign currency in Nigeria and partly widens access beyond banks; it doesn't change the bank channel or personal travel allowances, and it has no counterpart in U.S. law or proposals.",
+   "next_milestone": {
+    "what": "Earlier approvals for non-bank cross-border currency dealing lapse; firms must qualify under the new categories",
+    "date": "2027-02-28"
+   },
+   "sources": [
+    {
+     "title": "Circular on the Categorisation of the Foreign Exchange Authorised Dealers' Ecosystem (TED/FEM/FPC/PUB/001/006)",
+     "url": "https://www.cbn.gov.ng/Out/2026/CCD/FX%20DEALERS%20CATEGORISATION%2002122026.pdf",
+     "publisher": "Central Bank of Nigeria",
+     "date": "2026-12-02",
+     "primary": true
+    },
+    {
+     "title": "CBN splits FX dealers into three tiers, sets N20bn minimum capital for non-banks",
+     "url": "https://businessaffairs.com.ng/cbn-splits-fx-dealers-into-three-tiers-sets-n20bn-minimum-capital-for-non-banks/",
+     "publisher": "Business Affairs",
+     "date": "2026-12-03",
+     "primary": false
+    },
+    {
+     "title": "Nigeria's new FX dealer rules, explained",
+     "url": "https://daya.co/blog/cbn-fx-dealer-rules-december-2026",
+     "publisher": "Daya",
+     "date": "2026-12-03",
+     "primary": false
+    }
+   ],
+   "quote": {
+    "text": "Brokerage, aggregation and intermediation within the NFEM are prohibited",
+    "source_url": "https://businessamlive.com/cbn-sets-%e2%82%a620bn-capital-floor-for-bon-bank-fx-dealers-caps-sales-at-100000/"
+   },
+   "first_seen": "2026-12-07",
+   "updated_on": "2026-12-07",
+   "last_change": "2026-12-02",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-07",
+     "status": "NEW",
+     "stage": "In effect"
+    }
+   ]
   }
  },
  "levels": [
@@ -9098,46 +9164,46 @@
   {
    "date": "2026-12-06",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-07",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; the only changes since yesterday's report are abroad: India's central bank froze withdrawals at two small failing cooperative banks and eased some of its October rupee-support steps.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review, alongside the FDIC's and the NCUA's final GENIUS Act rules (the Act takes effect Jan 18); FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closes for comment Dec 7; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the India and Iran withdrawal blocks are abroad; private credit funds' withdrawal caps are their own contract terms; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Changes since the Dec 5 report: from the close of business Dec 4, India's central bank barred all withdrawals for six months at two small cooperative banks with liquidity problems (new; nearly all depositors insured); and on Dec 3 it partially rolled back its October rupee-support measures, letting state oil firms buy half their dollars on the open market again (eased). Also checked, as of about 7:25 AM EST on a weekend: Iran's block on rial withdrawals at eight crypto exchanges began Dec 5 as scheduled and is due to end Dec 8 (details added); FinCEN, Treasury, OFAC, the Fed, FDIC, OCC, SEC, CFPB and the White House posted nothing new on limits on money after Dec 4; the FDIC lists no bank failure after Nov 27; the Federal Register's public inspection list is closed until Dec 7; no tracked bill moved, and government funding still runs out Dec 11; and Glenn Beck's latest shows and videos made no claims about limits on money.",
-  "flags_lede": "What's new or changed since the previous report on Dec 5, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; the only change found since yesterday's report is abroad: Nigeria's central bank restructured its currency dealers, capping what non-bank dealers may sell each resident at $100,000 a quarter.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review, alongside the FDIC's and the NCUA's final GENIUS Act rules (the Act takes effect Jan 18); FinCEN's customer due diligence proposal is open for comment until Jan 19; comments on Treasury's wider outbound-investment proposal close today, Dec 7, with a final rule to follow; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Nigeria, India and Iran measures are abroad; private credit funds' withdrawal caps are their own contract terms; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Change since the Dec 6 report: Nigeria's central bank put a Dec 2 circular into effect that sorts currency dealers into three tiers, lets licensed non-bank dealers sell each resident up to $100,000 a quarter (counted across all providers by national bank ID), bans currency brokers and requires real-time reporting (new; first found today). Also checked, as of about 7:35 AM EST on Monday: Iran's block on rial withdrawals at eight crypto exchanges is still scheduled to end at midday Dec 8; FinCEN, Treasury, OFAC, the Fed, FDIC, OCC, SEC, CFPB, CFTC and the White House posted nothing new on limits on money after Dec 4; the FDIC lists no bank failure after Nov 27; today's Federal Register issue has nothing from FinCEN or the banking agencies on deposits or transfers, and the public inspection list reopens at 8:45 AM; comments on Treasury's outbound-investment proposal close today; no tracked bill moved, and government funding still runs out Dec 11; and Glenn Beck's latest shows made no new claims about limits on money.",
+  "flags_lede": "What's new or changed since the previous report on Dec 6, 2026.",
   "flags": [
    {
-    "id": "intl-india-rbi-coop-bank-freeze-2026-12",
+    "id": "intl-nigeria-fx-dealer-tiers-2026-12",
     "movement": "NEW"
-   },
-   {
-    "id": "intl-india-forex-measures-rollback-2026-12",
-    "movement": "EASED"
    }
   ],
-  "sources_checked_through": "2026-12-06T07:25:00-05:00",
-  "refreshed_at": "2026-12-06T06:23:06-06:00",
+  "sources_checked_through": "2026-12-07T07:35:00-05:00",
+  "refreshed_at": "2026-12-07T06:21:41-06:00",
   "plain": {
-   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's news is from India, and none of it is about the U.S.",
-   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Today's changes are in India: two small banks were frozen, and some money rules got easier.",
+   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's only news is from Nigeria, and it is not about the U.S.",
+   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Today's change is in Nigeria, where new rules cap how many dollars some companies can sell each person.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or holds on accounts when a bank fails.",
     "Bans on foreign banks or firms reaching payment apps or coin firms that many Americans use."
    ],
-   "changes_lede": "Two changes, both in India. Neither one limits how Americans use their money."
+   "changes_lede": "One change, in Nigeria. It does not limit how Americans use their money."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
   {
    "date": "2026-12-07",
-   "what": "Comments due on Treasury COINS Act outbound investment proposed rule",
+   "what": "Comments due today on Treasury COINS Act outbound investment proposed rule",
    "item_id": "2026-21786",
    "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21786/outbound-investment-security-program-regulations"
   },
@@ -9304,6 +9370,11 @@
    "url": "https://en.yna.co.kr/view/AEN20261123005700320"
   },
   {
+   "date": "2027-02-28",
+   "what": "Nigeria: earlier approvals for non-bank cross-border currency dealing lapse under the CBN's Dec 2 dealer circular",
+   "url": "https://www.cbn.gov.ng/Out/2026/CCD/FX%20DEALERS%20CATEGORISATION%2002122026.pdf"
+  },
+  {
    "date": "2027-03-01",
    "what": "Planned FinCEN NPRM on revised customer due diligence rules (agenda target 03/2027)",
    "item_id": "fincen-1506-AB60-cdd-revisions",
@@ -9404,190 +9475,190 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Partial",
-   "note": "The list is closed for the weekend and returns Monday, Dec 7, at 8:45 AM EST; Friday's filings were checked in the last run.",
+   "note": "Checked at about 7:30 AM EST: the list reopens Monday, Dec 7, at 8:45 AM EST, after this run; Friday's filings were checked earlier.",
    "last_success": "2026-12-05"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Searches found only tracked FinCEN items (MEXC extension, UBL UAE proposal); no rule on deposits, withdrawals or transfers.",
-   "last_success": "2026-12-06"
+   "note": "The Dec 7 issue (102 documents) has nothing from FinCEN, OFAC or the banking agencies on deposits, withdrawals or transfers; Treasury's only entry is a customs airport rule.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
-   "note": "The Dec 6 list loaded but was cut off before the Treasury and banking-agency entries; site searches found nothing new beyond the tracked stablecoin and AML rules under review.",
+   "note": "The Dec 6 list loaded but was cut off before the Treasury and banking-agency entries; nothing new found beyond the tracked stablecoin and AML rules under review.",
    "last_success": "2026-12-05"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
-   "note": "The 2026 agenda is still current; nothing new beyond the entries already tracked.",
-   "last_success": "2026-12-06"
+   "note": "The 2026 agenda is still current; nothing new beyond tracked entries.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
-   "note": "Home page only. Dockets: outbound investment closes Dec 7; UBL UAE (FINCEN-2026-0331) Jan 4; customer due diligence Jan 19; FDIC deposit insurance Feb 3.",
-   "last_success": "2026-12-06"
+   "note": "Home page only. Dockets: outbound investment closes today, Dec 7; UBL UAE (FINCEN-2026-0331) Jan 4; customer due diligence Jan 19; FDIC deposit insurance Feb 3.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "Nothing after the Dec 4 education item; nothing on limits on money.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
-   "note": "Page unchanged: comments on the COINS Act proposal are due Dec 7; no extension found.",
-   "last_success": "2026-12-06"
+   "note": "Page unchanged; comments on the COINS Act proposal close today, Dec 7; no extension found.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
    "note": "Nothing after the Dec 2 Iran-related designation.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
    "note": "Nothing after the Dec 4 MEXC effective-date extension (tracked).",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "Landing page only; nothing new on limits on money.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "No new remarks on stablecoins, payments or capital flows.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Dec 4: FFIEC bank rating system changes and a bank application; nothing on deposits, withdrawals or payments.",
-   "last_success": "2026-12-06"
+   "note": "Nothing after Dec 4 (rating-system changes and a bank application); nothing on deposits, withdrawals or payments.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
-   "note": "No new speeches after Nov 25.",
-   "last_success": "2026-12-06"
+   "note": "No new speeches after Nov 25 and no new testimony; the Fed's Dec 8-9 meeting is next.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "The November 2026 report is tracked; nothing newer.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
    "status": "Checked",
-   "note": "No release since Dec 3 (primary credit about $9.3 billion, no emergency facility); next release Dec 10.",
-   "last_success": "2026-12-06"
+   "note": "No release since Dec 3; next release Dec 10.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Dec 4: list of banks examined for CRA compliance; nothing on deposit holds or withdrawal limits.",
-   "last_success": "2026-12-06"
+   "note": "Nothing after Dec 4 (CRA exam list); nothing on deposit holds or withdrawal limits.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
-   "note": "No failure after United Fidelity Bank (Nov 27), the seventh of 2026.",
-   "last_success": "2026-12-06"
+   "note": "No failure after United Fidelity Bank (Nov 27), the seventh of 2026; no December failures.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
    "note": "Nothing after the Dec 2 letters; nothing on deposits or withdrawals.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
-   "note": "Dec 4: statement on the bank rating system changes. Nothing on limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Nothing after the Dec 4 rating-system statement; nothing on limits on money.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Dec 4: two enforcement cases; nothing on fund redemptions or limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Nothing after the Dec 4 enforcement cases; nothing on fund redemptions.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "Nothing new on limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Nothing after Dec 2; nothing on limits on money.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "List page shows nothing new on withdrawals or limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Dec 3-4: event-contract rules and a retail-protection proposal; nothing on withdrawals or limits on money.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Dec 4: a proclamation, an order renaming California geographic features and nominations; nothing on limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Pearl Harbor Remembrance Day proclamation and Dec 4 items; nothing on limits on money.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "Searches found no new action on tracked bills. Government funding runs through Dec 11.",
-   "last_success": "2026-12-06"
+   "note": "Home page and searches found no new action on tracked bills. Government funding runs through Dec 11.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
    "note": "No events after the Dec 1-2 hearings; no markup scheduled.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Checked",
-   "note": "No hearing after the Dec 3 export-controls hearing; nothing on limits on money.",
-   "last_success": "2026-12-06"
+   "note": "No new hearing; nothing on limits on money.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Partial",
-   "note": "The reports page blocked the fetch; site searches found no new reports on payments or deposits.",
-   "last_success": "2026-12-05"
+   "note": "Home page loaded; no new reports on payments or deposits found.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "CRS reports",
@@ -9600,176 +9671,176 @@
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Partial",
-   "note": "Home page only; searches found only tracked Texas prefiled bills and older CBDC bills.",
-   "last_success": "2026-12-06"
+   "note": "Home page only; searches found only tracked Texas prefiled bills.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
-   "note": "IMF news and publications pages loaded (Dec 2-4: Guinea-Bissau, Sri Lanka, Central America); nothing new on capital flow measures. The eLibrary wasn't checked.",
-   "last_success": "2026-12-06"
+   "note": "IMF news and publications pages loaded; nothing new on capital flow measures. The eLibrary didn't load.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Checked",
-   "note": "Dec 3 speeches and the December Quarterly Review; nothing on payment limits.",
-   "last_success": "2026-12-06"
+   "note": "Nothing new on payment limits since the December Quarterly Review.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
-   "note": "Nothing new beyond the Nov 30 derivatives report and a consultation open to Jan 8; nothing on payment limits.",
-   "last_success": "2026-12-06"
+   "note": "Nothing new on payment limits.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Checked",
    "note": "Nothing after the Dec 1 U.S. review (tracked).",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Checked",
    "note": "No new announcement on holding limits; next trilogue round reported for Dec 16.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Checked",
-   "note": "No decision yet; next steps still due in 2026.",
-   "last_success": "2026-12-06"
+   "note": "No decision yet; still due in 2026.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
    "note": "Nothing new on payment limits.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Checked",
    "note": "Nothing new on payment limits; domestic stability buffer decision Dec 17.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Checked",
    "note": "Still last updated May 2026.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Checked",
-   "note": "Papers page loaded: new November papers on stablecoin facts and on a mobile-money tax in Tanzania; nothing proposing limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Papers page loaded; nothing proposing limits on money.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Recent posts cover other topics; nothing on limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Recent posts cover other topics.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Checked",
    "note": "Nothing new on limits on money.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Partial",
-   "note": "Home page loaded (Dec 3: chip export controls and government holdings); nothing on capital controls.",
-   "last_success": "2026-12-06"
+   "note": "Home page loaded; nothing on capital controls.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
    "note": "Home page loaded; nothing relevant.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "Nothing on capital controls.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Dec 5: statement on CAMELS rating changes and the weekly newsletter; nothing proposing limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Nothing proposing limits on money.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
    "note": "No new posts.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Partial",
    "note": "Front page and searches found no new law-firm alerts on limits on money beyond tracked items.",
-   "last_success": "2026-12-06"
+   "last_success": "2026-12-07"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Checked",
-   "note": "Latest videos (to Dec 6) cover politics, phone security, gun rights and culture; no claims about limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Channel loaded; latest videos and the Dec 4 show (Europe, Christmas, family) made no new claims about limits on money. His November 'Capital Controls' special is already tracked.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "glennbeck.com",
    "url": null,
    "status": "Partial",
-   "note": "Blocked as usual; Dec 4 show write-ups cover Nvidia and Christmas topics, not limits on money.",
-   "last_success": "2026-12-06"
+   "note": "Blocked as usual; podcast-note write-ups of the Dec 4 show checked instead.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "IRS remittance tax guidance",
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Checked",
-   "note": "No final regulations found.",
-   "last_success": "2026-12-06"
+   "note": "No final regulations found; IRS newsroom's latest item (Dec 3) is on the Saver's Match.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "No new claims that U.S. capital controls are coming; a recurring 'bank strike' social-media rumor is about a protest withdrawal, not a limit.",
-   "last_success": "2026-12-06"
+   "note": "No new claims that U.S. capital controls are coming.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals. India froze withdrawals at two cooperative banks (new item); LBank paused one blockchain's deposits and withdrawals for technical reasons.",
-   "last_success": "2026-12-06"
+   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals; Iran's crypto-exchange block runs to Dec 8 as scheduled.",
+   "last_success": "2026-12-07"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "India partially rolled back rupee-support steps (new item); Iran's crypto-exchange withdrawal block began Dec 5 as scheduled (updated).",
-   "last_success": "2026-12-06"
+   "note": "Nigeria's Dec 2 currency-dealer circular (new item); no other new measures found.",
+   "last_success": "2026-12-07"
   }
  ],
  "raise_level_triggers": [
