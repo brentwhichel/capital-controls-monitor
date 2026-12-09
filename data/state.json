@@ -2054,12 +2054,12 @@
   "intl-ecb-digital-euro-holding-limits": {
    "id": "intl-ecb-digital-euro-holding-limits",
    "section": "international",
-   "headline": "ECB says digital euro holding limits up to EUR 3,000 would contain bank outflows; who sets the cap is still in trilogue",
-   "date": "2026-10-06",
+   "headline": "ECB President says each person's digital euro holdings will be capped at around EUR 3,000; the EU law that would set the cap is still in talks",
+   "date": "2026-12-09",
    "org": "European Central Bank; European Parliament and Council",
-   "who": "Piero Cipollone, ECB Executive Board member (leads digital euro project)",
-   "what_changed": "Cipollone presented ECB analysis of holding limits of EUR 500-3,000 and confirmed a 12-month pilot from H2 2027 aiming at first issuance in 2029, if legislation is done by end-2026.",
-   "summary": "The digital euro would carry a per-person cap on holdings, explicitly to stop savers moving too much money out of banks in a crisis. The ECB says limits up to EUR 3,000 would cause no aggregate outflow under normal conditions; Cipollone said figures were illustrative, not a decision. Reporting says the cap will not be written into the law itself; the ECB would recommend it and legislators would decide, and Parliament wants the Commission to set it on ECB advice while the Council wants to set it itself. The ECB is also exploring conditional payments as a future feature. The seventh round of political talks (trilogue) began Nov 18 and ended at 4:30 a.m. on Nov 19 after more than 14 hours without a deal, ANSA reported; sticking points included whether people hit by other countries' sanctions that the EU doesn't recognize can still use the digital euro, and the fee model for merchants. Negotiators plan another meeting, and the Irish presidency still aims for a political agreement by the end of 2026. Reports said the method for setting the holding limit, and who sets it, is still open. CriptoNoticias reported on Nov 17 that without a deal this year the file would pass to the next Council presidency, which could push the launch to 2030. On Nov 26, EU leaders' European Council nominated Pablo Hernández de Cos, general manager of the Bank for International Settlements and a former Bank of Spain governor, to succeed ECB President Christine Lagarde, whose term ends in February 2027; the European Parliament and the ECB's Governing Council must be consulted first. CoinDesk reported he favors tokenized bank deposits and has questioned whether stablecoins can work as money at scale, and Ledger Insights noted the ECB's leaders could matter for the holding cap if the law leaves the figure to the ECB. He has not announced a view on the cap. On Dec 2 the ECB published its first progress report on this project phase (Nov 2025 to Oct 2026): a pilot with Eurosystem staff as users and 36 payment providers starts in the second half of 2027, using a 'beta' digital euro without legal-tender status. It set no holding cap. Further trilogue rounds are planned for Dec 3 and Dec 16, according to Agence Europe as cited by trade press.",
+   "who": "Christine Lagarde, ECB President (remarks at a Financial Times event, Dec 9); Piero Cipollone, ECB Executive Board member (leads the digital euro project)",
+   "what_changed": "On Dec 9, 2026, ECB President Christine Lagarde told a Financial Times event that the amount of digital euro held by any account or person will be capped at around 3,000 euros (about $3,250), saying this answers banks' fears that the digital euro would drain their deposits, Reuters reported. On Oct 6, Executive Board member Piero Cipollone had presented ECB analysis of holding limits of EUR 500-3,000 and called the figures illustrative; he also confirmed a 12-month pilot from the second half of 2027, aiming at first issuance in 2029 if the law is done by the end of 2026.",
+   "summary": "The digital euro would carry a per-person cap on holdings, explicitly to stop savers moving too much money out of banks in a crisis. Lagarde's Dec 9 figure of around EUR 3,000 is the ECB's firmest public number so far; earlier ECB analysis said limits up to EUR 3,000 would cause no aggregate outflow under normal conditions, and Cipollone had called the figures illustrative. The figure is the ECB's view, not law. Reporting says the cap will not be written into the law itself; the ECB would recommend it and legislators would decide, and Parliament wants the Commission to set it on ECB advice while the Council wants to set it itself. The ECB is also exploring conditional payments as a future feature. The seventh round of political talks (trilogue) began Nov 18 and ended at 4:30 a.m. on Nov 19 after more than 14 hours without a deal, ANSA reported; sticking points included whether people hit by other countries' sanctions that the EU doesn't recognize can still use the digital euro, and the fee model for merchants. Negotiators plan another meeting, and the Irish presidency still aims for a political agreement by the end of 2026. Reports said the method for setting the holding limit, and who sets it, is still open. CriptoNoticias reported on Nov 17 that without a deal this year the file would pass to the next Council presidency, which could push the launch to 2030. On Nov 26, EU leaders' European Council nominated Pablo Hernández de Cos, general manager of the Bank for International Settlements and a former Bank of Spain governor, to succeed ECB President Christine Lagarde, whose term ends in February 2027; the European Parliament and the ECB's Governing Council must be consulted first. CoinDesk reported he favors tokenized bank deposits and has questioned whether stablecoins can work as money at scale, and Ledger Insights noted the ECB's leaders could matter for the holding cap if the law leaves the figure to the ECB. He has not announced a view on the cap. On Dec 2 the ECB published its first progress report on this project phase (Nov 2025 to Oct 2026): a pilot with Eurosystem staff as users and 36 payment providers starts in the second half of 2027, using a 'beta' digital euro without legal-tender status. It set no holding cap. Further trilogue rounds are planned for Dec 3 and Dec 16, according to Agence Europe as cited by trade press.",
    "control_type": "Prohibition",
    "affected": "Sector or group",
    "stage": "Proposal",
@@ -2071,20 +2071,27 @@
    "direction": "Toward controls",
    "evidence": "Credible reporting",
    "momentum": "Mentioned by officials",
-   "official_acknowledgment": "Yes - ECB speech (text released by ECB per Econostream)",
+   "official_acknowledgment": "Yes - ECB President's public remarks on Dec 9 (Reuters) and an ECB Executive Board member's Oct 6 speech",
    "linked_bills_or_rules": "EU digital euro regulation (trilogue); ECB Pontes settlement service",
    "verdict": "Confirmed",
    "claim": "",
    "claimant": "",
    "claim_rating": "",
-   "why_it_matters": "It is the clearest live example of a major democracy designing a legal cap on how much public digital money one person can hold, justified by deposit-flight risk.",
+   "why_it_matters": "It is the clearest live example of a major democracy designing a cap on how much public digital money one person can hold, justified by deposit-flight risk, and the ECB President has now put a number on it.",
    "why_it_might_not": "Applies only in the euro area; the cap limits holdings of one instrument, not payments (wallets link to bank accounts); and the U.S. has moved to bar a Fed CBDC.",
    "us_link": "No identifiable U.S. link. Direct effect on Americans: none (affects euro-area users). A Fed CBDC is barred under recent U.S. legislation per news reports (see counter-signal).",
    "next_milestone": {
-    "what": "Next trilogue (date not announced); targeted political agreement on the digital euro law by the end of 2026 (stated target, not fixed)",
-    "date": "2026-12-31"
+    "what": "Next round of EU talks (trilogue) on the digital euro law, reported for Dec 16; a political deal is targeted by the end of 2026 but not fixed",
+    "date": "2026-12-16"
    },
    "sources": [
+    {
+     "title": "ECB's Lagarde says digital euro accounts will be capped at EUR 3,000",
+     "url": "https://live.euronext.com/en/financial-news/ecbs-lagarde-says-digital-euro-accounts-will-be-capped-eu3000",
+     "publisher": "Reuters (via Euronext)",
+     "date": "2026-12-09",
+     "primary": false
+    },
     {
      "title": "Sull'euro digitale trattative Ue nella notte, ma ancora fumata nera (EU digital euro talks run overnight, still no deal)",
      "url": "https://www.ansa.it/sito/notizie/economia/2026/11/19/sulleuro-digitale-trattative-ue-nella-notte-ma-ancora-fumata-nera_245ad49b-5eba-4e16-94b1-95bbcca4690c.html",
@@ -2157,22 +2164,27 @@
     }
    ],
    "quote": {
-    "text": "holding limits are effective in containing deposit outflows",
-    "source_url": "https://www.econostream-media.com/news/2026-10-06/ecb%E2%80%99s_cipollone:_digital_euro_need_not_trigger_aggregate_bank_deposit_outflows.html"
+    "text": "will be capped at around 3,000 euros",
+    "source_url": "https://live.euronext.com/en/financial-news/ecbs-lagarde-says-digital-euro-accounts-will-be-capped-eu3000"
    },
    "first_seen": "2026-11-04",
-   "last_change": "2026-10-06",
-   "status": "BASELINE",
+   "last_change": "2026-12-09",
+   "status": "ADVANCED",
    "open": true,
    "status_history": [
     {
      "date": "2026-11-04",
      "status": "BASELINE",
      "stage": "Proposal"
+    },
+    {
+     "date": "2026-12-09",
+     "status": "ADVANCED",
+     "stage": "Proposal"
     }
    ],
-   "updated_on": "2026-12-02",
-   "plain": "EU lawmakers and governments still haven't agreed on rules for a digital euro, such as a cap on how much each person could hold. Talks ended Nov 19 without a deal."
+   "updated_on": "2026-12-09",
+   "plain": "The head of Europe's central bank said each person could hold only about 3,000 euros (about $3,250) in digital euros. European leaders still have not agreed on the law."
   },
   "intl-fatf-r16-payment-transparency": {
    "id": "intl-fatf-r16-payment-transparency",
@@ -8247,13 +8259,13 @@
   "intl-boj-digital-money-speech-2026-11-27": {
    "id": "intl-boj-digital-money-speech-2026-11-27",
    "section": "international",
-   "headline": "Bank of Japan official says programmable money and AI agents could automate payments, urges safeguards, and confirms a retail digital yen pilot continues with no decision to issue",
-   "date": "2026-11-27",
+   "headline": "Bank of Japan starts tests turning banks' deposits at the central bank into digital tokens; no decision on a digital yen for the public",
+   "date": "2026-12-09",
    "org": "Bank of Japan",
-   "who": "Kazushige Kamiyama, Executive Director, Bank of Japan (keynote at an IMF seminar in Tokyo)",
-   "what_changed": "In a Nov 27 keynote at an IMF seminar in Tokyo, Bank of Japan Executive Director Kazushige Kamiyama said programmable money, combined with AI agents acting for households and firms, could let transactions run automatically, which makes it more important that digital money and payment systems stay trustworthy and secure. He described the bank's DLT Sandbox Project, built with banks that hold accounts at the Bank of Japan, which is examining tokenized central bank money for cross-border payments, interbank settlement and tokenized government bonds. He said the bank continues work on a retail central bank digital currency, including a pilot with private firms, but no decision has been made to issue one; it also takes part in the BIS's Project Agorá.",
-   "summary": "The speech is a progress report, not a new policy. It describes tests of digital money mainly for banks and markets, and confirms Japan has not decided on digital cash for the public. Reuters summarized it as a call for safeguards against digital money and AI risks. It sets no limits on anyone's money.",
-   "plain": "A leader at Japan's central bank said money with built-in rules and AI helpers could make payments run on their own, so safety matters. Japan is still testing digital cash and has not decided to make it.",
+   "who": "Bank of Japan (DLT sandbox with banks that hold accounts at the central bank); Kazushige Kamiyama, Executive Director (Nov 27 keynote at an IMF seminar in Tokyo)",
+   "what_changed": "On Dec 9, 2026, the Bank of Japan began technical trials of turning the current-account deposits that banks hold at the central bank into tokens that can be settled instantly on a blockchain, for interbank settlement, cross-border payments and tokenized government bonds, according to Nikkei as reported by other outlets. Separately, 41 Japanese banks plan a pilot in January 2027 using customer deposit tokens for transfers and interbank settlement. On Nov 27, Executive Director Kazushige Kamiyama described this sandbox work, said programmable money combined with AI agents could let transactions run automatically, and said no decision has been made to issue a retail digital yen.",
+   "summary": "The trials use money that banks keep at the central bank, not ordinary people's accounts, and test faster settlement between banks. The 41-bank pilot is a private-sector project. Japan has not decided to issue digital cash for the public, and nothing reported sets limits or conditions on anyone's money.",
+   "plain": "Japan's central bank started tests that turn money banks keep with it into digital tokens. This is for banks, not for regular people, and Japan has not decided to make digital cash.",
    "quote": {
     "text": "innovation must go hand in hand with trust",
     "source_url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf"
@@ -8266,17 +8278,31 @@
     6
    ],
    "direction": "Neutral",
-   "evidence": "Official document",
+   "evidence": "Credible reporting",
    "momentum": "Mentioned by officials",
    "verdict": "Confirmed",
    "us_link": "The U.S. bars the Fed from issuing a retail digital dollar through 2030 (tracked); U.S. banks are building tokenized deposits (tracked), and Fed Governor Waller spoke on payments and tokenized markets on Nov 17.",
    "why_it_matters": "Programmable money is one of the early signals this monitor tracks, because rules built into money could in principle be set by someone other than the payer. Japan is a major economy still piloting digital cash for the public.",
-   "why_it_might_not": "It is a speech about tests mostly for banks; the official stressed trust and safeguards, and Japan has made no decision to issue digital cash.",
+   "why_it_might_not": "The tests cover money banks hold at the central bank, not the public's accounts; the official stressed trust and safeguards, and Japan has made no decision to issue digital cash.",
    "next_milestone": {
-    "what": "Bank of Japan DLT sandbox results and any decision on a retail digital yen (no dates given)",
+    "what": "41 Japanese banks start a customer deposit-token pilot in January 2027 (reported); no date for a decision on a digital yen for the public",
     "date": null
    },
    "sources": [
+    {
+     "title": "Bank of Japan begins testing tokenized deposits for blockchain settlements",
+     "url": "https://crypto.news/bank-of-japan-begins-testing-tokenized-deposits-for-blockchain-settlements/",
+     "publisher": "crypto.news (citing Nikkei)",
+     "date": "2026-12-08",
+     "primary": false
+    },
+    {
+     "title": "Japan to Launch Tokenized Deposit Pilot With 41 Banks in January 2027",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/japan-launch-tokenized-deposit-pilot-133216658.html",
+     "publisher": "CCN via Yahoo Finance",
+     "date": "2026-12-09",
+     "primary": false
+    },
     {
      "title": "Digital Money and Payments: Transitioning Toward a New Paradigm (keynote speech)",
      "url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf",
@@ -8293,14 +8319,19 @@
     }
    ],
    "first_seen": "2026-11-29",
-   "updated_on": "2026-11-29",
-   "last_change": "2026-11-27",
-   "status": "NEW",
+   "updated_on": "2026-12-09",
+   "last_change": "2026-12-09",
+   "status": "ADVANCED",
    "open": true,
    "status_history": [
     {
      "date": "2026-11-29",
      "status": "NEW",
+     "stage": "Study or pilot"
+    },
+    {
+     "date": "2026-12-09",
+     "status": "ADVANCED",
      "stage": "Study or pilot"
     }
    ]
@@ -9367,11 +9398,15 @@
  "report": {
   "date": "2026-12-09",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; the changes found since yesterday's report are abroad or in the private sector: Sri Lanka will keep its limits on residents' outward capital transfers past Dec 19, a large UK bank launched tokenized deposits for business clients, and a U.S. bank group said banks should be able to restrict or suspend outside AI agents in customer accounts.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review (confirmed on today's full review list), alongside the FDIC's and the NCUA's final GENIUS Act rules; the FDIC board meets Dec 10 to vote on its final GENIUS Act rule, and the Act takes effect Jan 18; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closed for comment on Dec 7, with a final rule to follow; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Sri Lanka, Russia, Nigeria, India and Iran measures are abroad; private credit funds' withdrawal caps are their own contract terms; the bank group's AI-agent principles are an industry view, not a rule; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Changes since the Dec 8 report: Sri Lanka's Cabinet approved on Dec 8 new regulations to keep limits on residents' outward capital transactions when the current order expires Dec 19, with the new limits not yet published (new); Lloyds launched a tokenized-deposit wallet for selected UK business clients on Dec 7 (new); and the Bank Policy Institute published principles on Dec 8 saying banks should be able to deny, condition, restrict, monitor and suspend outside AI agents in customer accounts (added to the tracked AI-agents item). Also checked, as of about 7:30 AM EST on Wednesday: the White House review list loaded in full and still shows the FinCEN stablecoin-issuer, FDIC and NCUA GENIUS Act rules and the anti-money-laundering program rules pending, with nothing new from Treasury or the banking agencies; the FDIC board will vote Dec 10 on its final GENIUS Act rule and the capital rule; nothing from FinCEN or Treasury appears in today's or tomorrow's Federal Register; OFAC's Dec 8 actions were Iran oil-network and counterterrorism designations; the Fed's policy meeting ends today at 2 PM EST, after this run; the FDIC lists no bank failure after Nov 27; government funding still runs out Dec 11 and the Senate postponed its first stopgap vote; Iran's central bank said Dec 7 it may restore payment access for three compliant crypto exchanges, and no extension of the Dec 5-8 withdrawal block was reported; and Glenn Beck's latest shows (a guest-hosted Dec 8 show on politics and the shutdown) made no new claims about limits on money.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; the changes found since yesterday's report are abroad or in the private sector: the European Central Bank's president said each person's digital euro holdings will be capped at around 3,000 euros, Sri Lanka will keep its limits on residents' outward capital transfers past Dec 19, Japan's central bank began testing tokens for the deposits banks hold with it, a large UK bank launched tokenized deposits for business clients, and a U.S. bank group said banks should be able to restrict or suspend outside AI agents in customer accounts.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review (confirmed on today's full review list), alongside the FDIC's and the NCUA's final GENIUS Act rules; the FDIC board meets Dec 10 to vote on its final GENIUS Act rule, and the Act takes effect Jan 18; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closed for comment on Dec 7, with a final rule to follow; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Sri Lanka, Russia, Nigeria, India and Iran measures, the European Central Bank's planned digital euro holding cap and Japan's deposit-token tests are abroad; private credit funds' withdrawal caps are their own contract terms; the bank group's AI-agent principles are an industry view, not a rule; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Changes since the Dec 8 report: Sri Lanka's Cabinet approved on Dec 8 new regulations to keep limits on residents' outward capital transactions when the current order expires Dec 19, with the new limits not yet published (new); Lloyds launched a tokenized-deposit wallet for selected UK business clients on Dec 7 (new); and the Bank Policy Institute published principles on Dec 8 saying banks should be able to deny, condition, restrict, monitor and suspend outside AI agents in customer accounts (added to the tracked AI-agents item). A recheck at about 9:10 AM EST added two changes: ECB President Christine Lagarde said on Dec 9 that digital euro holdings will be capped at around 3,000 euros per person (advanced), and the Bank of Japan began trials on Dec 9 of turning banks' central bank deposits into tokens for settlement (advanced). The recheck found nothing new from FinCEN, OFAC, Treasury, the Fed, the FDIC or the White House; the Dec 10 Federal Register filings posted at 8:45 AM EST hold nothing from FinCEN, OFAC or the banking agencies on limits on money; and the SEC's Dec 8 proposal on broker-dealer custody of crypto assets sets customer protections, not limits. Also checked, as of about 7:30 AM EST on Wednesday: the White House review list loaded in full and still shows the FinCEN stablecoin-issuer, FDIC and NCUA GENIUS Act rules and the anti-money-laundering program rules pending, with nothing new from Treasury or the banking agencies; the FDIC board will vote Dec 10 on its final GENIUS Act rule and the capital rule; nothing from FinCEN or Treasury appears in today's or tomorrow's Federal Register; OFAC's Dec 8 actions were Iran oil-network and counterterrorism designations; the Fed's policy meeting ends today at 2 PM EST, after this run; the FDIC lists no bank failure after Nov 27; government funding still runs out Dec 11 and the Senate postponed its first stopgap vote; Iran's central bank said Dec 7 it may restore payment access for three compliant crypto exchanges, and no extension of the Dec 5-8 withdrawal block was reported; and Glenn Beck's latest shows (a guest-hosted Dec 8 show on politics and the shutdown) made no new claims about limits on money.",
   "flags_lede": "What's new or changed since the previous report on Dec 8, 2026.",
   "flags": [
+   {
+    "id": "intl-ecb-digital-euro-holding-limits",
+    "movement": "ADVANCED"
+   },
    {
     "id": "intl-srilanka-outward-capital-controls-2026-12",
     "movement": "NEW"
@@ -9383,19 +9418,23 @@
    {
     "id": "intl-lloyds-tokenized-deposit-wallet-2026-12",
     "movement": "NEW"
+   },
+   {
+    "id": "intl-boj-digital-money-speech-2026-11-27",
+    "movement": "ADVANCED"
    }
   ],
-  "sources_checked_through": "2026-12-09T07:30:00-05:00",
-  "refreshed_at": "2026-12-09T06:22:55-06:00",
+  "sources_checked_through": "2026-12-09T09:10:00-05:00",
+  "refreshed_at": "2026-12-09T08:18:44-06:00",
   "plain": {
    "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's news is from other countries and from banks, not new U.S. rules.",
-   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Sri Lanka is keeping its own limits on moving money out of that country. A U.S. bank group wants more control over AI tools, not over your own withdrawals.",
+   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Europe's central bank says people there could hold only about 3,000 digital euros each, and Sri Lanka is keeping its limits on moving money abroad. Neither applies in the U.S. A U.S. bank group wants more control over AI tools, not over your own withdrawals.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or holds on accounts when a bank fails.",
     "Bans on foreign banks or firms reaching payment apps or coin firms that many Americans use."
    ],
-   "changes_lede": "Three changes: two in other countries and one from a bank group. None limits how Americans use their money."
+   "changes_lede": "Five changes: four in other countries and one from a U.S. bank group. None limits how Americans use their money."
   },
   "layout": "v2-plain-first"
  },
@@ -9686,7 +9725,7 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Dec 8 regular and special filings checked (for Dec 9-10 publication): nothing from FinCEN, OFAC, Treasury or the banking agencies on deposits or transfers; an FFIEC rating-system notice, a CFTC prediction-markets rule and routine SEC notices. The list reopens at 8:45 AM EST, after this run.",
+   "note": "Rechecked about 9:10 AM EST: the Dec 9 regular filing (129 documents for Dec 10 publication) has nothing from FinCEN, OFAC or the banking agencies on deposits or transfers; Treasury items are routine Fiscal Service and Mint forms, and the Federal Register office filed its standard notice on publishing during a funding lapse.",
    "last_success": "2026-12-09"
   },
   {
@@ -9742,7 +9781,7 @@
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Latest item is the Dec 4 MEXC extension; no new FinCEN action.",
+   "note": "Rechecked: the latest item is still the Dec 4 MEXC extension; no new FinCEN action.",
    "last_success": "2026-12-09"
   },
   {
@@ -9763,7 +9802,7 @@
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Nothing after Dec 4; the policy meeting ends today at 2 PM EST, after this run.",
+   "note": "Rechecked: nothing after Dec 4; the policy decision is due at 2 PM EST today, after this check.",
    "last_success": "2026-12-09"
   },
   {
@@ -9791,14 +9830,14 @@
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Nothing after Dec 4; a Dec 8 notice sets a Dec 10 board vote on the final GENIUS Act rule and the capital rule.",
+   "note": "Rechecked: nothing new; the board meets Dec 10 at 10 AM EST to vote on its final GENIUS Act rule and the capital rule.",
    "last_success": "2026-12-09"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
-   "note": "No failure after United Fidelity Bank (Nov 27), the seventh of 2026.",
+   "note": "Rechecked: no failure after United Fidelity Bank (Nov 27), the seventh of 2026.",
    "last_success": "2026-12-09"
   },
   {
@@ -9819,7 +9858,7 @@
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Nothing after Dec 4; nothing on fund redemptions.",
+   "note": "Dec 8: the SEC proposed customer-protection rules for broker-dealers that hold customers' crypto assets and tokenized securities (comments due 60 days after publication); they set safeguards, not limits on withdrawals. Also Dec 8 enforcement charges.",
    "last_success": "2026-12-09"
   },
   {
@@ -9840,7 +9879,7 @@
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Nothing after Dec 4 items; nothing on limits on money.",
+   "note": "Rechecked: nothing after the Dec 4 items; nothing on limits on money.",
    "last_success": "2026-12-09"
   },
   {
@@ -9917,7 +9956,7 @@
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Checked",
-   "note": "No new announcement on holding limits. ECB nominee Hernández de Cos told European Parliament on Dec 7 the digital euro would complement cash; next trilogue reported for Dec 16.",
+   "note": "Dec 9: President Lagarde said holdings will be capped at around EUR 3,000 per person (tracked item updated); Cipollone's Dec 9 letter to the European Parliament's economic committee covers the Dec 2 progress report.",
    "last_success": "2026-12-09"
   },
   {
@@ -9958,9 +9997,9 @@
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
-   "status": "Not checked",
-   "note": "Blog page returned nothing this run.",
-   "last_success": "2026-12-08"
+   "status": "Checked",
+   "note": "Blog loaded on the recheck; Dec 8 posts cover other topics; nothing on limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Brookings Hutchins Center",
@@ -10015,7 +10054,7 @@
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Checked",
-   "note": "Channel loaded; latest videos (John Wayne, Utah, phones, Second Amendment) made no new claims about limits on money.",
+   "note": "Rechecked: no new full videos since the morning check; the Dec 9 live show had just begun, so its content wasn't reviewed.",
    "last_success": "2026-12-09"
   },
   {
