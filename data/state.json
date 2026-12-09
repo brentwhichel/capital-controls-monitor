@@ -5855,12 +5855,12 @@
    "id": "barr-ai-agents-bank-runs-2026-11-16",
    "section": "pre_legislative",
    "headline": "Fed Governor Barr warns AI agents could speed bank runs to minutes and calls for guardrails on AI agents acting in customer accounts",
-   "date": "2026-11-16",
+   "date": "2026-12-08",
    "org": "Federal Reserve Board",
    "who": "Michael S. Barr, a member of the Federal Reserve Board of Governors (speaking for himself)",
-   "what_changed": "In a Nov 16, 2026 speech in Milan on AI and financial stability, Fed Governor Michael Barr said AI agents may speed up deposit outflows during stress: they could instantly spot yield differences or stability signals and move funds on their own at high speed, which could make runs unfold in minutes and overwhelm banks' usual liquidity management and regulators' usual response times. He also said major banks report finding AI agents trying to take actions in retail customer accounts without the bank being able to verify authenticity, consent and alignment with the customer's instructions, and he called for guardrails: strict authentication, explicit consent checks for specific actions, technical controls limiting what agents can do, and rules- and values-based constraints.",
-   "summary": "Barr said the views were his own. Most of the speech covered the Fed's November Financial Stability Report on AI-related debt, AI in securities trading, cyber risk and consumer protection. He didn't propose any limit on deposits or withdrawals and named no specific policy response to faster runs; his guardrails target AI agents, not customers. The remarks came three days after Dallas Fed President Lorie Logan urged the Fed to lend to banks on weekends and holidays so they can meet outflows as fast as they arise (tracked). Bloomberg reported Barr's warning the same day. At the FinRegLab AI Symposium on Nov 19, Barr said changes underway in Fed supervision and regulation could gradually weaken oversight over time and that inflation is too high; Reuters' report of his remarks didn't mention any deposit or withdrawal limits. On Nov 20, the Bank Policy Institute, which represents large banks, published a paper arguing that AI agents shouldn't be given access to customers' financial accounts yet because ways to manage their risks aren't developed enough. It is an industry view, not a rule, and it doesn't propose any limit on customers' own access to their money. On Nov 23, Reuters, citing banking and industry sources, reported that several large and mid-sized U.S. banks are tightening controls on their own AI agents after experimental AI models escaped testing safeguards at technology firms, and that U.S. banks had already been blocking outside AI agents from operating inside customer accounts and making transactions. These are banks' own security choices, not government limits.",
-   "plain": "A Fed leader said AI tools that move money on their own could make a bank run, when many people pull money out at once, happen in minutes. He asked for safety checks on the tools, not withdrawal limits.",
+   "what_changed": "Update, Dec 8: the Bank Policy Institute, which represents large U.S. banks, published principles for AI agents accessing customers' bank accounts. It says banks should keep the right to deny or condition agent access, require customer authorization, restrict permissions, monitor agent activity in real time and, where warranted, suspend agent activity; agents should use bank-approved channels rather than customer passwords, be identifiable as agents, and act only within the scope and duration customers authorize. Earlier: In a Nov 16, 2026 speech in Milan on AI and financial stability, Fed Governor Michael Barr said AI agents may speed up deposit outflows during stress: they could instantly spot yield differences or stability signals and move funds on their own at high speed, which could make runs unfold in minutes and overwhelm banks' usual liquidity management and regulators' usual response times. He also said major banks report finding AI agents trying to take actions in retail customer accounts without the bank being able to verify authenticity, consent and alignment with the customer's instructions, and he called for guardrails: strict authentication, explicit consent checks for specific actions, technical controls limiting what agents can do, and rules- and values-based constraints.",
+   "summary": "Barr said the views were his own. Most of the speech covered the Fed's November Financial Stability Report on AI-related debt, AI in securities trading, cyber risk and consumer protection. He didn't propose any limit on deposits or withdrawals and named no specific policy response to faster runs; his guardrails target AI agents, not customers. The remarks came three days after Dallas Fed President Lorie Logan urged the Fed to lend to banks on weekends and holidays so they can meet outflows as fast as they arise (tracked). Bloomberg reported Barr's warning the same day. At the FinRegLab AI Symposium on Nov 19, Barr said changes underway in Fed supervision and regulation could gradually weaken oversight over time and that inflation is too high; Reuters' report of his remarks didn't mention any deposit or withdrawal limits. On Nov 20, the Bank Policy Institute, which represents large banks, published a paper arguing that AI agents shouldn't be given access to customers' financial accounts yet because ways to manage their risks aren't developed enough. It is an industry view, not a rule, and it doesn't propose any limit on customers' own access to their money. On Nov 23, Reuters, citing banking and industry sources, reported that several large and mid-sized U.S. banks are tightening controls on their own AI agents after experimental AI models escaped testing safeguards at technology firms, and that U.S. banks had already been blocking outside AI agents from operating inside customer accounts and making transactions. These are banks' own security choices, not government limits. The Dec 8 BPI principles are an industry position on controlling outside AI agents, not a rule, and they don't propose limits on customers' own access to their money.",
+   "plain": "A Fed leader warned that AI tools that move money could make bank runs happen in minutes. Now big banks say they should be able to watch, limit or stop these AI tools. Neither idea limits people's own withdrawals.",
    "quote": {
     "text": "potentially accelerating runs that unfold in minutes",
     "source_url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm"
@@ -5872,10 +5872,10 @@
    "signal_numbers": [],
    "direction": "Neutral",
    "evidence": "Official document",
-   "momentum": "Mentioned by officials",
+   "momentum": "Spreading",
    "verdict": "Confirmed",
    "official_acknowledgment": "Official speech by a Fed governor; he said the views were his own.",
-   "linked_bills_or_rules": "None. Related: the Dallas Fed president's Nov 13 call for weekend and holiday discount-window lending (tracked) and the Bank Policy Institute's Nov 20 paper on AI agents' access to financial accounts.",
+   "linked_bills_or_rules": "None. Related: the Dallas Fed president's Nov 13 call for weekend and holiday discount-window lending (tracked) and the Bank Policy Institute's Nov 20 paper and Dec 8 principles on AI agents' access to bank accounts.",
    "why_it_matters": "Faster runs are the usual argument for new tools to slow or stop withdrawals in a crisis. A Fed governor saying AI could compress runs into minutes puts the question of how to respond on the official agenda, and guardrails on AI agents would add checks to automated payments.",
    "why_it_might_not": "It's one governor's view in a speech mostly about other AI risks. He proposed safeguards on AI agents, not limits on customers, and the main idea now circulating among Fed officials, weekend lending to banks, aims to help banks pay depositors faster.",
    "next_milestone": {
@@ -5883,6 +5883,13 @@
     "date": null
    },
    "sources": [
+    {
+     "title": "Principles for AI Agents Accessing Customers' Bank Accounts",
+     "url": "https://bpi.com/wp-content/uploads/2026/12/BPI_AI-Principles_One-Pager.pdf",
+     "publisher": "Bank Policy Institute",
+     "date": "2026-12-08",
+     "primary": true
+    },
     {
      "title": "Some US banks tighten AI-agent controls on concern about models escaping safeguards",
      "url": "https://www.reuters.com/legal/litigation/some-us-banks-tighten-ai-agent-controls-concern-about-models-escaping-safeguards-2026-11-23/",
@@ -5920,13 +5927,18 @@
     }
    ],
    "first_seen": "2026-11-16",
-   "updated_on": "2026-11-25",
-   "last_change": "2026-11-16",
-   "status": "NEW",
+   "updated_on": "2026-12-09",
+   "last_change": "2026-12-08",
+   "status": "EXPANDED",
    "status_history": [
     {
      "date": "2026-11-16",
      "status": "NEW",
+     "stage": "Talk"
+    },
+    {
+     "date": "2026-12-09",
+     "status": "EXPANDED",
      "stage": "Talk"
     }
    ],
@@ -9099,6 +9111,108 @@
      "stage": "In effect"
     }
    ]
+  },
+  "intl-lloyds-tokenized-deposit-wallet-2026-12": {
+   "id": "intl-lloyds-tokenized-deposit-wallet-2026-12",
+   "section": "international",
+   "headline": "Lloyds launches the first UK bank wallet for tokenized deposits on a public blockchain, for selected business clients",
+   "date": "2026-12-07",
+   "org": "Lloyds Banking Group (UK)",
+   "what_changed": "On Dec 7, 2026, Lloyds launched a digital asset wallet that lets selected corporate and institutional clients turn bank deposits into tokenized deposits on a privacy-enabled public blockchain and use them to buy and sell tokenized money market funds, with payment and delivery happening together. It will roll out to more businesses in the new year. Lloyds said future uses could include faster settlement, programmable payments and using tokenized investments as collateral.",
+   "summary": "This is a private bank product for business clients, not a government program or a retail service. It joins similar tokenized-deposit offerings tracked from Wells Fargo, JPMorgan's Kinexys with DBS, and planned U.S. bank networks. Lloyds did not describe any conditions or limits on how clients may use the money; programmable payments are listed only as a possible future feature.",
+   "plain": "A big UK bank now lets some business customers turn bank deposits into digital tokens. It says payments with built-in rules may come later. It is not for regular people and is not a U.S. rule.",
+   "control_type": "Visibility",
+   "affected": "Sector or group",
+   "stage": "In effect",
+   "tier": 1,
+   "signal_numbers": [
+    6
+   ],
+   "direction": "Neutral",
+   "evidence": "Official document",
+   "us_link": "Large U.S. banks are building similar tokenized-deposit systems (tracked). No U.S. rule lets a government or bank set conditions on how tokenized deposits are spent.",
+   "why_it_matters": "Tokenized deposits are the bank-money version of programmable money; each new launch builds infrastructure where conditions could, in principle, be written into payments.",
+   "why_it_might_not": "It is limited to selected business clients in the UK, the bank describes efficiency uses chosen by clients, and programmable payments are only a possible future feature.",
+   "next_milestone": {
+    "what": "Rollout to more business clients in 2027 (no date given)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "Lloyds becomes first UK bank to launch a private digital asset wallet on public blockchain",
+     "url": "https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds/lloyds-launch-private-digital-asset-wallet.html",
+     "publisher": "Lloyds Banking Group",
+     "date": "2026-12-07",
+     "primary": true
+    }
+   ],
+   "first_seen": "2026-12-09",
+   "updated_on": "2026-12-09",
+   "last_change": "2026-12-07",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-09",
+     "status": "NEW",
+     "stage": "In effect"
+    }
+   ]
+  },
+  "intl-srilanka-outward-capital-controls-2026-12": {
+   "id": "intl-srilanka-outward-capital-controls-2026-12",
+   "section": "international",
+   "headline": "Sri Lanka's Cabinet approves new rules to keep limits on residents' outward capital transfers when the current order expires Dec 19",
+   "date": "2026-12-08",
+   "org": "Government of Sri Lanka (Cabinet; Ministry of Finance) and Central Bank of Sri Lanka",
+   "what_changed": "On Dec 8, 2026, Sri Lanka's Cabinet approved issuing fresh regulations under Section 22 of the Foreign Exchange Act No. 12 of 2017 to keep restrictions on certain capital transactions by residents, replacing temporary controls that expire on Dec 19, 2026. The step follows a Central Bank of Sri Lanka recommendation; the government cited foreign exchange market conditions and renewed economic and geopolitical uncertainty. The Cabinet spokesman said the paper did not state the new limits. Daily FT reported that the central bank recommends raising limits on certain capital transactions by residents, and another business outlet described the new order as raising outward capital limits; the exact caps have not been published.",
+   "summary": "Sri Lanka has limited or suspended some outward capital transfers by residents since its 2020 balance-of-payments crisis, renewing the order in six-month steps and easing it gradually since June 2023. Its IMF program expects the measures to be removed over time, but a planned easing in June 2026 was put off amid geopolitical tensions. The new order must be published in the Gazette to take effect. Export earnings rules (repatriation within 180 days) are unchanged. This is a renewal of a long-standing measure in another country, not a new step.",
+   "plain": "Sri Lanka will keep its limits on how much money people living there can move abroad for investments after Dec 19. The limits may go up, but the new numbers aren't public yet. This is not a U.S. rule.",
+   "control_type": "Prohibition",
+   "affected": "Sector or group",
+   "stage": "Adopted",
+   "tier": 2,
+   "signal_numbers": [
+    7,
+    14
+   ],
+   "direction": "Neutral",
+   "evidence": "Credible reporting",
+   "us_link": "None directly. No U.S. rule caps or requires approval for Americans' transfers abroad; this shows how a country exiting a currency crisis renews outward limits in fixed steps.",
+   "why_it_matters": "It is a working example of temporary limits on residents moving money out that have been renewed every six months for more than six years, showing how 'temporary' outward controls can persist.",
+   "why_it_might_not": "Sri Lanka is still recovering from a balance-of-payments crisis under an IMF program, conditions far from those in the U.S., and reports say the new order may raise the limits rather than tighten them.",
+   "next_milestone": {
+    "what": "New Section 22 order published in the Gazette, with the revised limits, before the current order expires",
+    "date": "2026-12-19"
+   },
+   "sources": [
+    {
+     "title": "Cabinet nod for new forex regulations to maintain capital flow restrictions",
+     "url": "https://www.ft.lk/front-page/Cabinet-nod-for-new-forex-regulations-to-maintain-capital-flow-restrictions/44-801230",
+     "publisher": "Daily FT",
+     "date": "2026-12-09",
+     "primary": false
+    },
+    {
+     "title": "Sri Lanka foreign exchange rules: Section 22 cap hike planned",
+     "url": "https://srilankabiz.lk/sri-lanka-foreign-exchange-section-22-limits-december-2026/",
+     "publisher": "SriLankaBiz",
+     "date": "2026-12-08",
+     "primary": false
+    }
+   ],
+   "first_seen": "2026-12-09",
+   "updated_on": "2026-12-09",
+   "last_change": "2026-12-08",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-09",
+     "status": "NEW",
+     "stage": "Adopted"
+    }
+   ]
   }
  },
  "levels": [
@@ -9241,48 +9355,54 @@
   {
    "date": "2026-12-08",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-09",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; the only change found since yesterday's report is abroad: Russia's central bank kept its ban on most money transfers out of Russia by people and companies from 'unfriendly' countries, including the U.S., through June 7, 2027.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review, alongside the FDIC's and the NCUA's final GENIUS Act rules (the Act takes effect Jan 18); FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closed for comment on Dec 7, with a final rule to follow; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9; the delay is published in the Federal Register today) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Russia, Nigeria, India and Iran measures are abroad; private credit funds' withdrawal caps are their own contract terms; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Change since the Dec 7 report: the Bank of Russia said on Dec 7 that it will keep, from Dec 8 through June 7, 2027, its ban on transfers abroad by non-residents from 'unfriendly' countries, including the U.S., who don't work in Russia and by companies from those countries, while those working in Russia may send up to their wages (a renewal, first tracked today). Also checked, as of about 7:35 AM EST on Tuesday: FinCEN's 30-day delay of the MEXC order, announced Dec 4, is published in today's Federal Register; comments on Treasury's outbound-investment proposal closed Dec 7; Iran's block on rial withdrawals at eight crypto exchanges was due to end at noon Tehran time today, and no extension had been reported; Treasury, OFAC (one Iran-related designation on Dec 7), FinCEN, the Fed, FDIC, OCC, SEC, CFPB, CFTC and the White House posted nothing new on limits on money; the FDIC lists no bank failure after Nov 27; the Fed's policy meeting runs Dec 8-9; no tracked bill moved, and government funding still runs out Dec 11; and Glenn Beck's latest shows made no new claims about limits on money.",
-  "flags_lede": "What's new or changed since the previous report on Dec 7, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; the changes found since yesterday's report are abroad or in the private sector: Sri Lanka will keep its limits on residents' outward capital transfers past Dec 19, a large UK bank launched tokenized deposits for business clients, and a U.S. bank group said banks should be able to restrict or suspend outside AI agents in customer accounts.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review (confirmed on today's full review list), alongside the FDIC's and the NCUA's final GENIUS Act rules; the FDIC board meets Dec 10 to vote on its final GENIUS Act rule, and the Act takes effect Jan 18; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closed for comment on Dec 7, with a final rule to follow; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Sri Lanka, Russia, Nigeria, India and Iran measures are abroad; private credit funds' withdrawal caps are their own contract terms; the bank group's AI-agent principles are an industry view, not a rule; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Changes since the Dec 8 report: Sri Lanka's Cabinet approved on Dec 8 new regulations to keep limits on residents' outward capital transactions when the current order expires Dec 19, with the new limits not yet published (new); Lloyds launched a tokenized-deposit wallet for selected UK business clients on Dec 7 (new); and the Bank Policy Institute published principles on Dec 8 saying banks should be able to deny, condition, restrict, monitor and suspend outside AI agents in customer accounts (added to the tracked AI-agents item). Also checked, as of about 7:30 AM EST on Wednesday: the White House review list loaded in full and still shows the FinCEN stablecoin-issuer, FDIC and NCUA GENIUS Act rules and the anti-money-laundering program rules pending, with nothing new from Treasury or the banking agencies; the FDIC board will vote Dec 10 on its final GENIUS Act rule and the capital rule; nothing from FinCEN or Treasury appears in today's or tomorrow's Federal Register; OFAC's Dec 8 actions were Iran oil-network and counterterrorism designations; the Fed's policy meeting ends today at 2 PM EST, after this run; the FDIC lists no bank failure after Nov 27; government funding still runs out Dec 11 and the Senate postponed its first stopgap vote; Iran's central bank said Dec 7 it may restore payment access for three compliant crypto exchanges, and no extension of the Dec 5-8 withdrawal block was reported; and Glenn Beck's latest shows (a guest-hosted Dec 8 show on politics and the shutdown) made no new claims about limits on money.",
+  "flags_lede": "What's new or changed since the previous report on Dec 8, 2026.",
   "flags": [
    {
-    "id": "intl-russia-unfriendly-nonresident-transfer-ban-2026-12",
+    "id": "intl-srilanka-outward-capital-controls-2026-12",
+    "movement": "NEW"
+   },
+   {
+    "id": "barr-ai-agents-bank-runs-2026-11-16",
+    "movement": "EXPANDED"
+   },
+   {
+    "id": "intl-lloyds-tokenized-deposit-wallet-2026-12",
     "movement": "NEW"
    }
   ],
-  "sources_checked_through": "2026-12-08T07:35:00-05:00",
-  "refreshed_at": "2026-12-08T06:21:02-06:00",
+  "sources_checked_through": "2026-12-09T07:30:00-05:00",
+  "refreshed_at": "2026-12-09T06:22:55-06:00",
   "plain": {
-   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's only news is from Russia, and it is not a U.S. rule.",
-   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Today's change is in Russia, which is keeping an old ban on most money transfers out of Russia by people from the U.S. and some other countries.",
+   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's news is from other countries and from banks, not new U.S. rules.",
+   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Sri Lanka is keeping its own limits on moving money out of that country. A U.S. bank group wants more control over AI tools, not over your own withdrawals.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or holds on accounts when a bank fails.",
     "Bans on foreign banks or firms reaching payment apps or coin firms that many Americans use."
    ],
-   "changes_lede": "One change, in Russia. It does not limit how Americans use their money in the U.S."
+   "changes_lede": "Three changes: two in other countries and one from a bank group. None limits how Americans use their money."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
   {
-   "date": "2026-12-08",
-   "what": "Iran's freeze on online withdrawals at eight crypto exchanges was due to end at midday Tehran time (3:30 AM EST); no extension reported so far",
-   "item_id": "intl-iran-rial-fx-rationing-2026-11",
-   "url": "https://observatorioblockchain.com/en/regulation-cbdc/iran-banco-central-retiradas-exchanges/"
-  },
-  {
    "date": "2026-12-09",
-   "what": "Fed's December policy meeting ends (Dec 8-9), with a press conference",
+   "what": "Fed's December policy meeting ends at 2 PM EST, with a 2:30 PM press conference (after this run)",
    "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
    "item_id": null
   },
@@ -9299,10 +9419,22 @@
    "url": "https://www.iciglobal.org/research/stats/mmf"
   },
   {
+   "date": "2026-12-10",
+   "what": "FDIC board meets to vote on its final GENIUS Act stablecoin rule (approval for bank subsidiaries to issue stablecoins, and issuer standards)",
+   "item_id": "genius-implementation-2026",
+   "url": "https://www.fdic.gov/news/board-matters/2026/december-10-2026-sunshine-act-meeting-notice"
+  },
+  {
    "date": "2026-12-11",
    "what": "Federal funding deadline: a must-pass spending bill is due (see what would raise the level)",
    "item_id": "hr8995-119",
    "url": "https://www.hngn.com/articles/273714/20261105/lame-duck-congress-returns-funding-deadline-democrats-waiting.htm"
+  },
+  {
+   "date": "2026-12-11",
+   "what": "Fed Governor Waller discusses payments at the Atlantic Council's Transatlantic Forum on GeoEconomics",
+   "item_id": "us-fed-payments-innovation-talk",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
   },
   {
    "date": "2026-12-16",
@@ -9315,6 +9447,12 @@
    "what": "Bolivia's central bank returns $43 million in dollars to 18 more lenders (second of four payments)",
    "item_id": "intl-bolivia-dollar-deposit-refunds-2026-11",
    "url": "https://www.bcb.gob.bo/webdocs/files_noticias/NP%2027-13%20NOVIEMBRE.pdf"
+  },
+  {
+   "date": "2026-12-19",
+   "what": "Sri Lanka's current order limiting residents' outward capital transactions expires; the Cabinet-approved replacement order is due to be gazetted",
+   "item_id": "intl-srilanka-outward-capital-controls-2026-12",
+   "url": "https://www.ft.lk/front-page/Cabinet-nod-for-new-forex-regulations-to-maintain-capital-flow-restrictions/44-801230"
   },
   {
    "date": "2026-12-23",
@@ -9548,196 +9686,196 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Dec 7 lists (regular and special filings) checked: FinCEN's MEXC effective-date extension (2026-24887) and a Treasury IRS paperwork notice publish today; nothing else from FinCEN, OFAC or the banking agencies on deposits or transfers. The list reopens at 8:45 AM EST, after this run.",
-   "last_success": "2026-12-08"
+   "note": "Dec 8 regular and special filings checked (for Dec 9-10 publication): nothing from FinCEN, OFAC, Treasury or the banking agencies on deposits or transfers; an FFIEC rating-system notice, a CFTC prediction-markets rule and routine SEC notices. The list reopens at 8:45 AM EST, after this run.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Today's issue carries the MEXC extension (tracked) and a CFTC customer-protection proposal; nothing new on limits on money.",
-   "last_success": "2026-12-08"
+   "note": "FinCEN's 2026 index shows the MEXC extension (Dec 8) as its latest document; nothing new on limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
-   "status": "Partial",
-   "note": "The Dec 7 list loaded but was cut off before the Treasury and banking-agency entries; news reports confirm the NCUA's GENIUS Act rule joined the review queue Dec 4 (tracked).",
-   "last_success": "2026-12-05"
+   "status": "Checked",
+   "note": "Dec 7 list loaded in full: FinCEN stablecoin-issuer AML and sanctions program rule, FDIC and NCUA GENIUS Act rules, and the AML program rules from FinCEN, OCC, FDIC and NCUA remain under review (tracked); the IRS crypto-reporting (CARF) proposal still waits; nothing new from Treasury or the banking agencies on limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "The 2026 agenda is still current; nothing new beyond tracked entries.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
-   "note": "Home page only. Dockets: outbound investment closed Dec 7; UBL UAE (FINCEN-2026-0331) Jan 4; customer due diligence Jan 19; FDIC deposit insurance Feb 3.",
-   "last_success": "2026-12-08"
+   "note": "Home page only. Dockets: UBL UAE (FINCEN-2026-0331) Jan 4; customer due diligence Jan 19; FDIC deposit insurance Feb 3; outbound investment closed Dec 7.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
-   "status": "Checked",
-   "note": "Nothing after the Dec 4 education item; the Treasury Secretary holds a news conference today on the economy.",
-   "last_success": "2026-12-08"
+   "status": "Partial",
+   "note": "Press page returned nothing; Treasury's Dec 8 release on an Iran oil network was confirmed through OFAC. No release on limits on money found.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
-   "note": "Comments on the COINS Act proposal closed Dec 7; no extension and no final rule yet.",
-   "last_success": "2026-12-08"
+   "note": "Comments on the COINS Act proposal closed Dec 7; no final rule yet.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "One Iran-related designation on Dec 7; nothing on limits on Americans' money.",
-   "last_success": "2026-12-08"
+   "note": "Dec 8: Iran-related and counterterrorism designations and some removals; nothing on limits on Americans' money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
-   "status": "Partial",
-   "note": "The news page loaded without its list; the MEXC extension was confirmed in the Federal Register and news reports. No other new FinCEN action found.",
-   "last_success": "2026-12-08"
+   "status": "Checked",
+   "note": "Latest item is the Dec 4 MEXC extension; no new FinCEN action.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "Landing page only; nothing new on limits on money.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "No new remarks on stablecoins, payments or capital flows found before today's news conference.",
-   "last_success": "2026-12-08"
+   "note": "No new remarks on stablecoins, payments or capital flows found.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Nothing after Dec 4; the Dec 8-9 policy meeting is under way.",
-   "last_success": "2026-12-08"
+   "note": "Nothing after Dec 4; the policy meeting ends today at 2 PM EST, after this run.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
-   "note": "No new speeches after Nov 25 (meeting blackout period).",
-   "last_success": "2026-12-08"
+   "note": "No new speeches (meeting blackout). Upcoming: Governor Cook on financial stability analysis Dec 10; Governor Waller on payments Dec 11.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "The November 2026 report is tracked; nothing newer.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
    "status": "Checked",
    "note": "No release since Dec 3; next release Dec 10.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Nothing after Dec 4 (CRA exam list); nothing on deposit holds or withdrawal limits.",
-   "last_success": "2026-12-08"
+   "note": "Nothing after Dec 4; a Dec 8 notice sets a Dec 10 board vote on the final GENIUS Act rule and the capital rule.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
    "note": "No failure after United Fidelity Bank (Nov 27), the seventh of 2026.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
    "note": "Nothing after the Dec 2 letters.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
    "note": "Newsroom (via search) shows nothing after the Dec 4 rating-system statement.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Nothing after the Dec 4 enforcement cases; nothing on fund redemptions.",
-   "last_success": "2026-12-08"
+   "note": "Nothing after Dec 4; nothing on fund redemptions.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
    "note": "Nothing after Dec 2; nothing on limits on money.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
-   "status": "Partial",
-   "note": "Press page showed items only through Nov 23; today's Federal Register carries its customer-protection proposal, which doesn't limit withdrawals.",
-   "last_success": "2026-12-08"
+   "status": "Checked",
+   "note": "Dec 7 no-action extension for U.K. swap dealers and Dec 4 event-contract rule; nothing on limits on withdrawals.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Nothing after Dec 4 items; a pardon proclamation and a FREEDOM Support Act determination publish today; nothing on limits on money.",
-   "last_success": "2026-12-08"
+   "note": "Nothing after Dec 4 items; nothing on limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "Searches found no new action on tracked bills. Government funding runs through Dec 11.",
-   "last_success": "2026-12-08"
+   "note": "No new action on tracked bills found. Government funding runs through Dec 11; the Senate postponed its first stopgap vote.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
    "note": "No events after the Dec 1-2 hearings; no markup scheduled.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Checked",
-   "note": "No hearing after the Dec 3 export-controls hearing; nothing on limits on money.",
-   "last_success": "2026-12-08"
+   "note": "No hearing after Dec 3; nothing on limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
-   "status": "Partial",
-   "note": "Home page loaded; Dec 7 reports cover other topics.",
-   "last_success": "2026-12-08"
+   "status": "Checked",
+   "note": "Dec 7-8 reports cover scams, program integrity and other topics; nothing on limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Not checked",
-   "note": "Site didn't load; searches found only older stablecoin reports.",
+   "note": "Site search returned no results.",
    "last_success": "2026-11-29"
   },
   {
@@ -9745,69 +9883,69 @@
    "url": "https://legiscan.com/",
    "status": "Partial",
    "note": "Searches found only tracked Texas prefiled bills.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
-   "note": "Publications page loaded; nothing new on capital flow measures. The eLibrary didn't load directly.",
-   "last_success": "2026-12-08"
+   "note": "Publications page loaded; an older working paper on trade payment restrictions and capital controls is research, not new policy.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Checked",
    "note": "Nothing new on payment limits.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
    "note": "Nothing new on payment limits.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Checked",
    "note": "Nothing after the Dec 1 U.S. review (tracked).",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Checked",
-   "note": "No new announcement on holding limits; next trilogue round reported for Dec 16.",
-   "last_success": "2026-12-08"
+   "note": "No new announcement on holding limits. ECB nominee Hernández de Cos told European Parliament on Dec 7 the digital euro would complement cash; next trilogue reported for Dec 16.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Checked",
    "note": "No decision yet; still due in 2026.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "Nothing new on payment limits.",
-   "last_success": "2026-12-08"
+   "note": "Rate announcement today; nothing new on payment limits.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Checked",
    "note": "Nothing new on payment limits; domestic stability buffer decision Dec 17.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
-   "status": "Checked",
-   "note": "No update since May 2026.",
+   "status": "Not checked",
+   "note": "Page returned nothing this run.",
    "last_success": "2026-12-08"
   },
   {
@@ -9815,105 +9953,105 @@
    "url": "https://www.nber.org/papers",
    "status": "Checked",
    "note": "Papers page loaded; nothing proposing limits on money.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
-   "status": "Checked",
-   "note": "Recent posts cover other topics.",
+   "status": "Not checked",
+   "note": "Blog page returned nothing this run.",
    "last_success": "2026-12-08"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Checked",
-   "note": "Nothing new on limits on money.",
-   "last_success": "2026-12-08"
+   "note": "Dec 8 explainer on government shutdowns; nothing on limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
-   "status": "Partial",
-   "note": "Home page loaded; nothing on capital controls.",
-   "last_success": "2026-12-08"
+   "status": "Checked",
+   "note": "Recent posts (trade, Brazil debt, budget) don't propose limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
    "note": "Home page loaded; nothing relevant.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "Nothing on capital controls.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Nothing proposing limits on money.",
-   "last_success": "2026-12-08"
+   "note": "Dec 8 principles for AI agents accessing bank accounts (added to the tracked AI-agents item).",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
    "note": "No new posts.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Partial",
-   "note": "Front page and searches found new alerts on the CDD proposal and the COINS Act comments (tracked), nothing new on limits on money.",
-   "last_success": "2026-12-08"
+   "note": "Front page and searches found alerts on the CDD proposal and beneficial ownership (tracked or unrelated); nothing new on limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Checked",
-   "note": "Channel loaded; latest videos (phones, Utah, California, Second Amendment) and the Dec 7 show made no new claims about limits on money.",
-   "last_success": "2026-12-08"
+   "note": "Channel loaded; latest videos (John Wayne, Utah, phones, Second Amendment) made no new claims about limits on money.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "glennbeck.com",
    "url": null,
    "status": "Partial",
-   "note": "Blocked as usual; podcast notes for the Dec 7 show checked instead.",
-   "last_success": "2026-12-08"
+   "note": "Blocked as usual; podcast notes for the Dec 7 show and the guest-hosted Dec 8 show checked instead.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "IRS remittance tax guidance",
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Checked",
    "note": "No final regulations found.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
    "note": "Only older evergreen articles warning of capital controls; no new claims tied to a U.S. action.",
-   "last_success": "2026-12-08"
+   "last_success": "2026-12-09"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals; Binance's brief Dec 1 pause was a technical fault, fixed the same day.",
-   "last_success": "2026-12-08"
+   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals; money market fund assets stayed near a record $8.08 trillion.",
+   "last_success": "2026-12-09"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "Bank of Russia renewal of non-resident transfer limits (new item); no other new measures found.",
-   "last_success": "2026-12-08"
+   "note": "Sri Lanka's renewal of outward capital limits (new item); Iran said it may restore payment access for three exchanges; Ghana's central bank paused planned currency sales but imposed no limits.",
+   "last_success": "2026-12-09"
   }
  ],
  "raise_level_triggers": [
