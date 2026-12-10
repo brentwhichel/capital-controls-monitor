@@ -288,8 +288,8 @@
    "why_it_matters": "This is the only live federal framework that requires advance notice for, or outright bans, Americans' investments abroad. It now rests on a statute instead of an executive order, so it is more durable. The proposal widens the countries and sectors covered and lets Treasury add more technology categories through notice and comment. It also reaches indirect routes (fund-of-funds and LP stakes, structures that hide a U.S. person's role) and makes 'reasonable and diligent inquiry' a compliance duty.",
    "why_it_might_not": "It is targeted at national security. It covers only specified technology activities by entities linked to six named countries, and it does not limit ordinary payments, bank lending, custody or deposits. Treasury reports only about 100 notifications in roughly 21 months of the existing program. For most Americans it limits nothing about moving or holding money.",
    "next_milestone": {
-    "what": "Treasury reviews comments and issues a final rule; no date announced",
-    "date": null
+    "what": "Treasury reviews comments and issues a final rule; the COINS Act requires final rules by Mar 13, 2027",
+    "date": "2027-03-13"
    },
    "sources": [
     {
@@ -329,7 +329,7 @@
      "stage": "Proposal"
     }
    ],
-   "updated_on": "2026-12-08",
+   "updated_on": "2026-12-10",
    "plain": "A federal plan would bar Americans from some investments in tech firms tied to six countries and make them report others. It does not limit normal payments or bank accounts."
   },
   "brookings-liang-neiman-stablecoins-after-genius": {
@@ -794,8 +794,8 @@
    "date": "2026-09-24",
    "org": "Tassilo Wallentin (Austrian lawyer, former presidential candidate)",
    "who": "Tassilo Wallentin; fact-checked by Correctiv",
-   "what_changed": "Video claim that a EUR 500-3,000 cap would be fixed every two years by ECB bankers alone; Correctiv rated it misleading (Oct 7).",
-   "summary": "The cap range is real (the ECB has modeled EUR 500-3,000). But the European Parliament told Correctiv no figure exists yet; under current plans the ECB proposes and the co-legislators decide, so the ECB would not have sole control. Correctiv also notes the cap limits holdings, not payment size, since wallets link to bank accounts.",
+   "what_changed": "Update, Dec 10: the EU's political agreement lets the ECB set holding limits, but only under an overall ceiling fixed by EU governments (a Council implementing decision based on an ECB recommendation), adjustable every two years. Video claim that a EUR 500-3,000 cap would be fixed every two years by ECB bankers alone; Correctiv rated it misleading (Oct 7).",
+   "summary": "The cap range is real (the ECB has modeled EUR 500-3,000). But the European Parliament told Correctiv no figure exists yet; under current plans the ECB proposes and the co-legislators decide, so the ECB would not have sole control. Correctiv also notes the cap limits holdings, not payment size, since wallets link to bank accounts. The Dec 10 deal confirms the rating: the ECB will set the limits, but not alone, since EU governments fix the ceiling.",
    "control_type": "None",
    "affected": "Sector or group",
    "stage": "Talk",
@@ -805,7 +805,7 @@
    "evidence": "Commentary only",
    "momentum": "Spreading",
    "official_acknowledgment": "EP spokesperson responded to Correctiv",
-   "linked_bills_or_rules": "EU digital euro regulation (trilogue)",
+   "linked_bills_or_rules": "EU digital euro regulation (political agreement Dec 10, 2026)",
    "verdict": "Credible",
    "claim": "Digital euro holdings will be capped at EUR 500-3,000, set every two years solely by unelected ECB bankers.",
    "claimant": "Tassilo Wallentin",
@@ -814,10 +814,17 @@
    "why_it_might_not": "Euro area only.",
    "us_link": "None.",
    "next_milestone": {
-    "what": "Trilogue outcome on who sets the cap",
-    "date": "2026-12-31"
+    "what": "Formal adoption of the digital euro law (no date set)",
+    "date": null
    },
    "sources": [
+    {
+     "title": "Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+     "publisher": "Council of the EU",
+     "date": "2026-12-10",
+     "primary": true
+    },
     {
      "title": "Digitaler Euro: Welche Rolle die Europaeische Zentralbank bei Obergrenzen spielen soll",
      "url": "https://correctiv.org/faktencheck/2026/10/07/digitaler-euro-welche-rolle-die-europaeische-zentralbank-bei-obergrenzen-spielen-soll/",
@@ -848,8 +855,8 @@
      "stage": "Talk"
     }
    ],
-   "updated_on": "2026-11-04",
-   "plain": "Austrian commentator Tassilo Wallentin said bankers alone would set how many digital euros each person may hold. Partly true. A cap of 500 to 3,000 euros was studied, but lawmakers would make the final call."
+   "updated_on": "2026-12-10",
+   "plain": "Austrian commentator Tassilo Wallentin said bankers alone would set how many digital euros each person may hold. Partly true. Under the new EU deal, the central bank sets the limit, but EU governments set the top amount."
   },
   "eo-14436": {
    "id": "eo-14436",
@@ -1357,7 +1364,7 @@
    "headline": "GENIUS Act rules move forward: the NCUA sends its final stablecoin-issuer standards rule for White House review, joining the FDIC's; OCC final rule adopted",
    "date": "2026-12-04",
    "org": "NCUA; FDIC; OCC; Federal Reserve Board; U.S. Treasury",
-   "what_changed": "Update, Dec 4: OIRA received the National Credit Union Administration's final rule 'Implementation of the GENIUS Act - Standards' (RIN 3133-AG10), according to OIRA's list of rules under review dated Dec 5; the text hasn't been released. Earlier: on Nov 18, 2026, OIRA received the FDIC's final rule setting GENIUS Act requirements for the stablecoin issuers it supervises (RIN 3064-AG19), still under review; the OCC adopted its final GENIUS rule (new 12 CFR Part 15) on Oct 21, 2026, effective Jan 18, 2027; the Fed proposed reserve, capital and application rules on Sept 24, 2026, with comments due Nov 30; and Treasury's section 3 proposal (2026-16796) closed for comment on Oct 19, 2026.",
+   "what_changed": "Update, Dec 10: the FDIC board meets at 10 AM EST today to vote on its final GENIUS Act rule. Trade press (OneSafe, Dec 8-9) reported that Treasury's final 'GENIUS Act Implementation' rule on principles for state regimes (RIN 1505-AC90) reached OIRA on Dec 7; today's OIRA list loaded only partly, so this wasn't confirmed. Update, Dec 4: OIRA received the National Credit Union Administration's final rule 'Implementation of the GENIUS Act - Standards' (RIN 3133-AG10), according to OIRA's list of rules under review dated Dec 5; the text hasn't been released. Earlier: on Nov 18, 2026, OIRA received the FDIC's final rule setting GENIUS Act requirements for the stablecoin issuers it supervises (RIN 3064-AG19), still under review; the OCC adopted its final GENIUS rule (new 12 CFR Part 15) on Oct 21, 2026, effective Jan 18, 2027; the Fed proposed reserve, capital and application rules on Sept 24, 2026, with comments due Nov 30; and Treasury's section 3 proposal (2026-16796) closed for comment on Oct 19, 2026.",
    "summary": "From Jan 18, 2027, only licensed issuers may issue payment stablecoins in the U.S. Issuers must back coins fully with reserves such as short-term Treasury bills and meet redemption, capital and risk standards. Starting July 18, 2028, digital-asset service providers may not offer U.S. persons stablecoins from issuers that are not permitted. The OCC set BSA, AML and sanctions requirements aside for a separate rulemaking with Treasury, whose final version also reached OIRA on Nov 18 (tracked). The FDIC's final text hasn't been released. Treasury's proposal defines 'issue' to exclude transfers 'required by a lawful order'. At the Dec 1 House hearing, FDIC Chairman Hill said the FDIC is considering a rule on how it would resolve a failed stablecoin-issuing uninsured national bank and asked Congress for technical fixes; the OCC and FDIC expect most rules by Jan 18, while Fed Vice Chair for Supervision Bowman said meeting that date will be difficult for the Fed. None of the testimony proposed limits on deposits, withdrawals or transfers.",
    "control_type": "Permission",
    "affected": "Sector or group",
@@ -1375,6 +1382,13 @@
     "date": "2027-01-18"
    },
    "sources": [
+    {
+     "title": "GENIUS Act Rules at OIRA: Treasury Joins FDIC and FinCEN",
+     "url": "https://www.onesafe.io/blog/genius-rules-oira-status-treasury-fdic-fincen",
+     "publisher": "OneSafe",
+     "date": "2026-12-09",
+     "primary": false
+    },
     {
      "title": "Executive Order Submissions Under Review (list dated Dec 5, 2026; RIN 3133-AG10 received Dec 4)",
      "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
@@ -1450,7 +1464,7 @@
      "stage": "Adopted"
     }
    ],
-   "updated_on": "2026-12-05",
+   "updated_on": "2026-12-10",
    "plain": "A third agency, the NCUA (which oversees credit unions), sent its final rules for stablecoins (digital dollars made by companies) for White House review. These rules license coin makers. They don't limit what holders can withdraw."
   },
   "h41-2026-10-29-discount-window": {
@@ -2054,12 +2068,12 @@
   "intl-ecb-digital-euro-holding-limits": {
    "id": "intl-ecb-digital-euro-holding-limits",
    "section": "international",
-   "headline": "ECB President says each person's digital euro holdings will be capped at around EUR 3,000; the EU law that would set the cap is still in talks",
-   "date": "2026-12-09",
-   "org": "European Central Bank; European Parliament and Council",
+   "headline": "EU reaches political deal on the digital euro law: holdings will be capped, with the ECB setting limits under a ceiling EU governments fix; the ECB President puts the cap at around EUR 3,000",
+   "date": "2026-12-10",
+   "org": "Council of the EU and European Parliament; European Central Bank",
    "who": "Christine Lagarde, ECB President (remarks at a Financial Times event, Dec 9); Piero Cipollone, ECB Executive Board member (leads the digital euro project)",
-   "what_changed": "On Dec 9, 2026, ECB President Christine Lagarde told a Financial Times event that the amount of digital euro held by any account or person will be capped at around 3,000 euros (about $3,250), saying this answers banks' fears that the digital euro would drain their deposits, Reuters reported. On Oct 6, Executive Board member Piero Cipollone had presented ECB analysis of holding limits of EUR 500-3,000 and called the figures illustrative; he also confirmed a 12-month pilot from the second half of 2027, aiming at first issuance in 2029 if the law is done by the end of 2026.",
-   "summary": "The digital euro would carry a per-person cap on holdings, explicitly to stop savers moving too much money out of banks in a crisis. Lagarde's Dec 9 figure of around EUR 3,000 is the ECB's firmest public number so far; earlier ECB analysis said limits up to EUR 3,000 would cause no aggregate outflow under normal conditions, and Cipollone had called the figures illustrative. The figure is the ECB's view, not law. Reporting says the cap will not be written into the law itself; the ECB would recommend it and legislators would decide, and Parliament wants the Commission to set it on ECB advice while the Council wants to set it itself. The ECB is also exploring conditional payments as a future feature. The seventh round of political talks (trilogue) began Nov 18 and ended at 4:30 a.m. on Nov 19 after more than 14 hours without a deal, ANSA reported; sticking points included whether people hit by other countries' sanctions that the EU doesn't recognize can still use the digital euro, and the fee model for merchants. Negotiators plan another meeting, and the Irish presidency still aims for a political agreement by the end of 2026. Reports said the method for setting the holding limit, and who sets it, is still open. CriptoNoticias reported on Nov 17 that without a deal this year the file would pass to the next Council presidency, which could push the launch to 2030. On Nov 26, EU leaders' European Council nominated Pablo Hernández de Cos, general manager of the Bank for International Settlements and a former Bank of Spain governor, to succeed ECB President Christine Lagarde, whose term ends in February 2027; the European Parliament and the ECB's Governing Council must be consulted first. CoinDesk reported he favors tokenized bank deposits and has questioned whether stablecoins can work as money at scale, and Ledger Insights noted the ECB's leaders could matter for the holding cap if the law leaves the figure to the ECB. He has not announced a view on the cap. On Dec 2 the ECB published its first progress report on this project phase (Nov 2025 to Oct 2026): a pilot with Eurosystem staff as users and 36 payment providers starts in the second half of 2027, using a 'beta' digital euro without legal-tender status. It set no holding cap. Further trilogue rounds are planned for Dec 3 and Dec 16, according to Agence Europe as cited by trade press.",
+   "what_changed": "On Dec 10, 2026, the Council of the EU and the European Parliament reached political agreement on the 'single currency package' (three regulations: the digital euro, its distribution outside the euro area, and cash). The deal limits how many digital euros can be held in a wallet at one time: the ECB sets EU-wide limits within an overall ceiling fixed by a Council implementing decision based on an ECB recommendation, and the ceiling may be adjusted every two years. Basic services (holding, sending and receiving) are free for consumers, the digital euro works offline, and businesses get 18 months after first issuance to accept it at physical points of sale. The same package requires shops to accept euro cash with few exceptions, bans 'no cash' signs, and obliges member states to guarantee access to cash and plan for severe payment outages. On Dec 9, ECB President Christine Lagarde said the cap would be around EUR 3,000 per person, to address banks' fears of deposit outflows.",
+   "summary": "The digital euro will carry a per-person holding cap, explicitly to stop savers moving too much money out of banks, especially in a crisis. The deal settles who sets it: the ECB sets the limits, but only under a ceiling decided by EU governments on the ECB's recommendation and reviewable every two years. Lagarde's figure of around EUR 3,000 is the ECB's view; the law itself does not fix a number, according to the Council's summary. Payments above a user's balance can be drawn automatically from a linked bank account, so the cap limits holdings, not payment size. The legal texts must still be finalised and formally endorsed by both the Council and the Parliament, and the ECB decides when to issue; a pilot with Eurosystem staff and 36 payment providers is expected in the second half of 2027, and the Parliament said the aim is to have the digital euro by 2029. Pablo Hernández de Cos, nominated to succeed Lagarde when her term ends in February 2027, will lead the ECB when the first ceiling is set.",
    "control_type": "Prohibition",
    "affected": "Sector or group",
    "stage": "Proposal",
@@ -2069,22 +2083,36 @@
     10
    ],
    "direction": "Toward controls",
-   "evidence": "Credible reporting",
+   "evidence": "Official document",
    "momentum": "Mentioned by officials",
-   "official_acknowledgment": "Yes - ECB President's public remarks on Dec 9 (Reuters) and an ECB Executive Board member's Oct 6 speech",
+   "official_acknowledgment": "Yes - Council of the EU press release (Dec 10) and ECB President's remarks (Dec 9)",
    "linked_bills_or_rules": "EU digital euro regulation (trilogue); ECB Pontes settlement service",
    "verdict": "Confirmed",
    "claim": "",
    "claimant": "",
    "claim_rating": "",
-   "why_it_matters": "It is the clearest live example of a major democracy designing a cap on how much public digital money one person can hold, justified by deposit-flight risk, and the ECB President has now put a number on it.",
-   "why_it_might_not": "Applies only in the euro area; the cap limits holdings of one instrument, not payments (wallets link to bank accounts); and the U.S. has moved to bar a Fed CBDC.",
+   "why_it_matters": "It would be the first major Western central-bank money with a built-in legal cap on how much each person may hold, designed with bank runs in mind. U.S. officials or commentators may cite it as a model or a warning.",
+   "why_it_might_not": "It applies only in the euro area, sits alongside a new legal guarantee that shops accept cash, and still needs formal adoption. U.S. law bars the Fed from issuing a retail digital dollar until Dec 31, 2030.",
    "us_link": "No identifiable U.S. link. Direct effect on Americans: none (affects euro-area users). A Fed CBDC is barred under recent U.S. legislation per news reports (see counter-signal).",
    "next_milestone": {
-    "what": "Next round of EU talks (trilogue) on the digital euro law, reported for Dec 16; a political deal is targeted by the end of 2026 but not fixed",
-    "date": "2026-12-16"
+    "what": "Council and Parliament formally endorse the final texts (no date set); ECB pilot expected in 2027",
+    "date": null
    },
    "sources": [
+    {
+     "title": "Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+     "publisher": "Council of the EU",
+     "date": "2026-12-10",
+     "primary": true
+    },
+    {
+     "title": "EU institutions agree on legal framework for digital euro",
+     "url": "https://www.channelnewsasia.com/business/eu-institutions-agree-legal-framework-digital-euro-6663346",
+     "publisher": "Reuters via CNA",
+     "date": "2026-12-10",
+     "primary": false
+    },
     {
      "title": "ECB's Lagarde says digital euro accounts will be capped at EUR 3,000",
      "url": "https://live.euronext.com/en/financial-news/ecbs-lagarde-says-digital-euro-accounts-will-be-capped-eu3000",
@@ -2164,11 +2192,11 @@
     }
    ],
    "quote": {
-    "text": "will be capped at around 3,000 euros",
-    "source_url": "https://live.euronext.com/en/financial-news/ecbs-lagarde-says-digital-euro-accounts-will-be-capped-eu3000"
+    "text": "introduces limits on the amount of digital euros that can be held",
+    "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
    },
    "first_seen": "2026-11-04",
-   "last_change": "2026-12-09",
+   "last_change": "2026-12-10",
    "status": "ADVANCED",
    "open": true,
    "status_history": [
@@ -2181,10 +2209,15 @@
      "date": "2026-12-09",
      "status": "ADVANCED",
      "stage": "Proposal"
+    },
+    {
+     "date": "2026-12-10",
+     "status": "ADVANCED",
+     "stage": "Proposal"
     }
    ],
-   "updated_on": "2026-12-09",
-   "plain": "The head of Europe's central bank said each person could hold only about 3,000 euros (about $3,250) in digital euros. European leaders still have not agreed on the law."
+   "updated_on": "2026-12-10",
+   "plain": "European lawmakers agreed on rules for a digital euro, a digital form of cash. Each person could hold only about 3,000 euros of it. Shops there must also keep taking cash. This is not a U.S. rule."
   },
   "intl-fatf-r16-payment-transparency": {
    "id": "intl-fatf-r16-payment-transparency",
@@ -2255,12 +2288,12 @@
   "intl-imf-financial-repression-paper": {
    "id": "intl-imf-financial-repression-paper",
    "section": "international",
-   "headline": "IMF working paper builds new measures of 'financial repression' across advanced economies",
-   "date": "2026-07-31",
+   "headline": "IMF staff say conditions for 'financial repression' are present again, noting it often travels with capital controls; they call it costly and not a preferred path",
+   "date": "2026-12-09",
    "org": "International Monetary Fund (staff working paper)",
    "who": "IMF staff authors; views not those of the IMF Board or management",
-   "what_changed": "IMF WP 2026/160, 'The Coming Great Repression?', introduced indicators of pressure on banks and captive investors to hold government bonds, using data on 17 advanced economies since 1920.",
-   "summary": "The paper finds financial repression (steering savings into government debt at below-market rates) peaked after WWII, faded, then rose again after 2008. It links repression to high debt and restricted capital mobility. It is research, not advice to any country. It is relevant because rising U.S. debt is a common premise for claims that Americans' savings or retirement accounts could be pushed into Treasuries.",
+   "what_changed": "In the December 2026 issue of the IMF's Finance & Development magazine and an IMF podcast posted Dec 9, IMF economist Neil Shenai wrote that public debt in many advanced economies is at peacetime highs and that financial repression is drawing renewed interest as a way to reduce it. He defines it to include interest-rate ceilings, rules that make banks hold government bonds, and capital controls that keep savers from seeking higher returns abroad. In the podcast he said repression policies tend to travel with capital controls and bans on alternative stores of value. A December SUERF policy brief (No 1627) by four IMF staff summarizes their working paper and says conditions historically linked with elevated repression are present today. The same magazine issue carries an article by economist Ricardo Reis on a new form of 'fiscal dominance' that extracts wealth from government creditors. Earlier: IMF WP 2026/160, 'The Coming Great Repression?' (July 31), built indicators covering 17 advanced economies since 1920.",
+   "summary": "Financial repression means steering savings into government debt at below-market rates. The IMF staff work finds it peaked after World War II, faded, then rose again after 2008, and is more common when debt is high and capital mobility is restricted. The F&D article says repression cut the U.S. debt ratio by about 18 percentage points of GDP from 1945 to 1955. The authors' views are not IMF policy, and Shenai said the standard view among economists is that repression is not a preferred path because of its large costs. Nothing here is a proposal for any country.",
    "control_type": "None",
    "affected": "All Americans",
    "stage": "Study or pilot",
@@ -2268,21 +2301,49 @@
    "signal_numbers": [],
    "direction": "Neutral",
    "evidence": "Official document",
-   "momentum": "New",
-   "official_acknowledgment": "IMF staff research with standard disclaimer",
+   "momentum": "Spreading",
+   "official_acknowledgment": "IMF staff publications (F&D magazine, podcast, SUERF brief) with standard disclaimers that views are the authors'",
    "linked_bills_or_rules": "None",
    "verdict": "Confirmed",
    "claim": "",
    "claimant": "",
    "claim_rating": "",
-   "why_it_matters": "Gives analysts a measurable yardstick for Tier 2 signals such as required holdings of government debt.",
-   "why_it_might_not": "Descriptive history; no proposal; whether the U.S. sample shows rising repression was not verified here.",
-   "us_link": "Sample of 17 advanced economies likely includes the U.S. (not verified in the abstract); no U.S. policy link.",
+   "why_it_matters": "Staff of a major official body now say openly that the conditions for repression, which can include capital controls and forced holdings of government debt, are present in advanced economies again. Rising U.S. debt is a common premise for claims that Americans' savings could be pushed into Treasuries.",
+   "why_it_might_not": "This is research and commentary, not IMF policy or advice; the authors call repression costly, and no U.S. official has proposed required Treasury holdings or limits on moving money abroad.",
+   "us_link": "The article cites the U.S. after World War II as a case of repression; it proposes no U.S. policy.",
    "next_milestone": {
-    "what": "None scheduled",
+    "what": "Any official proposal to require banks, funds or retirement accounts to hold government debt (none found)",
     "date": null
    },
    "sources": [
+    {
+     "title": "What Is Financial Repression? (F&D, December 2026)",
+     "url": "https://www.imf.org/en/publications/fandd/issues/2026/12/back-to-basics-what-is-finantial-repression-neil-shenai",
+     "publisher": "IMF Finance & Development",
+     "date": "2026-12-01",
+     "primary": true
+    },
+    {
+     "title": "Neil Shenai on Financial Repression (podcast)",
+     "url": "https://www.imf.org/en/news/podcasts/all-podcasts/2026/12/09/neil-shenai-on-financial-repression",
+     "publisher": "IMF",
+     "date": "2026-12-09",
+     "primary": true
+    },
+    {
+     "title": "The coming great repression? New measures and a century of evidence (SUERF Policy Brief No 1627)",
+     "url": "https://www.suerf.org/wp-content/uploads/2026/12/SUERF-Policy-Brief-1627_Bolhuis-Koosakul-Shenai-Yang-.pdf",
+     "publisher": "SUERF",
+     "date": "2026-12-01",
+     "primary": false
+    },
+    {
+     "title": "Fiscal Dominance Redux (F&D, December 2026)",
+     "url": "https://www.imf.org/en/publications/fandd/issues/2026/12/fiscal-dominance-redux-ricardo-reis",
+     "publisher": "IMF Finance & Development",
+     "date": "2026-12-01",
+     "primary": false
+    },
     {
      "title": "The Coming Great Repression? New Measures and a Century of Evidence (IMF WP 2026/160)",
      "url": "https://www.elibrary.imf.org/view/journals/001/2026/160/article-A001-en.xml",
@@ -2292,22 +2353,27 @@
     }
    ],
    "quote": {
-    "text": "financial repression has been a persistent feature of modern history",
-    "source_url": "https://www.elibrary.imf.org/view/journals/001/2026/160/article-A001-en.xml"
+    "text": "financial repression is not a preferred policy path for any country",
+    "source_url": "https://www.imf.org/en/news/podcasts/all-podcasts/2026/12/09/neil-shenai-on-financial-repression"
    },
    "first_seen": "2026-11-04",
-   "last_change": "2026-07-31",
-   "status": "BASELINE",
+   "last_change": "2026-12-09",
+   "status": "EXPANDED",
    "open": true,
    "status_history": [
     {
      "date": "2026-11-04",
      "status": "BASELINE",
      "stage": "Study or pilot"
+    },
+    {
+     "date": "2026-12-10",
+     "status": "EXPANDED",
+     "stage": "Study or pilot"
     }
    ],
-   "updated_on": "2026-11-04",
-   "plain": "A paper by staff at the International Monetary Fund, a world finance group, looks at how governments push savers to buy their debt. It is research, not advice."
+   "updated_on": "2026-12-10",
+   "plain": "Writers at the International Monetary Fund, a world money group, say high government debt could tempt countries to push savers to buy that debt. They say this is costly. It is research, not a plan."
   },
   "intl-indonesia-fx-purchase-limits": {
    "id": "intl-indonesia-fx-purchase-limits",
@@ -2591,11 +2657,11 @@
   "pl119-101-cbdc-ban": {
    "id": "pl119-101-cbdc-ban",
    "section": "counter_signal",
-   "headline": "Federal law bars the Fed from issuing a retail digital dollar through Dec 31, 2030",
-   "date": "2026-07-11",
+   "headline": "Federal law bars the Fed from issuing a retail digital dollar through Dec 31, 2030; the final FY2027 defense bill would extend the bar to June 12, 2031",
+   "date": "2026-12-08",
    "org": "Congress (21st Century ROAD to Housing Act, P.L. 119-101)",
-   "what_changed": "The 21st Century ROAD to Housing Act (P.L. 119-101), enacted July 11, 2026, added 12 U.S.C. 423. It bars the Federal Reserve from issuing a retail central bank digital currency, directly or through intermediaries, until Dec 31, 2030.",
-   "summary": "This is the strongest U.S. counter-signal: it blocks the government-issued programmable money that most 'digital control' scenarios assume. The standalone Anti-CBDC Surveillance State Act (H.R. 1919) passed the House but isn't separately law. A House bill to make the bar permanent, H.R. 10017 (Permanent CBDC Ban Act, introduced Aug 3, 2026), is still in committee.",
+   "what_changed": "Update, Dec 8-9: the negotiated FY2027 defense bill, H.R. 11244 (Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027), introduced Dec 8 with text released by the Senate Armed Services Committee leaders, would move the end date of the CBDC bar from Dec 31, 2030 to June 12, 2031, as reported by trade press; the provision sits among the bill's surveillance-law sections. The House Rules Committee met on the bill on Dec 9. It has not passed either chamber. Background: the 21st Century ROAD to Housing Act (P.L. 119-101), enacted July 11, 2026, added 12 U.S.C. 423, barring the Federal Reserve from issuing a retail central bank digital currency, directly or through intermediaries, until Dec 31, 2030.",
+   "summary": "This is the strongest U.S. counter-signal: it blocks the government-issued programmable money that most 'digital control' scenarios assume. The defense bill's change would add about five and a half months; the law also says Congress would have to authorize any Fed CBDC. The standalone Anti-CBDC Surveillance State Act (H.R. 1919) passed the House but isn't separately law. A House bill to make the bar permanent, H.R. 10017 (Permanent CBDC Ban Act, introduced Aug 3, 2026), is still in committee. The extension's exact wording was taken from reporting, not checked in the bill text.",
    "control_type": "None",
    "affected": "All Americans",
    "stage": "In effect",
@@ -2606,12 +2672,33 @@
    "direction": "Away from controls",
    "evidence": "Official document",
    "why_it_matters": "It takes a government-issued programmable digital dollar off the table for about four years.",
-   "why_it_might_not": "The bar sunsets at the end of 2030 unless extended. It doesn't cover private programmable money such as stablecoins and tokenized deposits, which is where programmability is actually growing.",
+   "why_it_might_not": "The bar sunsets unless extended, and the defense bill's extension is short and not yet law. It doesn't cover private programmable money such as stablecoins and tokenized deposits, which is where programmability is actually growing.",
    "next_milestone": {
-    "what": "The bar sunsets unless Congress extends it",
-    "date": "2030-12-31"
+    "what": "House and Senate votes on the FY2027 defense bill (H.R. 11244), which would extend the bar to June 12, 2031 (no dates set)",
+    "date": null
    },
    "sources": [
+    {
+     "title": "H.R. 11244 - Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 (Rules Committee page)",
+     "url": "https://rules.house.gov/bill/119/NDAA-FY-27",
+     "publisher": "House Rules Committee",
+     "date": "2026-12-09",
+     "primary": true
+    },
+    {
+     "title": "H.R. 11244 (introduced Dec 8, 2026)",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/pdf/BILLS-119hr11244ih.pdf",
+     "publisher": "GovInfo",
+     "date": "2026-12-08",
+     "primary": true
+    },
+    {
+     "title": "How the defense bill puts the Fed's CBDC ban back in play",
+     "url": "https://www.gfmreview.com/crypto/how-the-defense-bill-puts-the-fed-s-cbdc-ban-back-in-play",
+     "publisher": "Global Financial Market Review",
+     "date": "2026-12-09",
+     "primary": false
+    },
     {
      "title": "21st Century ROAD to Housing Act Becomes Law",
      "url": "https://www.sheppard.com/insights/blogs/21st-century-road-to-housing-act-becomes-law",
@@ -2667,18 +2754,23 @@
     "source_url": "https://www.sheppard.com/insights/blogs/21st-century-road-to-housing-act-becomes-law"
    },
    "first_seen": "2026-11-04",
-   "last_change": "2026-07-11",
-   "status": "BASELINE",
+   "last_change": "2026-12-08",
+   "status": "ADVANCED",
    "open": true,
    "status_history": [
     {
      "date": "2026-11-04",
      "status": "BASELINE",
      "stage": "In effect"
+    },
+    {
+     "date": "2026-12-10",
+     "status": "ADVANCED",
+     "stage": "In effect"
     }
    ],
-   "updated_on": "2026-11-05",
-   "plain": "A new law bars the Fed, the nation's central bank, from issuing a digital dollar to the public until Dec 31, 2030. That blocks government digital cash that could carry rules on how people spend."
+   "updated_on": "2026-12-10",
+   "plain": "A law bars the Fed, the nation's central bank, from making a digital dollar for the public until Dec 31, 2030. A defense bill in Congress would stretch that to June 12, 2031."
   },
   "russia-digital-ruble-mass-launch": {
    "id": "russia-digital-ruble-mass-launch",
@@ -4097,25 +4189,32 @@
   "dol-1210-AC38-401k-alternatives": {
    "id": "dol-1210-AC38-401k-alternatives",
    "section": "counter_signal",
-   "headline": "Labor Department sends its final rule easing private-market, real estate and crypto funds into 401(k) plans for White House review",
-   "date": "2026-11-05",
+   "headline": "Labor Department publishes its final rule easing private-market, real estate and crypto funds into 401(k) plans; it takes effect Feb 16, 2027",
+   "date": "2026-12-10",
    "org": "Department of Labor (Employee Benefits Security Administration)",
-   "what_changed": "On Nov 5, 2026, the Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (RIN 1210-AC38) arrived at the White House Office of Information and Regulatory Affairs for review, according to news reports citing the office's public docket. This review is the last step before publication; the final text isn't public, and there is no deadline.",
-   "summary": "The March 31, 2026 proposal would give employers and other plan managers a legal safe harbor when they add funds holding alternative assets to 401(k) menus, if they weigh six factors: performance, fees, liquidity, valuation, benchmarks and complexity. Alternative assets include private equity and debt, real estate, commodities, infrastructure, lifetime-income strategies and actively managed funds that hold digital assets. The rule carries out an August 2025 executive order (EO 14330). It wouldn't require any plan to offer these funds; it deals with how plan managers choose investments and doesn't address withdrawals or rollovers. The proposal notes such assets can carry higher fees and be harder to sell and to price. On Nov 24, the Labor Department also published a related proposal on plan managers' duty of loyalty (RIN 1210-AC37, FR Doc 2026-23936). It would remove wording tied to environmental, social and governance (ESG) investing and drop the rule's 'tiebreaker' and participant-preference provisions, and it says it supplements the March proposal. It sets standards for how plan managers choose investments and vote shares; it doesn't limit withdrawals or rollovers.",
+   "what_changed": "On Dec 10, 2026, the Federal Register published the Labor Department's final rule 'Fiduciary Duties in Selecting Designated Investment Alternatives' (FR Doc 2026-25049, 91 FR 81280, RIN 1210-AC38), effective Feb 16, 2027. It clarifies, and gives a safe harbor for, a plan fiduciary's duty of prudence when choosing the investment options offered in participant-directed plans such as 401(k)s, including asset allocation funds that hold alternative assets. Earlier: the final rule reached White House review on Nov 5, 2026.",
+   "summary": "The rule carries out an August 2025 executive order (EO 14330). Under the March 31, 2026 proposal, plan managers who weigh six factors (performance, fees, liquidity, valuation, benchmarks and complexity) get a safe harbor when they add funds holding alternative assets such as private equity and debt, real estate, commodities, infrastructure and digital assets. It doesn't require any plan to offer these funds and doesn't address withdrawals or rollovers. This summary relies on the final rule's published summary and the proposal; the 99-page final text was not reviewed in full. On Nov 24, the Labor Department also proposed a related rule on plan managers' duty of loyalty (RIN 1210-AC37), which removes ESG-related wording.",
    "control_type": "None",
    "affected": "Sector or group",
-   "stage": "Proposal",
+   "stage": "Adopted",
    "tier": null,
    "signal_numbers": [],
    "direction": "Away from controls",
-   "evidence": "Credible reporting",
+   "evidence": "Official document",
    "why_it_matters": "Limits on what retirement savers can hold are one form of financial repression this monitor watches for. This rule moves the other way, making it easier for 401(k) plans to offer assets beyond stocks, bonds and cash funds.",
    "why_it_might_not": "It's a legal safe harbor, not a mandate: employers still decide what their plans offer, the final text could change, and the proposal doesn't address withdrawals or rollovers. Funds holding private assets can themselves limit how quickly investors cash out.",
    "next_milestone": {
-    "what": "White House review ends and the Labor Department publishes the final rule (no deadline set)",
-    "date": null
+    "what": "Rule takes effect",
+    "date": "2027-02-16"
    },
    "sources": [
+    {
+     "title": "Fiduciary Duties in Selecting Designated Investment Alternatives (final rule, FR Doc 2026-25049)",
+     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25049/fiduciary-duties-in-selecting-designated-investment-alternatives",
+     "publisher": "Federal Register (Labor Department)",
+     "date": "2026-12-10",
+     "primary": true
+    },
     {
      "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights (FR Doc 2026-23936)",
      "url": "https://www.federalregister.gov/public-inspection/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
@@ -4157,18 +4256,23 @@
     "source_url": "https://finance.yahoo.com/economy/policy/articles/trumps-401-k-private-assets-192640167.html"
    },
    "first_seen": "2026-11-08",
-   "last_change": "2026-11-05",
-   "status": "NEW",
+   "last_change": "2026-12-10",
+   "status": "ADVANCED",
    "open": true,
    "status_history": [
     {
      "date": "2026-11-08",
      "status": "NEW",
      "stage": "Proposal"
+    },
+    {
+     "date": "2026-12-10",
+     "status": "ADVANCED",
+     "stage": "Adopted"
     }
    ],
-   "updated_on": "2026-11-24",
-   "plain": "The Labor Department (which oversees work retirement plans) sent the White House a final rule on Nov 5. It would let 401(k) plans add more kinds of funds, like real estate or crypto, but no plan must offer them."
+   "updated_on": "2026-12-10",
+   "plain": "A new Labor Department rule makes it easier for 401(k) retirement plans to offer funds that own private companies, real estate or crypto. It does not limit taking money out."
   },
   "foster-real-time-regulatory-study-act-draft": {
    "id": "foster-real-time-regulatory-study-act-draft",
@@ -7938,7 +8042,7 @@
    "headline": "FinCEN investigates a cyber intrusion and lets affected filers delay certain reports until Dec 30; bank regulators say they won't penalize late filings caused by the outage",
    "date": "2026-11-25",
    "org": "Financial Crimes Enforcement Network (FinCEN), U.S. Treasury; Federal Reserve, FDIC, OCC and NCUA",
-   "what_changed": "On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
+   "what_changed": "Update, Dec 8: FinCEN said it is targeting Dec 14 to bring its bulk e-filing channel (Secure Direct Transfer Mode) back online, the ABA Banking Journal reported; the Dec 30 deadline for delayed filings is unchanged. On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
    "summary": "Neither the order nor the joint statement pauses anti-money-laundering duties: institutions must keep monitoring for suspicious transactions and can use FinCEN's hotline for urgent cases. FinCEN hasn't said when the intrusion began, who was behind it or whether any data was taken; forensic work continues, and FinCEN may modify or extend the order. News reports noted other recent intrusions at federal agencies, including an unclassified CIA and ODNI analysis system, but officials haven't linked them to FinCEN's incident. As of Nov 26, news reports said FinCEN's e-filing site still warned that some services may be unavailable, and FinCEN still hadn't said what was accessed.",
    "plain": "Bank regulators said they won't punish banks for late reports caused by the hacking problem at FinCEN, a Treasury office that gets bank reports. No one's money is limited.",
    "control_type": "Visibility",
@@ -7951,7 +8055,7 @@
    "why_it_matters": "FinCEN receives the reports banks file about customers' large cash transactions and suspicious activity, the government's main window into how Americans move money. A breach could expose sensitive financial details, and the outage shows this reporting system can be interrupted.",
    "why_it_might_not": "It doesn't let anyone block or delay transactions: banks keep processing payments, and the relief only delays some filings until Dec 30. FinCEN hasn't said that any data was taken, and a person familiar with the matter said there was no evidence so far that its main report databases were breached.",
    "next_milestone": {
-    "what": "Delayed filings come due unless FinCEN extends the order; FinCEN restores its systems and says what was accessed (no date given)",
+    "what": "Bulk e-filing targeted to reopen by Dec 14; delayed filings come due Dec 30 unless FinCEN extends the order",
     "date": "2026-12-30"
    },
    "quote": {
@@ -7959,6 +8063,13 @@
     "source_url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident"
    },
    "sources": [
+    {
+     "title": "FinCEN plans to soon reopen BSA e-filing system following outage",
+     "url": "https://bankingjournal.aba.com/2026/12/fincen-plans-to-soon-reopen-bsa-e-filing-system-following-outage/",
+     "publisher": "ABA Banking Journal",
+     "date": "2026-12-08",
+     "primary": false
+    },
     {
      "title": "SR 26-10: Joint Statement of Supervisory Policy for Bank Secrecy Act Reporting in Response to a Service Disruption",
      "url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2610.htm",
@@ -8038,7 +8149,7 @@
     }
    ],
    "first_seen": "2026-11-25",
-   "updated_on": "2026-11-27",
+   "updated_on": "2026-12-10",
    "last_change": "2026-11-25",
    "status": "EXPANDED",
    "status_history": [
@@ -9244,6 +9355,73 @@
      "stage": "Adopted"
     }
    ]
+  },
+  "claim-vickers-beck-digital-currency-crisis-2026-12": {
+   "id": "claim-vickers-beck-digital-currency-crisis-2026-12",
+   "section": "claims_checked",
+   "headline": "Author Damon Vickers on Glenn Beck: a financial crisis could be used to win Americans' acceptance of a digital currency with more oversight",
+   "date": "2026-12-09",
+   "org": "The Glenn Beck Program",
+   "who": "Damon Vickers, investor and author of 'The Final Bubble', a guest on The Glenn Beck Program on Dec 9, 2026",
+   "what_changed": "On the Dec 9, 2026 Glenn Beck Program, guest Damon Vickers warned that dependence on digital money could leave Americans open to financial surveillance and restrictions, and that a financial crisis could make people accept a digital currency with greater oversight, sold as necessary for their safety, according to the show's published write-up. Beck plans to have him back.",
+   "summary": "We read the show's write-up, not a transcript. It names no plan, bill or rule. On the record: federal law bars the Fed from issuing a retail digital dollar until Dec 31, 2030, and the pending defense bill would extend that to June 12, 2031. Regulated stablecoins (digital dollars made by companies) will have to be able to freeze coins on lawful orders when the GENIUS Act takes effect Jan 18, 2027, which is a real but order-based ability to restrict specific coins. We found no official proposal for a government digital currency with spending limits. Because the claim is a prediction about a future crisis, it can't be confirmed or ruled out.",
+   "control_type": "None",
+   "affected": "All Americans",
+   "stage": "Talk",
+   "tier": null,
+   "signal_numbers": [],
+   "direction": "Neutral",
+   "evidence": "Commentary only",
+   "momentum": "New",
+   "verdict": "Speculative",
+   "official_acknowledgment": "None found",
+   "linked_bills_or_rules": "None cited in the write-up",
+   "claim": "A financial crisis could be used to get Americans to accept a digital currency system with more surveillance and restrictions.",
+   "claimant": "Damon Vickers (on The Glenn Beck Program)",
+   "claim_rating": "Can't verify",
+   "why_it_matters": "The show reaches a large audience, and the warning ties into real features of private digital money, such as stablecoin freeze powers.",
+   "why_it_might_not": "It is a general prediction, not a report of a specific plan, and U.S. law currently bars a Fed digital dollar.",
+   "us_link": "",
+   "next_milestone": {
+    "what": "Recheck when Vickers returns to the show, as Beck said he would (no date set)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "Damon Vickers warns Glenn Beck: The biggest bubble is about to burst",
+     "url": "https://www.glennbeck.com/read/articles/damon-vickers-warns-glenn-beck-the-biggest-bubble-is-about-to-burst",
+     "publisher": "GlennBeck.com",
+     "date": "2026-12-09",
+     "primary": true
+    },
+    {
+     "title": "Best of the Program | Guest: Damon Vickers | 12/9/26",
+     "url": "https://wbhpam.iheart.com/featured/glenn-beck/content/2026-12-09-175-the-glenn-beck-program-best-of-the-program-guest-damon-vickers-12926/",
+     "publisher": "iHeart",
+     "date": "2026-12-09",
+     "primary": false
+    },
+    {
+     "title": "12 U.S. Code § 423",
+     "url": "https://www.law.cornell.edu/uscode/text/12/423",
+     "publisher": "Cornell LII (U.S. Code)",
+     "date": null,
+     "primary": true
+    }
+   ],
+   "first_seen": "2026-12-10",
+   "updated_on": "2026-12-10",
+   "last_change": "2026-12-09",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-10",
+     "status": "NEW",
+     "stage": "Talk"
+    }
+   ],
+   "plain": "On Glenn Beck's show, author Damon Vickers said a money crisis could be used to get people to accept a closely watched digital currency. Can't tell yet. It is a guess about the future."
   }
  },
  "levels": [
@@ -9390,61 +9568,59 @@
   {
    "date": "2026-12-09",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-10",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; the changes found since yesterday's report are abroad or in the private sector: the European Central Bank's president said each person's digital euro holdings will be capped at around 3,000 euros, Sri Lanka will keep its limits on residents' outward capital transfers past Dec 19, Japan's central bank began testing tokens for the deposits banks hold with it, a large UK bank launched tokenized deposits for business clients, and a U.S. bank group said banks should be able to restrict or suspend outside AI agents in customer accounts.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review (confirmed on today's full review list), alongside the FDIC's and the NCUA's final GENIUS Act rules; the FDIC board meets Dec 10 to vote on its final GENIUS Act rule, and the Act takes effect Jan 18; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closed for comment on Dec 7, with a final rule to follow; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Sri Lanka, Russia, Nigeria, India and Iran measures, the European Central Bank's planned digital euro holding cap and Japan's deposit-token tests are abroad; private credit funds' withdrawal caps are their own contract terms; the bank group's AI-agent principles are an industry view, not a rule; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Changes since the Dec 8 report: Sri Lanka's Cabinet approved on Dec 8 new regulations to keep limits on residents' outward capital transactions when the current order expires Dec 19, with the new limits not yet published (new); Lloyds launched a tokenized-deposit wallet for selected UK business clients on Dec 7 (new); and the Bank Policy Institute published principles on Dec 8 saying banks should be able to deny, condition, restrict, monitor and suspend outside AI agents in customer accounts (added to the tracked AI-agents item). A recheck at about 9:10 AM EST added two changes: ECB President Christine Lagarde said on Dec 9 that digital euro holdings will be capped at around 3,000 euros per person (advanced), and the Bank of Japan began trials on Dec 9 of turning banks' central bank deposits into tokens for settlement (advanced). The recheck found nothing new from FinCEN, OFAC, Treasury, the Fed, the FDIC or the White House; the Dec 10 Federal Register filings posted at 8:45 AM EST hold nothing from FinCEN, OFAC or the banking agencies on limits on money; and the SEC's Dec 8 proposal on broker-dealer custody of crypto assets sets customer protections, not limits. Also checked, as of about 7:30 AM EST on Wednesday: the White House review list loaded in full and still shows the FinCEN stablecoin-issuer, FDIC and NCUA GENIUS Act rules and the anti-money-laundering program rules pending, with nothing new from Treasury or the banking agencies; the FDIC board will vote Dec 10 on its final GENIUS Act rule and the capital rule; nothing from FinCEN or Treasury appears in today's or tomorrow's Federal Register; OFAC's Dec 8 actions were Iran oil-network and counterterrorism designations; the Fed's policy meeting ends today at 2 PM EST, after this run; the FDIC lists no bank failure after Nov 27; government funding still runs out Dec 11 and the Senate postponed its first stopgap vote; Iran's central bank said Dec 7 it may restore payment access for three compliant crypto exchanges, and no extension of the Dec 5-8 withdrawal block was reported; and Glenn Beck's latest shows (a guest-hosted Dec 8 show on politics and the shutdown) made no new claims about limits on money.",
-  "flags_lede": "What's new or changed since the previous report on Dec 8, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since yesterday, EU governments and lawmakers agreed a digital euro law that caps how much each person can hold (around 3,000 euros, per the ECB President), the final U.S. defense bill would extend the ban on a Fed digital dollar to June 12, 2031, the Labor Department published its 401(k) rule easing access to private-market funds, and IMF staff wrote that conditions for 'financial repression', which can include capital controls, are present again.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FinCEN/OFAC stablecoin rule requiring issuers to be able to freeze coins on lawful orders is still under White House review, alongside the FDIC's and the NCUA's final GENIUS Act rules; the FDIC board meets today at 10 AM EST to vote on its final GENIUS Act rule, and the Act takes effect Jan 18; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal closed for comment on Dec 7, and the law requires final rules by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the EU's digital euro holding cap and the Sri Lanka, Russia, Nigeria, India and Iran measures are abroad; the IMF articles are staff research, not policy; the two U.S. moves since yesterday (the defense bill's CBDC-ban extension and the 401(k) rule) point away from controls; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Changes since the Dec 9 report: the Council of the EU and the European Parliament reached political agreement on Dec 10 on the digital euro and cash law, with per-person holding limits set by the ECB under a ceiling fixed by EU governments, a day after ECB President Lagarde said the cap would be around 3,000 euros (advanced); the negotiated FY2027 defense bill (H.R. 11244), introduced Dec 8, would extend the ban on a Fed retail digital dollar from Dec 31, 2030 to June 12, 2031, as reported (advanced); the Labor Department's final rule making it easier for 401(k) plans to offer funds holding alternative assets was published Dec 10, effective Feb 16, 2027 (advanced); IMF staff wrote in the December Finance & Development and a Dec 9 podcast that conditions for financial repression are present again and that it tends to travel with capital controls, while calling it costly (expanded); and on the Dec 9 Glenn Beck Program, author Damon Vickers warned a crisis could be used to win acceptance of a digital currency with more oversight (new claim, rated can't tell yet). Also checked, as of about 7:30 AM EST on Thursday: the Fed raised its policy rate a quarter point to 4 to 4.25 percent on Dec 9 and raised its discount-window rate to match, with no other change to its lending; FinCEN aims to reopen its bulk e-filing channel by Dec 14 and its Dec 30 filing deadline stands; trade press reported that Treasury's final GENIUS Act state-regime rule reached White House review on Dec 7 (not confirmed, because today's review list loaded only partly); OFAC's Dec 9 actions were counterterrorism and counter-narcotics designations; Treasury's Dec 9 release concerned the FATF review of the U.S.; the Dec 10 Federal Register holds nothing from FinCEN, OFAC or the banking agencies on limits on money; nothing new from FinCEN, the FDIC, the SEC, the CFPB or the White House limits money; the FDIC lists no bank failure after Nov 27; the House passed a stopgap funding bill through Mar 19 on Dec 9 (344-74), but a Senate effort stalled and funding still runs out Dec 11; and no extension of Iran's Dec 5-8 withdrawal block was reported.",
+  "flags_lede": "What's new or changed since the previous report on Dec 9, 2026.",
   "flags": [
    {
     "id": "intl-ecb-digital-euro-holding-limits",
     "movement": "ADVANCED"
    },
    {
-    "id": "intl-srilanka-outward-capital-controls-2026-12",
-    "movement": "NEW"
+    "id": "pl119-101-cbdc-ban",
+    "movement": "ADVANCED"
    },
    {
-    "id": "barr-ai-agents-bank-runs-2026-11-16",
+    "id": "dol-1210-AC38-401k-alternatives",
+    "movement": "ADVANCED"
+   },
+   {
+    "id": "intl-imf-financial-repression-paper",
     "movement": "EXPANDED"
    },
    {
-    "id": "intl-lloyds-tokenized-deposit-wallet-2026-12",
+    "id": "claim-vickers-beck-digital-currency-crisis-2026-12",
     "movement": "NEW"
-   },
-   {
-    "id": "intl-boj-digital-money-speech-2026-11-27",
-    "movement": "ADVANCED"
    }
   ],
-  "sources_checked_through": "2026-12-09T09:10:00-05:00",
-  "refreshed_at": "2026-12-09T08:22:38-06:00",
+  "sources_checked_through": "2026-12-10T07:30:00-05:00",
+  "refreshed_at": "2026-12-10T06:25:16-06:00",
   "plain": {
-   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's news is from other countries and from banks, not new U.S. rules.",
-   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Europe's central bank says people there could hold only about 3,000 digital euros each, and Sri Lanka is keeping its limits on moving money abroad. Neither applies in the U.S. A U.S. bank group wants more control over AI tools, not over your own withdrawals.",
+   "today": "Nothing stops people in the U.S. from taking out, moving or saving their money. Today's news is mostly from Europe and from research, plus two U.S. steps that protect people's choices.",
+   "worry": "Not right now. No U.S. rule limits taking out or moving money for most people. Europe agreed on a digital euro that each person there could hold only about 3,000 of. That does not apply here. In the U.S., a bill would keep the ban on a Fed digital dollar a bit longer.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or holds on accounts when a bank fails.",
     "Bans on foreign banks or firms reaching payment apps or coin firms that many Americans use."
    ],
-   "changes_lede": "Five changes: four in other countries and one from a U.S. bank group. None limits how Americans use their money."
+   "changes_lede": "Five changes: two U.S. steps that protect choices, one deal in Europe, one set of world research papers and one claim from a radio show."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
-  {
-   "date": "2026-12-09",
-   "what": "Fed's December policy meeting ends at 2 PM EST, with a 2:30 PM press conference (after this run)",
-   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-   "item_id": null
-  },
   {
    "date": "2026-12-10",
    "what": "Next weekly Fed balance sheet (H.4.1): discount-window and emergency lending",
@@ -9464,10 +9640,15 @@
    "url": "https://www.fdic.gov/news/board-matters/2026/december-10-2026-sunshine-act-meeting-notice"
   },
   {
+   "date": "2026-12-10",
+   "what": "Fed Governor Cook speaks on financial stability analysis (2:15 PM EST)",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
    "date": "2026-12-11",
-   "what": "Federal funding deadline: a must-pass spending bill is due (see what would raise the level)",
+   "what": "Federal funding deadline: the House passed a stopgap through Mar 19 on Dec 9, but the Senate has not acted (see what would raise the level)",
    "item_id": "hr8995-119",
-   "url": "https://www.hngn.com/articles/273714/20261105/lame-duck-congress-returns-funding-deadline-democrats-waiting.htm"
+   "url": "https://thehill.com/homenews/house/6269240-house-passes-bipartisan-stopgap-measure/"
   },
   {
    "date": "2026-12-11",
@@ -9476,10 +9657,9 @@
    "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
   },
   {
-   "date": "2026-12-16",
-   "what": "Next EU digital euro trilogue round; reported date",
-   "item_id": "intl-ecb-digital-euro-holding-limits",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+   "date": "2026-12-14",
+   "what": "FinCEN's target date to bring its bulk e-filing channel back online after the cyber incident",
+   "url": "https://bankingjournal.aba.com/2026/12/fincen-plans-to-soon-reopen-bsa-e-filing-system-following-outage/"
   },
   {
    "date": "2026-12-18",
@@ -9522,12 +9702,6 @@
    "what": "Target for Lebanon's government, central bank and IMF committee to finish the wording of the deposit-repayment (financial gap) law; stated target, not fixed",
    "item_id": "intl-lebanon-withdrawal-limits-2026-11",
    "url": "https://dailybeirut.com/en/lebanon-news/jaber-concludes-imf-talks-small-committee-finalize-financial-gap-law/"
-  },
-  {
-   "date": "2026-12-31",
-   "what": "Targeted political agreement on EU digital euro law (holding-limit procedure) after the Nov 18-19 talks ended without a deal; stated target, not fixed",
-   "item_id": "intl-ecb-digital-euro-holding-limits",
-   "url": "https://www.econostream-media.com/news/2026-10-06/ecb%E2%80%99s_cipollone:_digital_euro_need_not_trigger_aggregate_bank_deposit_outflows.html"
   },
   {
    "date": "2027-01-03",
@@ -9602,6 +9776,11 @@
    "item_id": "intl-ecb-digital-euro-holding-limits"
   },
   {
+   "date": "2027-02-16",
+   "what": "Labor Department's final 401(k) investment-selection rule takes effect",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25049/fiduciary-duties-in-selecting-designated-investment-alternatives"
+  },
+  {
    "date": "2027-02-19",
    "what": "South Korea's limits on crypto transfers to high-risk foreign exchanges and to other people's wallets take effect",
    "item_id": "intl-korea-crypto-fx-reporting-2026-12",
@@ -9629,6 +9808,11 @@
    "what": "Computed expiry of reissued Southwest border MSB GTO (180 days after Sept 4 publication; confirm)",
    "item_id": "2026-18194",
    "url": "https://www.fincen.gov/news/news-releases/fincen-reissues-order-requiring-transparency-msbs-along-southwest-border"
+  },
+  {
+   "date": "2027-03-13",
+   "what": "COINS Act deadline for Treasury's final outbound investment rules",
+   "url": "https://www.cooley.com/news/insight/2026/2026-10-27-treasury-proposes-sweeping-expansion-of-us-outbound-investment-restrictions-under-coins-act"
   },
   {
    "date": "2027-04-09",
@@ -9725,196 +9909,196 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Rechecked about 9:10 AM EST: the Dec 9 regular filing (129 documents for Dec 10 publication) has nothing from FinCEN, OFAC or the banking agencies on deposits or transfers; Treasury items are routine Fiscal Service and Mint forms, and the Federal Register office filed its standard notice on publishing during a funding lapse.",
-   "last_success": "2026-12-09"
+   "note": "Dec 9 regular filing (129 documents for Dec 10): nothing from FinCEN, OFAC or the banking agencies on limits on money; it includes the Labor Department's final 401(k) investment rule (tracked) and a Federal Register notice on publishing during a funding lapse.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "FinCEN's 2026 index shows the MEXC extension (Dec 8) as its latest document; nothing new on limits on money.",
-   "last_success": "2026-12-09"
+   "note": "FinCEN's 2026 index shows 26 documents and nothing after the Dec 8 MEXC extension; OFAC's index adds sanctions items only.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
-   "status": "Checked",
-   "note": "Dec 7 list loaded in full: FinCEN stablecoin-issuer AML and sanctions program rule, FDIC and NCUA GENIUS Act rules, and the AML program rules from FinCEN, OCC, FDIC and NCUA remain under review (tracked); the IRS crypto-reporting (CARF) proposal still waits; nothing new from Treasury or the banking agencies on limits on money.",
-   "last_success": "2026-12-09"
+   "status": "Partial",
+   "note": "The Dec 9 list loaded only through the Health and Human Services entries, so the Treasury and banking-agency entries couldn't be read; trade press reports Treasury's GENIUS Act state-regime rule (RIN 1505-AC90) arrived Dec 7.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "The 2026 agenda is still current; nothing new beyond tracked entries.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
-   "note": "Home page only. Dockets: UBL UAE (FINCEN-2026-0331) Jan 4; customer due diligence Jan 19; FDIC deposit insurance Feb 3; outbound investment closed Dec 7.",
-   "last_success": "2026-12-09"
+   "note": "Home page only. Dockets: UBL UAE (FINCEN-2026-0331) Jan 4; customer due diligence Jan 19; FDIC deposit insurance Feb 3.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
-   "status": "Partial",
-   "note": "Press page returned nothing; Treasury's Dec 8 release on an Iran oil network was confirmed through OFAC. No release on limits on money found.",
-   "last_success": "2026-12-09"
+   "status": "Checked",
+   "note": "Dec 9: a release on the FATF review of the U.S. and a cartel-network sanctions action; nothing on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
-   "note": "Comments on the COINS Act proposal closed Dec 7; no final rule yet.",
-   "last_success": "2026-12-09"
+   "note": "Comments on the COINS Act proposal closed Dec 7; no final rule yet (final rules due by Mar 13, 2027).",
+   "last_success": "2026-12-10"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Dec 8: Iran-related and counterterrorism designations and some removals; nothing on limits on Americans' money.",
-   "last_success": "2026-12-09"
+   "note": "Dec 9: counterterrorism and counter-narcotics designations; nothing on limits on Americans' money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Rechecked: the latest item is still the Dec 4 MEXC extension; no new FinCEN action.",
-   "last_success": "2026-12-09"
+   "note": "No new release after the Dec 4 MEXC extension; a Dec 8 notice targets Dec 14 to restore bulk e-filing (tracked).",
+   "last_success": "2026-12-10"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "Landing page only; nothing new on limits on money.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "No new remarks on stablecoins, payments or capital flows found.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Rechecked: nothing after Dec 4; the policy decision is due at 2 PM EST today, after this check.",
-   "last_success": "2026-12-09"
+   "note": "Dec 9 policy statement: a quarter-point rate rise to 4 to 4.25 percent and a matching discount-window rate rise; nothing on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
-   "note": "No new speeches (meeting blackout). Upcoming: Governor Cook on financial stability analysis Dec 10; Governor Waller on payments Dec 11.",
-   "last_success": "2026-12-09"
+   "note": "Upcoming: Governor Cook on financial stability analysis Dec 10; Governor Waller on payments Dec 11.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "The November 2026 report is tracked; nothing newer.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
    "status": "Checked",
-   "note": "No release since Dec 3; next release Dec 10.",
-   "last_success": "2026-12-09"
+   "note": "No release since Dec 3; next release Dec 10 at 4:30 PM EST, after this run.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Rechecked: nothing new; the board meets Dec 10 at 10 AM EST to vote on its final GENIUS Act rule and the capital rule.",
-   "last_success": "2026-12-09"
+   "note": "Nothing new; the board meets Dec 10 at 10 AM EST on its final GENIUS Act rule and other items.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
-   "note": "Rechecked: no failure after United Fidelity Bank (Nov 27), the seventh of 2026.",
-   "last_success": "2026-12-09"
+   "note": "No failure after United Fidelity Bank (Nov 27), the seventh of 2026.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
-   "note": "Nothing after the Dec 2 letters.",
-   "last_success": "2026-12-09"
+   "note": "Nothing new on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
-   "status": "Checked",
-   "note": "Newsroom (via search) shows nothing after the Dec 4 rating-system statement.",
-   "last_success": "2026-12-09"
+   "status": "Partial",
+   "note": "Newsroom via search: no new release on limits on money; GAO posted a legal decision on the OCC's GENIUS Act rule.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Dec 8: the SEC proposed customer-protection rules for broker-dealers that hold customers' crypto assets and tokenized securities (comments due 60 days after publication); they set safeguards, not limits on withdrawals. Also Dec 8 enforcement charges.",
-   "last_success": "2026-12-09"
+   "note": "Nothing after the Dec 8 crypto custody proposal and enforcement case; nothing on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "Nothing after Dec 2; nothing on limits on money.",
-   "last_success": "2026-12-09"
+   "note": "Nothing on limits on money; Dec 10 Federal Register items are routine threshold and disclosure updates.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "Dec 7 no-action extension for U.K. swap dealers and Dec 4 event-contract rule; nothing on limits on withdrawals.",
-   "last_success": "2026-12-09"
+   "note": "Nothing after Dec 7; nothing on limits on withdrawals.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Rechecked: nothing after the Dec 4 items; nothing on limits on money.",
-   "last_success": "2026-12-09"
+   "note": "Dec 9: an order on succession at the Justice Department; nothing on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "No new action on tracked bills found. Government funding runs through Dec 11; the Senate postponed its first stopgap vote.",
-   "last_success": "2026-12-09"
+   "note": "No action on tracked transfer bills. The negotiated FY2027 defense bill (H.R. 11244) was introduced Dec 8; the House passed a stopgap through Mar 19 on Dec 9.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
-   "note": "No events after the Dec 1-2 hearings; no markup scheduled.",
-   "last_success": "2026-12-09"
+   "note": "No new hearings or markups after the Dec 1-2 hearings.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
-   "status": "Checked",
-   "note": "No hearing after Dec 3; nothing on limits on money.",
-   "last_success": "2026-12-09"
+   "status": "Partial",
+   "note": "Hearing pages don't load; searches found no new hearing on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
-   "status": "Checked",
-   "note": "Dec 7-8 reports cover scams, program integrity and other topics; nothing on limits on money.",
-   "last_success": "2026-12-09"
+   "status": "Partial",
+   "note": "Site blocked the fetch; search found a legal decision on the OCC's GENIUS Act rule and nothing on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Not checked",
-   "note": "Site search returned no results.",
+   "note": "Searches returned no relevant new reports.",
    "last_success": "2026-11-29"
   },
   {
@@ -9922,175 +10106,175 @@
    "url": "https://legiscan.com/",
    "status": "Partial",
    "note": "Searches found only tracked Texas prefiled bills.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
-   "status": "Partial",
-   "note": "Publications page loaded; an older working paper on trade payment restrictions and capital controls is research, not new policy.",
-   "last_success": "2026-12-09"
+   "status": "Checked",
+   "note": "December Finance & Development articles and a Dec 9 podcast on financial repression (tracked item updated); Dec 7-9 board items are country reviews.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Checked",
-   "note": "Nothing new on payment limits.",
-   "last_success": "2026-12-09"
+   "note": "Dec 7 Quarterly Review, including a household survey on AI and stablecoins; nothing on payment limits.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
    "note": "Nothing new on payment limits.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Checked",
-   "note": "Nothing after the Dec 1 U.S. review (tracked).",
-   "last_success": "2026-12-09"
+   "note": "Nothing after the U.S. review (tracked); Treasury commented on it Dec 9.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Checked",
-   "note": "Dec 9: President Lagarde said holdings will be capped at around EUR 3,000 per person (tracked item updated); Cipollone's Dec 9 letter to the European Parliament's economic committee covers the Dec 2 progress report.",
-   "last_success": "2026-12-09"
+   "note": "Dec 10 EU political agreement on the digital euro and cash law (tracked item updated); Cipollone's Dec 9 letter to Parliament on the progress report.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Checked",
    "note": "No decision yet; still due in 2026.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "Rate announcement today; nothing new on payment limits.",
-   "last_success": "2026-12-09"
+   "note": "Dec 9 rate rise to 2.75 percent; nothing on payment limits.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Checked",
-   "note": "Nothing new on payment limits; domestic stability buffer decision Dec 17.",
-   "last_success": "2026-12-09"
+   "note": "Dec 8 risk appetite statement; nothing on payment limits.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
-   "status": "Not checked",
-   "note": "Page returned nothing this run.",
-   "last_success": "2026-12-08"
+   "status": "Checked",
+   "note": "Page loaded; no dated update found.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Checked",
    "note": "Papers page loaded; nothing proposing limits on money.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Blog loaded on the recheck; Dec 8 posts cover other topics; nothing on limits on money.",
-   "last_success": "2026-12-09"
+   "note": "Dec 9 posts cover equity stakes, education and Fed consumer protection oversight; nothing on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Checked",
-   "note": "Dec 8 explainer on government shutdowns; nothing on limits on money.",
-   "last_success": "2026-12-09"
+   "note": "Dec 9 piece on home insurance prices; nothing on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
-   "note": "Recent posts (trade, Brazil debt, budget) don't propose limits on money.",
-   "last_success": "2026-12-09"
+   "note": "Dec 7-9 posts on Iran, China trade and Brazil debt; nothing proposing limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
    "note": "Home page loaded; nothing relevant.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "Nothing on capital controls.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Dec 8 principles for AI agents accessing bank accounts (added to the tracked AI-agents item).",
-   "last_success": "2026-12-09"
+   "note": "Dec 9 posts on bank mergers and outside research; nothing new on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
    "note": "No new posts.",
-   "last_success": "2026-12-09"
+   "last_success": "2026-12-10"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Partial",
-   "note": "Front page and searches found alerts on the CDD proposal and beneficial ownership (tracked or unrelated); nothing new on limits on money.",
-   "last_success": "2026-12-09"
+   "note": "Banking page didn't load; searches found alerts on the CDD proposal (tracked); nothing new on limits on money.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Checked",
-   "note": "Rechecked: no new full videos since the morning check; the Dec 9 live show had just begun, so its content wasn't reviewed.",
-   "last_success": "2026-12-09"
+   "note": "Dec 9 show: New York tax plans and guest Damon Vickers on digital money and surveillance (new claim item).",
+   "last_success": "2026-12-10"
   },
   {
    "source": "glennbeck.com",
    "url": null,
-   "status": "Partial",
-   "note": "Blocked as usual; podcast notes for the Dec 7 show and the guest-hosted Dec 8 show checked instead.",
-   "last_success": "2026-12-09"
+   "status": "Checked",
+   "note": "Loaded today: the Dec 9 Vickers write-up (new claim item).",
+   "last_success": "2026-12-10"
   },
   {
    "source": "IRS remittance tax guidance",
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
-   "status": "Checked",
-   "note": "No final regulations found.",
-   "last_success": "2026-12-09"
+   "status": "Partial",
+   "note": "Searches found no final regulations.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "Only older evergreen articles warning of capital controls; no new claims tied to a U.S. action.",
-   "last_success": "2026-12-09"
+   "note": "Only general or older warnings about capital controls; no new claims tied to a U.S. action.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals; money market fund assets stayed near a record $8.08 trillion.",
-   "last_success": "2026-12-09"
+   "note": "No U.S. bank, money market fund or major U.S. crypto platform limited withdrawals.",
+   "last_success": "2026-12-10"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "Sri Lanka's renewal of outward capital limits (new item); Iran said it may restore payment access for three exchanges; Ghana's central bank paused planned currency sales but imposed no limits.",
-   "last_success": "2026-12-09"
+   "note": "EU digital euro deal (tracked); Sri Lanka's new order expected to raise limits; Iran reviewing restored access for three exchanges; Russia's Dec 7 renewal already tracked.",
+   "last_success": "2026-12-10"
   }
  ],
  "raise_level_triggers": [
