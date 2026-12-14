@@ -1364,7 +1364,7 @@
    "headline": "GENIUS Act rules move forward: the FDIC approves its final stablecoin rule, effective Jan 18, 2027; the NCUA's and Treasury's final rules are still under White House review",
    "date": "2026-12-10",
    "org": "NCUA; FDIC; OCC; Federal Reserve Board; U.S. Treasury",
-   "what_changed": "Update, Dec 11: the FDIC's final rule went on public inspection at the Federal Register as document 2026-25361, scheduled for publication on Dec 14. OIRA's Dec 11 list of rules under review shows the NCUA's GENIUS Act standards rule as received Dec 4 and Treasury's 'GENIUS Act Implementation' final rule as received Dec 7, later dates than shown earlier, which may mean revised versions were resubmitted. Update, Dec 10: the FDIC board approved its final GENIUS Act rule for stablecoin issuers that are subsidiaries of FDIC-supervised banks, effective Jan 18, 2027, the day the Act takes effect. The rule sets application procedures, reserve, capital and risk standards, and custody requirements. It requires issuers to redeem coins within two business days after a redemption request, once the customer is onboarded and legal requirements are met, unless the FDIC extends that timeframe under specified circumstances. If reserves fall below one-to-one, the FDIC can require an issuer to suspend issuance, restore reserves or carry out an orderly redemption of all outstanding coins. The rule confirms that bank deposits backing stablecoins are not insured to coin holders on a pass-through basis, and that tokenized deposits meeting the legal definition of a deposit are insured like other deposits. The FDIC also finalized weekly and quarterly reporting forms for these issuers, starting with the Jan 25, 2027 weekly report date. The FDIC rule no longer appears on OIRA's Dec 10 list of rules under review; that list shows the NCUA's final standards rule (RIN 3133-AG10) and Treasury's final 'GENIUS Act Implementation' rule (RIN 1505-AC90) as pending, the latter received Nov 25 rather than Dec 7 as trade press had reported. Also Dec 10, the Financial Stability Oversight Council approved its 2026 annual report, which supports carrying out the GENIUS Act. Earlier: the NCUA sent its final rule for review on Dec 4; the OCC adopted its final GENIUS rule on Oct 21, 2026; the Fed proposed reserve, capital and application rules on Sept 24, 2026; and Treasury's section 3 proposal (2026-16796) closed for comment on Oct 19, 2026.",
+   "what_changed": "Update, Dec 14: the FDIC's final rule was published in the Federal Register as document 2026-25361 (91 FR 82356), effective Jan 18, 2027, as announced. No newer list of rules under White House review than Dec 11 could be read; the NCUA's and Treasury's final rules and the FinCEN/OFAC rule were last shown as pending. Update, Dec 11: the FDIC's final rule went on public inspection at the Federal Register as document 2026-25361, scheduled for publication on Dec 14. OIRA's Dec 11 list of rules under review shows the NCUA's GENIUS Act standards rule as received Dec 4 and Treasury's 'GENIUS Act Implementation' final rule as received Dec 7, later dates than shown earlier, which may mean revised versions were resubmitted. Update, Dec 10: the FDIC board approved its final GENIUS Act rule for stablecoin issuers that are subsidiaries of FDIC-supervised banks, effective Jan 18, 2027, the day the Act takes effect. The rule sets application procedures, reserve, capital and risk standards, and custody requirements. It requires issuers to redeem coins within two business days after a redemption request, once the customer is onboarded and legal requirements are met, unless the FDIC extends that timeframe under specified circumstances. If reserves fall below one-to-one, the FDIC can require an issuer to suspend issuance, restore reserves or carry out an orderly redemption of all outstanding coins. The rule confirms that bank deposits backing stablecoins are not insured to coin holders on a pass-through basis, and that tokenized deposits meeting the legal definition of a deposit are insured like other deposits. The FDIC also finalized weekly and quarterly reporting forms for these issuers, starting with the Jan 25, 2027 weekly report date. The FDIC rule no longer appears on OIRA's Dec 10 list of rules under review; that list shows the NCUA's final standards rule (RIN 3133-AG10) and Treasury's final 'GENIUS Act Implementation' rule (RIN 1505-AC90) as pending, the latter received Nov 25 rather than Dec 7 as trade press had reported. Also Dec 10, the Financial Stability Oversight Council approved its 2026 annual report, which supports carrying out the GENIUS Act. Earlier: the NCUA sent its final rule for review on Dec 4; the OCC adopted its final GENIUS rule on Oct 21, 2026; the Fed proposed reserve, capital and application rules on Sept 24, 2026; and Treasury's section 3 proposal (2026-16796) closed for comment on Oct 19, 2026.",
    "summary": "From Jan 18, 2027, only licensed issuers may issue payment stablecoins in the U.S. Issuers must back coins fully with reserves such as short-term Treasury bills and meet redemption, capital and risk standards. The FDIC's final rule is largely consistent with the OCC's, FDIC Chairman Hill said. Its two-business-day redemption deadline gives holders a firm timeline, while the FDIC's power to extend it is a possible source of delay; the press materials don't list the circumstances for an extension. Starting July 18, 2028, digital-asset service providers may not offer U.S. persons stablecoins from issuers that are not permitted. Anti-money-laundering and sanctions rules, including the freeze capability, are in the separate FinCEN/OFAC final rule still under White House review (tracked). None of these rules limits ordinary bank deposits, withdrawals or transfers.",
    "control_type": "Permission",
    "affected": "Sector or group",
@@ -1378,10 +1378,17 @@
    "why_it_matters": "This is building a regulated private digital-dollar system in which every compliant token carries freeze capability. It requires reserves in short-term Treasuries, which creates captive demand for government debt but only within the issuer sector.",
    "why_it_might_not": "It is licensing and prudential regulation of issuers. Holders face no new limits on withdrawing or moving bank deposits, and the rules set a redemption deadline that did not exist before; any FDIC extension applies to specific issuers in specified circumstances, not to all holders.",
    "next_milestone": {
-    "what": "FDIC rule published in the Federal Register; NCUA and Treasury final rules leave White House review; GENIUS Act takes effect Jan 18, 2027",
+    "what": "NCUA and Treasury final rules leave White House review; GENIUS Act takes effect Jan 18, 2027",
     "date": "2027-01-18"
    },
    "sources": [
+    {
+     "title": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions (final rule, 2026-25361)",
+     "url": "https://www.federalregister.gov/public-inspection/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured-depository-institutions",
+     "publisher": "Federal Register",
+     "date": "2026-12-14",
+     "primary": true
+    },
     {
      "title": "Federal Register public inspection: FDIC GENIUS Act requirements and standards (2026-25361), scheduled for publication Dec 14, 2026",
      "url": "https://www.federalregister.gov/public-inspection/current",
@@ -1476,7 +1483,7 @@
      "stage": "Adopted"
     }
    ],
-   "updated_on": "2026-12-12",
+   "updated_on": "2026-12-14",
    "plain": "The FDIC (the agency that insures bank deposits) set final rules for stablecoins (digital dollars made by companies). Coin makers must pay people back in two work days. The FDIC can give more time in some cases."
   },
   "h41-2026-10-29-discount-window": {
@@ -2672,7 +2679,7 @@
    "headline": "Federal law bars the Fed from issuing a retail digital dollar through Dec 31, 2030; the final FY2027 defense bill would extend the bar to June 12, 2031",
    "date": "2026-12-08",
    "org": "Congress (21st Century ROAD to Housing Act, P.L. 119-101)",
-   "what_changed": "Update, Dec 10: the House rejected, 197-224, the rule needed to bring up the negotiated FY2027 defense bill (H.R. 11244), which carries the reported extension of the CBDC bar to June 12, 2031; 14 Republicans joined Democrats, mainly over Iran war funding. House leaders could try again under a revised rule, and the Senate could move its own version, but neither chamber has passed the final bill. The current bar through Dec 31, 2030 is unaffected. Earlier, Dec 8-9: the negotiated bill was introduced Dec 8 and the House Rules Committee met on it Dec 9. Background: the 21st Century ROAD to Housing Act (P.L. 119-101), enacted July 11, 2026, added 12 U.S.C. 423, barring the Federal Reserve from issuing a retail central bank digital currency, directly or through intermediaries, until Dec 31, 2030.",
+   "what_changed": "Update, Dec 14: the House Rules Committee scheduled a new meeting on H.R. 11244 for Dec 14 at 4:00 PM EST, a second attempt to set up a floor vote. No floor vote has happened yet. Update, Dec 10: the House rejected, 197-224, the rule needed to bring up the negotiated FY2027 defense bill (H.R. 11244), which carries the reported extension of the CBDC bar to June 12, 2031; 14 Republicans joined Democrats, mainly over Iran war funding. House leaders could try again under a revised rule, and the Senate could move its own version, but neither chamber has passed the final bill. The current bar through Dec 31, 2030 is unaffected. Earlier, Dec 8-9: the negotiated bill was introduced Dec 8 and the House Rules Committee met on it Dec 9. Background: the 21st Century ROAD to Housing Act (P.L. 119-101), enacted July 11, 2026, added 12 U.S.C. 423, barring the Federal Reserve from issuing a retail central bank digital currency, directly or through intermediaries, until Dec 31, 2030.",
    "summary": "This is the strongest U.S. counter-signal: it blocks the government-issued programmable money that most 'digital control' scenarios assume. The defense bill's change would add about five and a half months; the law also says Congress would have to authorize any Fed CBDC. The standalone Anti-CBDC Surveillance State Act (H.R. 1919) passed the House but isn't separately law. A House bill to make the bar permanent, H.R. 10017 (Permanent CBDC Ban Act, introduced Aug 3, 2026), is still in committee. The extension's exact wording was taken from reporting, not checked in the bill text.",
    "control_type": "None",
    "affected": "All Americans",
@@ -2686,10 +2693,17 @@
    "why_it_matters": "It takes a government-issued programmable digital dollar off the table for about four years.",
    "why_it_might_not": "The bar sunsets unless extended, and the defense bill's extension is short and not yet law. It doesn't cover private programmable money such as stablecoins and tokenized deposits, which is where programmability is actually growing.",
    "next_milestone": {
-    "what": "Any new House attempt, or Senate action, on the FY2027 defense bill (H.R. 11244) before the 119th Congress ends",
-    "date": "2027-01-03"
+    "what": "House Rules Committee meets on H.R. 11244 (Dec 14, 4:00 PM EST); then a possible House floor vote and Senate action before the 119th Congress ends",
+    "date": "2026-12-14"
    },
    "sources": [
+    {
+     "title": "Meeting Announcement for December 14, 2026",
+     "url": "https://rules.house.gov/media/announcement/meeting-announcement-december-14-2026",
+     "publisher": "House Rules Committee",
+     "date": "2026-12-14",
+     "primary": true
+    },
     {
      "title": "Roll Call 351: On Agreeing to the Resolution (H. Res. 1691) providing for consideration of H.R. 11244 (failed 197-224)",
      "url": "https://clerk.house.gov/votes/2026351",
@@ -2795,7 +2809,7 @@
      "stage": "In effect"
     }
    ],
-   "updated_on": "2026-12-11",
+   "updated_on": "2026-12-14",
    "plain": "A law bars the Fed, the nation's central bank, from making a digital dollar for the public until Dec 31, 2030. A defense bill that would stretch that to June 12, 2031 got stuck in the House on Dec 10."
   },
   "russia-digital-ruble-mass-launch": {
@@ -8107,7 +8121,7 @@
    "why_it_matters": "FinCEN receives the reports banks file about customers' large cash transactions and suspicious activity, the government's main window into how Americans move money. A breach could expose sensitive financial details, and the outage shows this reporting system can be interrupted.",
    "why_it_might_not": "It doesn't let anyone block or delay transactions: banks keep processing payments, and the relief only delays some filings until Dec 30. FinCEN hasn't said that any data was taken, and a person familiar with the matter said there was no evidence so far that its main report databases were breached.",
    "next_milestone": {
-    "what": "Bulk e-filing targeted to reopen by Dec 14; delayed filings come due Dec 30 unless FinCEN extends the order",
+    "what": "Delayed filings come due Dec 30 unless FinCEN extends the order; FinCEN had targeted Dec 14 to restore bulk e-filing (not yet confirmed)",
     "date": "2026-12-30"
    },
    "quote": {
@@ -8201,7 +8215,7 @@
     }
    ],
    "first_seen": "2026-11-25",
-   "updated_on": "2026-12-10",
+   "updated_on": "2026-12-14",
    "last_change": "2026-11-25",
    "status": "EXPANDED",
    "status_history": [
@@ -9631,7 +9645,7 @@
    "headline": "Australian crypto investing app Bamboo freezes withdrawals and trading as it enters voluntary administration",
    "date": "2026-12-11",
    "org": "Bamboo (Australian private company); FTI Consulting (administrators)",
-   "what_changed": "On Friday, Dec 11, 2026, Bamboo, an Australian app that let users invest spare change in crypto and precious metals, suspended withdrawals and trading after an unnamed service provider became insolvent and crypto prices fell, leaving it short of cash. FTI Consulting was appointed voluntary administrator the same day. About 10,600 customers hold investments worth about A$18.5 million. Because Bamboo kept legal title to the assets it bought for users, customers are unsecured creditors and may not get all their money back. The first creditors' meeting is set for Dec 22.",
+   "what_changed": "On Friday, Dec 11, 2026, Bamboo, an Australian app that let users invest spare change in crypto and precious metals, suspended withdrawals and trading after an unnamed service provider became insolvent and crypto prices fell, leaving it short of cash. FTI Consulting was appointed voluntary administrator the same day. The administrators reported about 10,579 active customers with an average investment of about A$2,677; news outlets estimate the total at about A$28.3 million (about US$18.5 million). Because Bamboo kept legal title to the assets it bought for users, customers are unsecured creditors and may not get all their money back. The first creditors' meeting is set for Dec 22. Correction, Dec 14: the Dec 13 report gave the total as about A$18.5 million; that figure is in U.S. dollars.",
    "summary": "This is a private firm's insolvency in Australia, not a limit set by a government or regulator. It shows the risk when an app, rather than the customer, legally owns the assets bought on the customer's behalf. It does not involve U.S. bank accounts.",
    "control_type": "None",
    "affected": "Named parties",
@@ -9660,11 +9674,18 @@
      "publisher": "FinanceInTime",
      "date": "2026-12-12",
      "primary": false
+    },
+    {
+     "title": "Australia's Bamboo crypto app pauses withdrawals for 10,579 users, enters administration",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/australia-bamboo-crypto-app-pauses-110013223.html",
+     "publisher": "Unchained (via Yahoo Finance)",
+     "date": "2026-12-14",
+     "primary": false
     }
    ],
    "plain": "An Australian crypto app called Bamboo stopped all withdrawals on Dec 11 after it ran short of cash and was handed to outside managers. No government ordered it, and it does not touch U.S. bank accounts.",
    "first_seen": "2026-12-13",
-   "updated_on": "2026-12-13",
+   "updated_on": "2026-12-14",
    "last_change": "2026-12-11",
    "status": "NEW",
    "status_history": [
@@ -9912,39 +9933,34 @@
   {
    "date": "2026-12-13",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-14",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since yesterday, the monitor added a 401(k) provider's security outage that has kept millions of savers out of their online accounts since Dec 3 and an Australian crypto app's withdrawal freeze, and neither was ordered by a government.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FDIC's final GENIUS Act rule is published Dec 14 and takes effect Jan 18 with the Act, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final GENIUS Act rules; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: Principal's outage is a private company's security precaution, not a government order, and the Labor Department's reported role is investigating the provider; Bamboo is a private firm's insolvency in Australia; the private credit fund caps are the funds' own contractual terms; no tracked bill on transfers abroad has had a hearing, markup or vote; the measures abroad don't apply in the U.S.; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Changes since the Dec 12 report: Principal Financial Group, a large 401(k) provider, has kept customer-facing systems offline since Dec 3 after detecting suspicious activity on Dec 2; online access, investment changes and withdrawals remain limited, some payments are restored, a class action was filed Dec 9 and news reports say the Labor Department is investigating (new); and Australian crypto app Bamboo froze withdrawals and trading on Dec 11 as it entered voluntary administration, with about A$18.5 million of customer investments affected (new). Also checked, as of about 7:40 AM EST on Sunday: the President signed the stopgap (H.R. 1520) on Dec 12, funding the government through Mar 19, 2027; the Federal Register's public inspection list returns Monday, Dec 14, when the FDIC's final GENIUS Act rule is published; no newer OIRA list than Dec 11 was available; Fed Governor Cook said on Dec 11 that the financial system is resilient while flagging fast private credit growth and AI-related risks, with no proposal on limits; Tether's restated total of more than $7 billion frozen is not new (first disclosed Nov 2); a Dec 7 Iranian report says three exchanges may regain bank-gateway access after review; Sri Lanka's new outward-transfer order still awaits publication with exact limits; the FDIC lists no bank failure after Nov 27; and the Glenn Beck Program's Dec 10-12 episodes made no new claim about limits on money.",
-  "flags_lede": "What's new or changed since the previous report on Dec 12, 2026.",
-  "flags": [
-   {
-    "id": "principal-401k-outage-2026-12",
-    "movement": "NEW"
-   },
-   {
-    "id": "bamboo-au-crypto-app-withdrawal-freeze-2026-12",
-    "movement": "NEW"
-   }
-  ],
-  "sources_checked_through": "2026-12-13T07:40:00-05:00",
-  "refreshed_at": "2026-12-13T06:22:51-06:00",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward, and this morning's check found no new or changed government step toward capital controls since the Dec 13 report.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: the FDIC's final GENIUS Act rule was published Dec 14 and takes effect Jan 18 with the Act, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final GENIUS Act rules; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: Principal's 401(k) outage is a private company's security precaution, not a government order; Bamboo is a private firm's insolvency in Australia; private credit fund caps are the funds' own terms; no tracked bill on transfers abroad has had a hearing, markup or vote; measures abroad don't apply in the U.S.; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. No item was new, advanced, expanded, eased or withdrawn since the Dec 13 report. Checked as of about 7:25 AM EST on Monday: the FDIC's final GENIUS Act rule appeared in the Dec 14 Federal Register as scheduled (91 FR 82356), and nothing else in that issue from FinCEN, Treasury or the bank regulators touches withdrawals or transfers; the public inspection list for Dec 15 was not yet posted, though it already shows two routine FDIC meeting notices; no newer White House review list than Dec 11 was readable; Treasury, FinCEN, OFAC, the Fed, FDIC, SEC, CFPB, CFTC and the White House posted nothing new on the topic since Dec 11; the House Rules Committee meets again on the defense bill that would extend the digital-dollar ban, Dec 14 at 4:00 PM EST; the Senate Banking Committee's oversight hearing with the bank and credit union regulators is Dec 15; Principal's latest service update is still dated Dec 12, with online access and withdrawals still limited; the Bamboo item now states its total as about A$28.3 million (about US$18.5 million) for 10,579 customers, correcting yesterday's currency label; Sri Lanka's replacement outward-transfer order is still not gazetted; and the Glenn Beck Program's Dec 11 episode made no new claim about limits on money.",
+  "flags_lede": "What's new or changed since the previous report on Dec 13, 2026.",
+  "flags": [],
+  "sources_checked_through": "2026-12-14T07:25:00-05:00",
+  "refreshed_at": "2026-12-14T06:21:54-06:00",
   "plain": {
-   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Today's news is about a computer problem at a retirement plan company and a failed crypto app in Australia.",
-   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money. One retirement plan company shut its website after a security scare, and it says the savings are safe. That was the company's own choice.",
+   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Nothing new or changed since yesterday.",
+   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money. One company that runs retirement plans still has its website down after a security scare, but that was the company's choice, not a government order.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or holds on accounts when a bank fails.",
     "New rules that let the government make lots of people wait to cash out their digital coins."
    ],
-   "changes_lede": "Two changes. A company that runs job savings plans locked people out of their accounts online for safety. A crypto app in Australia stopped withdrawals."
+   "changes_lede": "Nothing new or changed since yesterday's report. A few things we track took small, expected steps."
   },
   "layout": "v2-plain-first"
  },
@@ -9956,9 +9972,8 @@
   },
   {
    "date": "2026-12-14",
-   "what": "FDIC's final GENIUS Act stablecoin rule is published in the Federal Register (document 2026-25361)",
-   "item_id": "genius-implementation-2026",
-   "url": "https://www.federalregister.gov/public-inspection/current"
+   "what": "House Rules Committee meets again on the FY2027 defense bill (H.R. 11244), which would extend the ban on a Fed retail digital dollar to June 12, 2031 (4:00 PM EST)",
+   "url": "https://rules.house.gov/media/announcement/meeting-announcement-december-14-2026"
   },
   {
    "date": "2026-12-15",
@@ -10233,372 +10248,372 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Partial",
-   "note": "Weekend: the list is unavailable until Monday, Dec 14 at 8:45 AM Eastern. The Dec 14 issue carries the FDIC's final GENIUS Act rule (tracked) and a CFPB mortgage servicing rule (routine).",
-   "last_success": "2026-12-13"
+   "note": "Read before the 8:45 AM EST posting; the Dec 15 list wasn't up yet. Search shows two routine FDIC meeting notices filed for Dec 15.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Dec 14 documents found: CFPB Regulation X servicing rule (2026-25387, routine). Nothing new from FinCEN or Treasury.",
-   "last_success": "2026-12-13"
+   "note": "Dec 14 issue (120 documents): FDIC final GENIUS Act rule 2026-25361 published as scheduled (tracked); CFPB mortgage servicing rule (routine). Nothing new from FinCEN or Treasury.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
-   "note": "Only the Dec 11 list was available, and the loaded portion ended before Treasury's entries. Yesterday's check showed the FinCEN/OFAC stablecoin rule and NCUA and Treasury GENIUS Act rules still pending.",
-   "last_success": "2026-12-13"
+   "note": "The page loaded only the Dec 11 snapshot without Treasury's entries. No report of the FinCEN/OFAC, NCUA or Treasury GENIUS Act rules clearing review.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
-   "note": "The 2026 agenda is still current; nothing new beyond tracked entries.",
-   "last_success": "2026-12-13"
+   "note": "Landing page only; no new agenda since the tracked FinCEN customer due diligence entry.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
-   "note": "Home page only; no new dockets on limits on money found in searches.",
-   "last_success": "2026-12-13"
+   "note": "Site search: open FinCEN dockets (customer due diligence, United Bank Limited UAE) unchanged.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Nothing after Dec 10 (FSOC guidance and annual report, tracked).",
-   "last_success": "2026-12-13"
+   "note": "Latest items through Dec 10 (FSOC annual report, sanctions). Nothing on transfer limits.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
-   "note": "No final COINS Act rule yet (due by Mar 13, 2027).",
-   "last_success": "2026-12-13"
+   "note": "No new notice since the October proposal; final rule due by Mar 13.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Latest Dec 10 counterterrorism designations and a Venezuela license; nothing on limits on Americans' money.",
-   "last_success": "2026-12-13"
+   "note": "Sanctions list updates through Dec 10; routine designations only.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Latest Dec 10 marijuana-business guidance (tracked); nothing new.",
-   "last_success": "2026-12-13"
+   "note": "Latest item Dec 10 (marijuana banking guidance, tracked). No new order or rule. Bulk e-filing was targeted to reopen Dec 14; not yet confirmed.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Checked",
-   "note": "Nothing after the Dec 10 meeting and annual report (tracked).",
-   "last_success": "2026-12-13"
+   "note": "Dec 10 annual report and nonbank designation guidance already reviewed; nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "No new Treasury speech on capital flows, stablecoins or payments found.",
-   "last_success": "2026-12-13"
+   "note": "No new Treasury remarks on stablecoins, payments or capital flows since Dec 8.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
-   "status": "Partial",
-   "note": "Cached page lists items only through Dec 4; searches found nothing new on limits on money.",
-   "last_success": "2026-12-13"
+   "status": "Checked",
+   "note": "Latest release Dec 4; nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
-   "status": "Checked",
-   "note": "Governor Cook, Dec 11: called the financial system resilient and flagged fast private credit growth and AI-related risks; no proposal on limits.",
-   "last_success": "2026-12-13"
+   "status": "Partial",
+   "note": "The speeches page didn't load; the combined speeches and testimony list showed nothing newer than items already reviewed.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
-   "note": "The November 2026 report is tracked; nothing newer.",
-   "last_success": "2026-12-13"
+   "note": "No new report since November.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
-   "status": "Partial",
-   "note": "Page returned no text; no release since Dec 10 (tracked); next on Dec 17.",
+   "status": "Not checked",
+   "note": "Page didn't load; next release Dec 17. Last reading (Dec 10) showed no emergency lending.",
    "last_success": "2026-12-13"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Nothing after the Dec 10 releases (GENIUS Act rule, budget, capital rules, organizational changes).",
-   "last_success": "2026-12-13"
+   "note": "Latest items Dec 10 (GENIUS Act final rule, 2027 budget, reorganization). Nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
-   "note": "No failure after United Fidelity Bank (Nov 27), the seventh of 2026.",
-   "last_success": "2026-12-13"
+   "note": "Search confirms seven failures in 2026, the latest Nov 27; none since.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
-   "status": "Checked",
-   "note": "Latest FIL-81-2026 (Dec 10, stablecoin issuer reporting forms); nothing new.",
-   "last_success": "2026-12-13"
+   "status": "Partial",
+   "note": "Page loaded an old copy; search shows the GENIUS Act final rule letter (tracked) as the latest.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
-   "note": "Home page loaded: latest releases are Dec 10 capital rule and FSOC statements; nothing on limits on money.",
-   "last_success": "2026-12-13"
+   "note": "Site search: 2027 fee bulletin only; nothing on withdrawals or transfers.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
-   "status": "Partial",
-   "note": "Cached page lists items only through Dec 4; searches found nothing on limits on money.",
-   "last_success": "2026-12-13"
+   "status": "Checked",
+   "note": "Dec 11 short-position and securities-lending proposal, Dec 8 broker-dealer crypto custody proposal: routine, no limits on investors' sales or withdrawals.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
-   "status": "Partial",
-   "note": "Page returned no text; the Dec 14 Regulation X mortgage servicing rule is routine.",
-   "last_success": "2026-12-13"
+   "status": "Checked",
+   "note": "No new releases since Dec 2.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "Nothing after Dec 7.",
-   "last_success": "2026-12-13"
+   "note": "No new releases since Dec 7.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Dec 11 items (a national security memorandum, the Dec 24 federal closing, a port permit) and the Dec 12 signing of the stopgap; nothing on financial transactions.",
-   "last_success": "2026-12-13"
+   "note": "Dec 10-11 orders (Christmas Eve closure, foreign extremism, crime compact, DOJ succession); none touches financial transactions.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "The President signed the stopgap (H.R. 1520) on Dec 12, funding the government to Mar 19, 2027. No action on tracked transfer bills; the defense bill carrying the CBDC-ban extension still has not passed.",
-   "last_success": "2026-12-13"
+   "note": "Search only. No new bill on transfers abroad or withdrawal limits found.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
-   "note": "No hearings or markups after Dec 1-2.",
-   "last_success": "2026-12-13"
+   "note": "No new hearing or markup after Dec 1.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Checked",
-   "note": "Dec 15 oversight hearing with the prudential regulators; Dec 17 export controls hearing.",
-   "last_success": "2026-12-13"
+   "note": "Oversight of Prudential Regulators hearing confirmed for Dec 15 at 10:00 AM EST.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Checked",
-   "note": "Dec 11 reports on other topics; nothing on limits on money.",
-   "last_success": "2026-12-13"
+   "note": "No new report on payments or deposit access; a GAO decision on the OCC GENIUS rule is background.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
-   "status": "Not checked",
-   "note": "Page and site search returned no results this run.",
-   "last_success": "2026-11-29"
+   "status": "Partial",
+   "note": "Search found no new CRS product on stablecoins, CBDCs or payments since September.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Partial",
-   "note": "Home page only; no new state bills on cash, gold, CBDCs or payment limits found in searches.",
-   "last_success": "2026-12-13"
+   "note": "News search only; Texas prefiled bills tracked; nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
-   "note": "News page loaded (Dec 10-11 country reviews, Nepal emergency aid); eLibrary returned no text.",
-   "last_success": "2026-12-13"
+   "note": "Search: capital flow management working papers from early 2026 only; nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Partial",
-   "note": "Cached home page shows the Dec 7 Quarterly Review, including a household survey on stablecoins, and a Dec 11 working paper on AI; nothing on payment limits.",
-   "last_success": "2026-12-13"
+   "note": "Home page loaded without dated items; nothing new found by search.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
-   "note": "Nothing new after November publications.",
-   "last_success": "2026-12-13"
+   "note": "Dec 14 consultation on sovereign bond trading metrics: not related to limits on money.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Checked",
-   "note": "Nothing new after the U.S. review (tracked).",
-   "last_success": "2026-12-13"
+   "note": "Dec 7 risk-based approach principles aim to cut box-ticking compliance; no new transfer rules.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Partial",
-   "note": "Page returned an old copy; news shows no step after the Dec 10 political agreement (tracked).",
-   "last_success": "2026-12-13"
+   "note": "News search: Dec 10 political deal and about EUR 3,000 holding cap (tracked); no new step.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
-   "note": "Page returned an old copy; Dec 12 coverage says no decision has been made yet.",
-   "last_success": "2026-12-13"
+   "note": "No decision announced; a Dec 10 report quotes a deputy governor saying there is no rush.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "Nothing on payment limits.",
-   "last_success": "2026-12-13"
+   "note": "Search: nothing new; stablecoin consultation closes Dec 23 (tracked).",
+   "last_success": "2026-12-14"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Partial",
-   "note": "Page returned an old copy; nothing new found in searches.",
-   "last_success": "2026-12-13"
+   "note": "Search only; nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
-   "status": "Checked",
-   "note": "Page loaded; last updated May 2026.",
-   "last_success": "2026-12-13"
+   "status": "Partial",
+   "note": "Search for CBDC launches and pilots found nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
-   "note": "Papers page returned an old copy; searches found nothing new on capital controls or stablecoins.",
-   "last_success": "2026-12-13"
+   "note": "Search found only earlier stablecoin papers.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Dec 11 post on an AI bill; nothing on limits on money.",
-   "last_success": "2026-12-13"
+   "note": "Latest posts Dec 8 (online speech, hemp); nothing on money controls.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Partial",
-   "note": "Page returned no text; searches found nothing new on limits on money.",
-   "last_success": "2026-12-13"
+   "note": "Search found only earlier stablecoin papers.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
-   "note": "Nothing new on limits on money.",
-   "last_success": "2026-12-13"
+   "note": "Search found only earlier dollar and swap-line work.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
-   "note": "Page returned no text; searches found nothing relevant.",
-   "last_success": "2026-12-13"
+   "note": "Search only; nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
-   "status": "Checked",
-   "note": "Nothing on capital controls.",
-   "last_success": "2026-12-13"
+   "status": "Partial",
+   "note": "Search only; nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Dec 12 newsletter on capital rules; nothing on limits on money.",
-   "last_success": "2026-12-13"
+   "note": "Dec 12 newsletter and response to the FDIC GENIUS rule; no proposal to limit withdrawals.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
-   "note": "No new posts since Nov 6.",
-   "last_success": "2026-12-13"
+   "note": "Home page loaded; nothing new on freeze powers or self-custody.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Partial",
-   "note": "Front page only; no new alerts on limits on money.",
-   "last_success": "2026-12-13"
+   "note": "Search: client alerts on stablecoin anti-money-laundering rules already tracked; a Dec 13 weekly crypto law roundup adds nothing new.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "Channel page returned a Dec 3 copy; podcast listings show the Dec 10 (Fed rate rise), Dec 11 (AI 'caste system') and Dec 12 (Jocko Willink) episodes, with no new claim about limits on money.",
-   "last_success": "2026-12-13"
+   "note": "Podcast indexes: Dec 11 episode; no new claim about limits on money.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "glennbeck.com",
    "url": null,
    "status": "Partial",
-   "note": "Site not readable; podcast pages for Dec 10-12 episodes show no new claim about limits on money.",
-   "last_success": "2026-12-13"
+   "note": "Blocked as usual; older 'Capital Controls' special already rated.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "IRS remittance tax guidance",
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
-   "note": "No final regulations found.",
-   "last_success": "2026-12-13"
+   "note": "Search: no final regulations yet.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "Coverage of Tether's restated $7 billion freeze total and Principal's outage; no new claim tied to a U.S. government action.",
-   "last_success": "2026-12-13"
+   "note": "No new widely shared claim; older Grant Williams and Odd Lots items resurface in search.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "Principal Financial's 401(k) outage (new item) and Bamboo's withdrawal freeze in Australia (new item). No U.S. bank or money market fund limited withdrawals.",
-   "last_success": "2026-12-13"
+   "note": "Principal outage continues (no new official update since Dec 12); Binance pauses 12 tokenized stocks Dec 12-18 for dividends and some exchanges paused one token over a network glitch: routine.",
+   "last_success": "2026-12-14"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "Sri Lanka's new outward-transfer order still not published with exact limits; Bangladesh's Dec 11 directive makes banks source dollars themselves for import payments (not a limit on people); Iran may restore bank-gateway access for three exchanges (Dec 7 report).",
-   "last_success": "2026-12-13"
+   "note": "No new measures; Sri Lanka's replacement order still awaited; Iran item awaits confirmation of resumed withdrawals.",
+   "last_success": "2026-12-14"
   }
  ],
  "raise_level_triggers": [
