@@ -2667,10 +2667,10 @@
   "pl119-101-cbdc-ban": {
    "id": "pl119-101-cbdc-ban",
    "section": "counter_signal",
-   "headline": "Federal law bars the Fed from issuing a retail digital dollar through Dec 31, 2030; a year-end defense and surveillance package that would extend the bar to June 12, 2031 heads back to the House floor",
-   "date": "2026-12-14",
+   "headline": "Federal law bars the Fed from issuing a retail digital dollar through Dec 31, 2030; the year-end bills that would extend the bar to June 12, 2031 stalled in the House on Dec 15",
+   "date": "2026-12-15",
    "org": "Congress (21st Century ROAD to Housing Act, P.L. 119-101)",
-   "what_changed": "Update, Dec 14: the House Rules Committee approved a new rule, 8-3 on party lines, for a second attempt at the year-end defense package, with a procedural vote expected Dec 15 and, if it passes, a final vote soon after, according to news reports. House leaders planned to bring the defense bill and the surveillance (FISA) bill up under separate rules this time. Reports place the CBDC change, Section 20, 'Improving prohibition on central bank digital currency', in the surveillance portion of the package; one outlet's search of the defense bill's text (H.R. 11244) found no CBDC language, which fits that placement. Which bill carries the extension under the new rules was not confirmed this run. Disputes over Iran war funding and a possible presidential veto remain. Update, Dec 14: the House Rules Committee scheduled a new meeting on H.R. 11244 for Dec 14 at 4:00 PM EST, a second attempt to set up a floor vote. No floor vote has happened yet. Update, Dec 10: the House rejected, 197-224, the rule needed to bring up the negotiated FY2027 defense bill (H.R. 11244), which carries the reported extension of the CBDC bar to June 12, 2031; 14 Republicans joined Democrats, mainly over Iran war funding. House leaders could try again under a revised rule, and the Senate could move its own version, but neither chamber has passed the final bill. The current bar through Dec 31, 2030 is unaffected. Earlier, Dec 8-9: the negotiated bill was introduced Dec 8 and the House Rules Committee met on it Dec 9. Background: the 21st Century ROAD to Housing Act (P.L. 119-101), enacted July 11, 2026, added 12 U.S.C. 423, barring the Federal Reserve from issuing a retail central bank digital currency, directly or through intermediaries, until Dec 31, 2030.",
+   "what_changed": "Update, Dec 15: the House rejected, 212-216, the rule needed to bring up the FY2027 defense bill (H.R. 11244), its second failed attempt in a week, after four Republicans joined all Democrats; House leaders also pulled the separate vote on the surveillance (FISA) bill, where reports place the CBDC extension. News reports say a path to passing the defense bill this Congress looks increasingly unlikely, and a senior senator said it may have to come back in January. The current bar through Dec 31, 2030 is unaffected. Earlier, Dec 14: the House Rules Committee approved a new rule, 8-3 on party lines, for a second attempt at the year-end defense package, with a procedural vote expected Dec 15 and, if it passes, a final vote soon after, according to news reports. House leaders planned to bring the defense bill and the surveillance (FISA) bill up under separate rules this time. Reports place the CBDC change, Section 20, 'Improving prohibition on central bank digital currency', in the surveillance portion of the package; one outlet's search of the defense bill's text (H.R. 11244) found no CBDC language, which fits that placement. Which bill carries the extension under the new rules was not confirmed this run. Disputes over Iran war funding and a possible presidential veto remain. Update, Dec 14: the House Rules Committee scheduled a new meeting on H.R. 11244 for Dec 14 at 4:00 PM EST, a second attempt to set up a floor vote. No floor vote has happened yet. Update, Dec 10: the House rejected, 197-224, the rule needed to bring up the negotiated FY2027 defense bill (H.R. 11244), which carries the reported extension of the CBDC bar to June 12, 2031; 14 Republicans joined Democrats, mainly over Iran war funding. House leaders could try again under a revised rule, and the Senate could move its own version, but neither chamber has passed the final bill. The current bar through Dec 31, 2030 is unaffected. Earlier, Dec 8-9: the negotiated bill was introduced Dec 8 and the House Rules Committee met on it Dec 9. Background: the 21st Century ROAD to Housing Act (P.L. 119-101), enacted July 11, 2026, added 12 U.S.C. 423, barring the Federal Reserve from issuing a retail central bank digital currency, directly or through intermediaries, until Dec 31, 2030.",
    "summary": "This is the strongest U.S. counter-signal: it blocks the government-issued programmable money that most 'digital control' scenarios assume. The defense bill's change would add about five and a half months; the law also says Congress would have to authorize any Fed CBDC. The standalone Anti-CBDC Surveillance State Act (H.R. 1919) passed the House but isn't separately law. A House bill to make the bar permanent, H.R. 10017 (Permanent CBDC Ban Act, introduced Aug 3, 2026), is still in committee. The extension's exact wording and bill location were taken from reporting, not checked in the bill text.",
    "control_type": "None",
    "affected": "All Americans",
@@ -2682,12 +2682,26 @@
    "direction": "Away from controls",
    "evidence": "Official document",
    "why_it_matters": "It takes a government-issued programmable digital dollar off the table for about four years.",
-   "why_it_might_not": "The bar sunsets unless extended, and the defense bill's extension is short and not yet law. It doesn't cover private programmable money such as stablecoins and tokenized deposits, which is where programmability is actually growing.",
+   "why_it_might_not": "The bar sunsets unless extended, and the year-end extension stalled in the House on Dec 15. It doesn't cover private programmable money such as stablecoins and tokenized deposits, which is where programmability is actually growing.",
    "next_milestone": {
-    "what": "House procedural vote and possible final passage of the defense and surveillance bills (expected Dec 15, per reports); then Senate action before the 119th Congress ends",
-    "date": "2026-12-15"
+    "what": "Any new House or Senate attempt on the defense and surveillance bills before the 119th Congress ends; otherwise the extension would have to be taken up again in the new Congress",
+    "date": "2027-01-03"
    },
    "sources": [
+    {
+     "title": "NDAA update, Dec 15: House rejects NDAA rule 212-216 (news roundup)",
+     "url": "https://ndaa.ai/updates/2026-12-15",
+     "publisher": "NDAA.ai",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "title": "Bill that's passed for 65 years straight collapses in House vote",
+     "url": "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/12/15/gop-infighting-derails-rare-bipartisan-tradition-a-defense-bill-thats-passed-for-65-years-straight/",
+     "publisher": "CNN (via ABC17 News)",
+     "date": "2026-12-15",
+     "primary": false
+    },
     {
      "title": "NDAA update, Dec 14: Rules Committee advances NDAA 8-3 (news roundup)",
      "url": "https://ndaa.ai/updates/2026-12-14",
@@ -2729,20 +2743,6 @@
      "publisher": "Office of the Clerk, U.S. House",
      "date": "2026-12-10",
      "primary": true
-    },
-    {
-     "title": "US House blocks $1.15 trillion defense bill amid Iran war dispute",
-     "url": "https://economictimes.indiatimes.com/news/defence/us-house-blocks-1-15-trillion-defense-bill-amid-iran-war-dispute/articleshow/136640014.cms",
-     "publisher": "The Economic Times (AFP)",
-     "date": "2026-12-10",
-     "primary": false
-    },
-    {
-     "title": "H.R. 11244 (introduced Dec 8, 2026)",
-     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/pdf/BILLS-119hr11244ih.pdf",
-     "publisher": "GovInfo",
-     "date": "2026-12-08",
-     "primary": true
     }
    ],
    "quote": {
@@ -2750,7 +2750,7 @@
     "source_url": "https://www.sheppard.com/insights/blogs/21st-century-road-to-housing-act-becomes-law"
    },
    "first_seen": "2026-11-04",
-   "last_change": "2026-12-14",
+   "last_change": "2026-12-15",
    "status": "ADVANCED",
    "open": true,
    "status_history": [
@@ -2770,8 +2770,8 @@
      "stage": "In effect"
     }
    ],
-   "updated_on": "2026-12-15",
-   "plain": "A law bars the Fed, the central bank, from making a digital dollar for the public until Dec 31, 2030. On Dec 14 a House panel set up a new vote on bills to extend that to June 12, 2031."
+   "updated_on": "2026-12-16",
+   "plain": "A law bars the Fed, the central bank, from making a digital dollar for the public until Dec 31, 2030. On Dec 15 the House failed to move the bills that would extend that to June 12, 2031."
   },
   "russia-digital-ruble-mass-launch": {
    "id": "russia-digital-ruble-mass-launch",
@@ -5198,10 +5198,10 @@
   "intl-bolivia-dollar-deposit-refunds-2026-11": {
    "id": "intl-bolivia-dollar-deposit-refunds-2026-11",
    "section": "international",
-   "headline": "Bolivia lets new dollar transfers abroad and cash moves through banks run without limits and starts returning $438 million in dollars to lenders",
-   "date": "2026-11-13",
+   "headline": "Bolivia keeps unwinding its dollar limits: on Dec 15 the central bank sent lenders $30.1 million to repay savers with $20,001 to $50,000",
+   "date": "2026-12-15",
    "org": "Banco Central de Bolivia (Bolivia's central bank)",
-   "what_changed": "On Nov 13, 2026, under board Resolution 162/2026, Bolivia's central bank created 'auxiliary liquidity accounts' for all banks and other lenders so that all new U.S. dollar operations through them, covering transfers abroad, cash movements and transfers between lenders, can run without restriction, something it said had been restricted in recent years. It will also return the $438 million in dollar cash that lenders held in their current and reserve accounts at the central bank on Nov 10: $11 million credited Nov 13 to 35 small lenders that mainly serve rural and outlying areas, $43 million on Dec 18 to 18 more, and $384 million on Apr 30 and Sept 30, 2027 to the remaining 8. It now publishes the new accounts' combined balances on its website.",
+   "what_changed": "Update, Dec 15: Bolivia's central bank transferred about $30.1 million to banks and other lenders under external circular CIEX 8/2026 so they can repay dollar deposits of customers with balances between $20,001 and $50,000, as part of the repayment schedule set in May 2026, El Deber reported. Through November the central bank reported $594 million returned and $1,366 million still pending under the mechanism. Lenders must now make the money available to depositors. Earlier, Nov 13: Under board Resolution 162/2026, Bolivia's central bank created 'auxiliary liquidity accounts' for all banks and other lenders so that all new U.S. dollar operations through them, covering transfers abroad, cash movements and transfers between lenders, can run without restriction, something it said had been restricted in recent years. It will also return the $438 million in dollar cash that lenders held in their current and reserve accounts at the central bank on Nov 10: $11 million credited Nov 13 to 35 small lenders that mainly serve rural and outlying areas, $43 million on Dec 18 to 18 more, and $384 million on Apr 30 and Sept 30, 2027 to the remaining 8. It now publishes the new accounts' combined balances on its website.",
    "summary": "A shortage of U.S. dollars has made it hard for Bolivians to withdraw their dollar deposits since February 2023, a freeze on access to savings that the central bank itself calls a 'corralito.' In May 2026 the authorities set a schedule to return dollar deposits in stages by balance size; on Oct 30 the central bank moved up to Nov 5 the repayment of $333 million to households with $10,001 to $50,000, and from Nov 9 lenders manage the reserves on new dollar deposits themselves so those dollars stay available for withdrawals. The remaining stages for individuals, covering balances above $50,000, run from April to July 2027, and companies follow a separate schedule through December 2028. The central bank calls the Nov 13 step a move toward fully normal foreign-currency operations; about 88% of the $438 million goes back to lenders only in 2027. Earlier this month a Bolivian newspaper reported that some customers still had trouble depositing cash dollars, and a former economy minister said dollar transfers and payments remained restricted, with fees of 7% to 10% on some operations. On Nov 25, IMF staff reached a staff-level agreement with Bolivia on the first review of its loan program and said the transition to a flexible exchange rate has remained orderly and international reserves are being rebuilt.",
    "control_type": "Prohibition",
    "affected": "Sector or group",
@@ -5220,6 +5220,13 @@
     "date": "2026-12-18"
    },
    "sources": [
+    {
+     "title": "El Banco Central devuelve $us 30,1 millones a la banca para restituir ahorros (Central bank returns $30.1 million to lenders to repay savings; in Spanish)",
+     "url": "https://eldeber.com.bo/economia/banco-central-devuelve-us-30-1-millones-banca-restituir-ahorros_1797374133",
+     "publisher": "El Deber",
+     "date": "2026-12-15",
+     "primary": false
+    },
     {
      "title": "IMF Reaches Staff-Level Agreement on the First Review under Bolivia's Extended Fund Facility Arrangement",
      "url": "https://www.imf.org/en/news/articles/2026/11/25/pr26380-imf-staff-level-agreement-first-review-under-bolivias-extended-fund-facility-arrange",
@@ -5268,33 +5275,12 @@
      "publisher": "El Deber",
      "date": "2026-10-30",
      "primary": false
-    },
-    {
-     "title": "BCB restituye depósitos de hasta $us 50.000 y apunta a reactivar ahorros en dólares (Deposits up to $50,000 returned; in Spanish)",
-     "url": "https://eldeber.com.bo/economia/bcb-restituye-depositos-us-50-000-apunta-reactivar-ahorros-dolares_1793875977",
-     "publisher": "El Deber",
-     "date": "2026-11-05",
-     "primary": false
-    },
-    {
-     "title": "Bolivia Brings Forward US$333 Million Refund",
-     "url": "https://www.riotimesonline.com/bolivia-central-bank-advances-dollar-refunds-us333-million/",
-     "publisher": "The Rio Times",
-     "date": "2026-10-31",
-     "primary": false
-    },
-    {
-     "title": "BCB amplía desde octubre la devolución de depósitos hasta $us 10.000 (The refund schedule; in Spanish)",
-     "url": "https://larazon.bo/economia-y-empresa/2026/10/01/bcb-amplia-desde-octubre-la-devolucion-de-depositos-hasta-us-10-000/",
-     "publisher": "La Razón",
-     "date": "2026-10-01",
-     "primary": false
     }
    ],
-   "plain": "Since 2023, it has been hard to get dollars out of banks in Bolivia, a country in South America. Now its central bank says new dollar transfers and cash moves can go ahead with no limits.",
+   "plain": "Since 2023, it has been hard to get dollars out of banks in Bolivia, a country in South America. On Dec 15 its central bank sent banks $30.1 million to pay back more savers.",
    "first_seen": "2026-11-11",
-   "updated_on": "2026-11-26",
-   "last_change": "2026-11-13",
+   "updated_on": "2026-12-16",
+   "last_change": "2026-12-15",
    "status": "EASED",
    "status_history": [
     {
@@ -5304,6 +5290,11 @@
     },
     {
      "date": "2026-11-14",
+     "status": "EASED",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-16",
      "status": "EASED",
      "stage": "In effect"
     }
@@ -9660,11 +9651,11 @@
   },
   "principal-401k-outage-2026-12": {
    "section": "banking_stress",
-   "headline": "Principal Financial lets 401(k) customers log in and view their accounts again after a 12-day outage; full service is not yet restored",
-   "date": "2026-12-14",
+   "headline": "Principal Financial restores full 401(k) service on Dec 15 after a 12-day outage; customers can log in and make transactions again",
+   "date": "2026-12-15",
    "org": "Principal Financial Group (private company); U.S. Department of Labor (reported investigation)",
-   "what_changed": "Update, Dec 14: Principal's service page, last updated Dec 14, says its systems are back online and customers' ability to log in, view balances and transact is 'largely restored', while access to some services remains limited and the company is working to restore full functionality. CEO Deanna Strable said customers can now log in and view their accounts and call centers can verify balances; CNBC reported that full functionality is not yet restored. Principal has not said whether personal information was affected; its investigation continues. CNBC also reported that two more proposed class actions followed the Dec 9 suit. Earlier: Principal found suspicious activity late on Dec 2, 2026 and took its customer-facing systems offline on Dec 3 as a precaution; for about 12 days plan participants could not log in, change investments, withdraw funds or take loans online. Principal's Dec 9 blackout notice said the 30 days' advance notice federal law normally requires was not possible, and, per news reports, the Labor Department confirmed it has an open investigation.",
-   "summary": "Principal served about 11.3 million eligible participants in 42,000 retirement plans, with $625.3 billion in assets, at the end of 2025, according to CNBC. The company says retirement savings are secure and remain invested. This was a private company's own security step, not a limit set by a government or regulator; the government's reported role is investigating the provider. Access is now largely back, though the company has not said when every service will be fully restored.",
+   "what_changed": "Update, Dec 15: Principal said its core systems were restored after the roughly 12-day outage; a spokesperson told CNBC that full functionality was back as of 7:55 AM ET on Dec 15. Its service page, last updated Dec 15, says customers can log in and view balances and retirement customers can transact. The CEO said some service delays are expected while the company works through outstanding requests. Principal's investigation of what information was involved continues. Earlier, Dec 14: Principal's service page, last updated Dec 14, says its systems are back online and customers' ability to log in, view balances and transact is 'largely restored', while access to some services remains limited and the company is working to restore full functionality. CEO Deanna Strable said customers can now log in and view their accounts and call centers can verify balances; CNBC reported that full functionality is not yet restored. Principal has not said whether personal information was affected; its investigation continues. CNBC also reported that two more proposed class actions followed the Dec 9 suit. Earlier: Principal found suspicious activity late on Dec 2, 2026 and took its customer-facing systems offline on Dec 3 as a precaution; for about 12 days plan participants could not log in, change investments, withdraw funds or take loans online. Principal's Dec 9 blackout notice said the 30 days' advance notice federal law normally requires was not possible, and, per news reports, the Labor Department confirmed it has an open investigation.",
+   "summary": "Principal served about 11.3 million eligible participants in 42,000 retirement plans, with $625.3 billion in assets, at the end of 2025, according to CNBC. The company says retirement savings are secure and remain invested. This was a private company's own security step, not a limit set by a government or regulator; the government's reported role is investigating the provider. Full functionality was restored on Dec 15, though the company expects some service delays while it clears a backlog of requests.",
    "control_type": "None",
    "affected": "Sector or group",
    "stage": "In effect",
@@ -9673,18 +9664,25 @@
    "direction": "Neutral",
    "evidence": "Credible reporting",
    "why_it_matters": "It showed how one provider's cyber incident can cut millions of savers off from their retirement money for nearly two weeks. Long outages like this can also be misread, or spread as rumors, as a government freeze.",
-   "why_it_might_not": "No government ordered it, the savings stayed invested, and access has now largely returned. The Labor Department's reported investigation looks at the provider's handling, not at limiting accounts.",
+   "why_it_might_not": "No government ordered it, the savings stayed invested, and full service returned on Dec 15. The Labor Department's reported investigation looks at the provider's handling, not at limiting accounts.",
    "next_milestone": {
-    "what": "Principal restores full functionality (no date given); any Labor Department findings and the class actions",
+    "what": "Principal clears its backlog of requests; any findings on whether personal information was affected, any Labor Department findings and the class actions (no dates set)",
     "date": null
    },
    "sources": [
     {
-     "title": "Principal system interruption (service update, last updated Dec 14)",
+     "title": "Principal system interruption (service update, last updated Dec 15)",
      "url": "https://www.principal.com/service-update",
      "publisher": "Principal Financial Group",
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "primary": true
+    },
+    {
+     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+     "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+     "publisher": "CNBC",
+     "date": "2026-12-15",
+     "primary": false
     },
     {
      "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
@@ -9729,14 +9727,11 @@
      "primary": false
     }
    ],
-   "plain": "Principal, a big company that runs 401(k) retirement plans, let people log back in to their accounts on Dec 14 after about 12 days offline. Some services are still limited. No government ordered the outage.",
-   "quote": {
-    "text": "we will not sacrifice security for speed",
-    "source_url": "https://www.principal.com/service-update"
-   },
+   "plain": "Principal, a big company that runs 401(k) retirement plans, says all its services were back on Dec 15 after about 12 days offline. No government ordered the outage.",
+   "quote": null,
    "first_seen": "2026-12-13",
-   "updated_on": "2026-12-15",
-   "last_change": "2026-12-14",
+   "updated_on": "2026-12-16",
+   "last_change": "2026-12-15",
    "status": "EASED",
    "status_history": [
     {
@@ -9746,6 +9741,11 @@
     },
     {
      "date": "2026-12-15",
+     "status": "EASED",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-16",
      "status": "EASED",
      "stage": "In effect"
     }
@@ -9815,6 +9815,74 @@
    ],
    "open": true,
    "id": "intl-india-kotak-outage-2026-12"
+  },
+  "intl-china-safe-crossborder-facilitation-2026-12": {
+   "id": "intl-china-safe-crossborder-facilitation-2026-12",
+   "section": "international",
+   "headline": "China's currency regulator eases 11 rules on companies moving money in and out for investment and borrowing, from Jan 15, 2027",
+   "date": "2026-12-14",
+   "org": "State Administration of Foreign Exchange (SAFE, China's currency regulator)",
+   "what_changed": "On Dec 14, 2026, after a public consultation of more than a month, SAFE issued a notice (Huifa [2026] No. 53) with 11 measures to make cross-border investment and financing easier for companies, effective Jan 15, 2027. Examples: firms may convert up to the equivalent of $500,000 a month of foreign capital or foreign loans straight into yuan payments (up from $200,000 under the earlier petty-cash route); firms may send up to $200,000 a month abroad for an overseas unit's day-to-day costs, capped at 10% of their registered outbound investment; some outbound investment remittances of up to $5 million each can go ahead before all paperwork is supplied; qualifying technology firms may borrow abroad up to $10 million (up to $20 million for some); and more registrations can be handled at other banks in the province or online.",
+   "summary": "The measures loosen paperwork and raise caps within China's existing system of foreign-exchange controls; they do not remove the system, and the caps themselves show how closely China manages money crossing its borders. They apply to companies, not to individuals' personal foreign-exchange quota. Chinese officials describe the notice as part of deepening capital-account opening and attracting foreign investment. This sits alongside China's separate Dec 1 outbound investment rules from its planning agency, which added filing and approval duties for individuals.",
+   "control_type": "Permission",
+   "affected": "Sector or group",
+   "stage": "Adopted",
+   "tier": 1,
+   "signal_numbers": [
+    3
+   ],
+   "direction": "Away from controls",
+   "evidence": "Official document",
+   "us_link": "No direct link. The U.S. does not require approval for ordinary currency conversion or transfers abroad; Treasury's outbound program covers only certain technology deals in countries of concern.",
+   "why_it_matters": "It shows a major economy with strict capital controls choosing to ease them for business, the opposite direction from the tightening this monitor watches for.",
+   "why_it_might_not": "The changes are modest and technical, keep China's caps and approval system in place, and don't apply to the U.S.",
+   "next_milestone": {
+    "what": "The 11 measures take effect",
+    "date": "2027-01-15"
+   },
+   "sources": [
+    {
+     "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知 (SAFE notice on further optimizing cross-border investment and financing facilitation; in Chinese)",
+     "url": "https://www.safe.gov.cn/dalian/2026/1215/2875.html",
+     "publisher": "State Administration of Foreign Exchange",
+     "date": "2026-12-15",
+     "primary": true
+    },
+    {
+     "title": "国家外汇管理局发布关于进一步优化跨境投融资便利化政策有关事宜的通知 (SAFE issues the notice; in Chinese)",
+     "url": "https://news.cnr.cn/native/gd/20261215/t20261215_527903926.shtml",
+     "publisher": "China National Radio (CNR)",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "title": "优化跨境投融资便利化措施！国家外汇管理局发布重磅新政 (measures take effect Jan 15, 2027; in Chinese)",
+     "url": "https://news.bjd.com.cn/2026/12/15/12067897.shtml",
+     "publisher": "Beijing Daily",
+     "date": "2026-12-15",
+     "primary": false
+    },
+    {
+     "title": "外汇局一揽子新政正式落地 (SAFE's package of new policies takes final form; in Chinese)",
+     "url": "https://finance.sina.com.cn/wm/2026-12-15/doc-inkecpyf2324499.shtml",
+     "publisher": "Yicai via Sina Finance",
+     "date": "2026-12-15",
+     "primary": false
+    }
+   ],
+   "plain": "China tightly controls money going in and out of the country. On Dec 14 it eased some of those rules for companies, starting Jan 15, and the change does not affect Americans.",
+   "first_seen": "2026-12-16",
+   "updated_on": "2026-12-16",
+   "last_change": "2026-12-14",
+   "status": "NEW",
+   "status_history": [
+    {
+     "date": "2026-12-16",
+     "status": "NEW",
+     "stage": "Adopted"
+    }
+   ],
+   "open": true
   }
  },
  "levels": [
@@ -9985,61 +10053,51 @@
   {
    "date": "2026-12-15",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-16",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since the Dec 14 report the OCC opened license applications for stablecoin issuers, Principal restored 401(k) account access, and the House set up a second vote on bills that would extend the digital-dollar ban.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: GENIUS Act implementation continues, with the OCC taking stablecoin issuer applications from Dec 14 and the FDIC's final rule published, both ahead of the Act's Jan 18 effective date, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: Principal's 401(k) outage was a private company's security precaution and access is now largely restored; Kotak Mahindra Bank's two-day suspension was one Indian bank's own precaution; private credit fund caps are the funds' own terms; no tracked bill on transfers abroad has had a hearing, markup or vote; measures abroad don't apply in the U.S.; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Four items moved since the Dec 14 report: the OCC opened license applications and waiver requests for stablecoin issuers on Dec 14 (advanced); Principal restored customers' ability to log in and view their 401(k) accounts on Dec 14, though full service isn't back (eased); the House Rules Committee approved, 8-3, a new rule for the year-end defense and surveillance package that would extend the digital-dollar ban to June 12, 2031, with a floor vote expected Dec 15 (advanced); and India's Kotak Mahindra Bank briefly suspended some services after suspicious activity in its cloud systems, then restored them (new). Checked as of about 7:20 AM EST on Tuesday: the White House review list dated Dec 15 still shows all GENIUS Act final rules as pending; the Dec 15 Federal Register holds nothing from FinCEN or Treasury on withdrawals or transfers, and Executive Order 14442, published today, concerns visa screening, not money; OFAC's Dec 14 actions renewed Russia-related licenses; Vice Chair Bowman's written testimony for today's Senate Banking hearing doesn't discuss deposit or withdrawal limits; FinCEN's bulk e-filing channel is reported back online; Sri Lanka's replacement outward-transfer order is still not reported as gazetted ahead of the Dec 19 expiry; and the Glenn Beck Program's Dec 14 episode listings show no new claim about limits on money.",
-  "flags_lede": "What's new or changed since the previous report on Dec 14, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since the Dec 15 report Principal restored full 401(k) service, Bolivia sent lenders more money to repay frozen dollar savings, China eased some foreign-exchange rules for companies, and the House again failed to move the bills that would extend the digital-dollar ban.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: GENIUS Act implementation continues, with the OCC taking stablecoin issuer applications and the FDIC's final rule published ahead of the Act's Jan 18 effective date, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: Principal's outage was a private company's security precaution and full service is back; the stalled digital-dollar ban extension leaves the current ban through Dec 31, 2030 in place; regulators at the Dec 15 Senate hearing did not discuss deposit or withdrawal limits; private credit fund caps are the funds' own terms; no tracked bill on transfers abroad has had a hearing, markup or vote; measures abroad don't apply in the U.S.; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Three items moved since the Dec 15 report: Principal restored full 401(k) functionality at 7:55 AM ET on Dec 15, so retirement customers can transact again (eased); Bolivia's central bank sent lenders $30.1 million on Dec 15 to repay savers with $20,001 to $50,000 in dollar deposits (eased); and China's currency regulator issued 11 measures easing cross-border investment and borrowing rules for companies, effective Jan 15, 2027 (new). Also noted, without a change in movement: the House rejected, 212-216, the rule for the defense bill on Dec 15 and pulled the surveillance bill vote, stalling the reported extension of the digital-dollar ban to June 12, 2031; the current ban is unaffected. Checked as of about 7:20 AM EST on Wednesday: the Dec 16 Federal Register holds nothing from FinCEN, Treasury or the bank regulators on withdrawals or transfers; the White House review list shows no change to the pending GENIUS Act final rules; OFAC's Dec 15 actions were cyber-related sanctions; Vice Chair Bowman's and Comptroller Gould's Dec 15 testimony covered stablecoin rules, capital and debanking, not deposit limits; Sri Lanka's replacement outward-transfer order is still not reported as gazetted ahead of the Dec 19 expiry; the European Parliament's lead negotiator presented the digital euro deal (no new step); and the Glenn Beck Program's Dec 14-15 episode listings show no new claim about limits on money.",
+  "flags_lede": "What's new or changed since the previous report on Dec 15, 2026.",
   "flags": [
-   {
-    "id": "genius-implementation-2026",
-    "movement": "ADVANCED"
-   },
    {
     "id": "principal-401k-outage-2026-12",
     "movement": "EASED"
    },
    {
-    "id": "pl119-101-cbdc-ban",
-    "movement": "ADVANCED"
+    "id": "intl-bolivia-dollar-deposit-refunds-2026-11",
+    "movement": "EASED"
    },
    {
-    "id": "intl-india-kotak-outage-2026-12",
+    "id": "intl-china-safe-crossborder-facilitation-2026-12",
     "movement": "NEW"
    }
   ],
-  "sources_checked_through": "2026-12-15T07:22:11-05:00",
-  "refreshed_at": "2026-12-15T06:24:14-06:00",
+  "sources_checked_through": "2026-12-16T07:20:56-05:00",
+  "refreshed_at": "2026-12-16T06:22:18-06:00",
   "plain": {
-   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. A few things we track took small steps since yesterday.",
-   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money. The retirement company whose website was down has let people log back in. That outage was the company's choice, not a government order.",
+   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. The few changes since yesterday made things a bit easier, not harder.",
+   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money. The retirement company that was offline for 12 days now has all its services back. That outage was the company's choice, not a government order.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or holds on accounts when a bank fails.",
     "New rules that let the government make lots of people wait to cash out their digital coins."
    ],
-   "changes_lede": "Four things changed since yesterday's report. Two are small steps on rules, and two are about companies fixing computer problems."
+   "changes_lede": "Three things changed since yesterday's report. All three made it easier for people or companies to use their money."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
-  {
-   "date": "2026-12-15",
-   "what": "Senate Banking Committee oversight hearing with the four bank and credit union regulators (10:00 AM EST)",
-   "url": "https://www.banking.senate.gov/hearings/oversight-of-prudential-regulators/"
-  },
-  {
-   "date": "2026-12-15",
-   "what": "House procedural vote, then possible final passage, on the year-end defense and surveillance bills that would extend the Fed retail digital-dollar ban to June 12, 2031 (expected, per news reports)",
-   "url": "https://ndaa.ai/updates/2026-12-14"
-  },
   {
    "date": "2026-12-17",
    "what": "Next weekly Fed balance sheet (H.4.1): discount-window and emergency lending",
@@ -10126,6 +10184,12 @@
    "what": "Texas Legislature's 2027 session begins; prefiled bills to ban crypto ATMs (SB 181, HB 271, HB 1082) and to require a gold- and silver-backed payment system (HB 165) can then go to committees",
    "item_id": "tx-crypto-atm-ban-bills-90r",
    "url": "https://www.tjjd.texas.gov/preparing-for-the-90th-legislative-session/"
+  },
+  {
+   "date": "2027-01-15",
+   "what": "China's eased foreign-exchange rules for companies' cross-border investment and borrowing take effect (SAFE notice of Dec 14)",
+   "item_id": "intl-china-safe-crossborder-facilitation-2026-12",
+   "url": "https://news.bjd.com.cn/2026/12/15/12067897.shtml"
   },
   {
    "date": "2027-01-18",
@@ -10313,343 +10377,343 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Partial",
-   "note": "Read the Dec 14 regular and special filings (for Dec 15-16): EO 14442 on visa screening (not financial), an FSOC nonbank designation rule, a Fed G-SIB surcharge notice, an OFAC sanctions notice and routine meeting notices. The Dec 15 regular filing posts at 8:45 AM EST, after this check.",
-   "last_success": "2026-12-15"
+   "note": "The list was offline overnight and returns at 8:45 AM EST, after this check; yesterday's filings for Dec 16 publication are reflected in the Dec 16 issue.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Dec 15 issue (129 documents): nothing from FinCEN or Treasury on withdrawals or transfers; OCC information collection, OFAC sanctions notice, routine Fed, FDIC and NCUA notices; EO 14442 (visa screening).",
-   "last_success": "2026-12-15"
+   "note": "Dec 16 issue (94 documents) read in full: nothing from FinCEN, Treasury or the bank regulators on withdrawals or transfers; an SEC securities-loan reporting proposal, routine Fed notices and two presidential documents (crime compact, land port permit).",
+   "last_success": "2026-12-16"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
-   "status": "Checked",
-   "note": "Dec 15 list read in full: NCUA GENIUS standards (received Dec 4), Treasury GENIUS implementation (Dec 7), FinCEN/OFAC stablecoin issuer compliance rule (Nov 18), the AML program final rules and the IRS CARF proposal are all still pending. New: an OCC proposal on public welfare investment limits (unrelated).",
-   "last_success": "2026-12-15"
+   "status": "Partial",
+   "note": "Dec 15 list read, but the page truncated; no change reported to the pending GENIUS Act final rules (NCUA, Treasury, FinCEN/OFAC), the AML program rules or the IRS CARF proposal.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "Landing page only; no new agenda edition since the fall agenda already tracked.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
    "note": "Homepage read; no new related dockets among trending or recent items.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Newest release Dec 10 (FSOC guidance and annual report, already tracked); nothing new.",
-   "last_success": "2026-12-15"
+   "note": "Dec 15: a readout of a meeting with Argentina's economy minister and October capital-flow (TIC) data; nothing on limits.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "No change; the final COINS Act rule is due by Mar 13, 2027.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Dec 14: amended Russia-related general licenses (Sakhalin-2 and civil nuclear, to June 18, 2027) and a joint OFAC/OFSI blog post; sanctions housekeeping, not limits on ordinary transfers.",
-   "last_success": "2026-12-15"
+   "note": "Dec 15: cyber-related sanctions designations; sanctions on named parties, not limits on ordinary transfers.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Newest item Dec 10 (marijuana-business guidance, tracked); the ABA Banking Journal reports FinCEN's bulk e-filing channel is back online.",
-   "last_success": "2026-12-15"
+   "note": "Newest item still Dec 10 (marijuana-business guidance, tracked); nothing new.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Checked",
-   "note": "No new meeting; its nonbank designation rule goes on file for Dec 15 publication, following the Dec 10 action already tracked.",
-   "last_success": "2026-12-15"
+   "note": "No new meeting or release since the Dec 10 guidance and annual report (tracked).",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "No new Treasury remarks on stablecoins, payments or capital flows since Dec 10.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Newest release Dec 4; nothing new.",
-   "last_success": "2026-12-15"
+   "note": "Newest release Dec 11 (enforcement actions against former bank employees); nothing related.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
-   "note": "Governor Cook spoke on financial stability analysis Dec 11. Vice Chair Bowman's written testimony for the Dec 15 Senate hearing covers supervision and the Fed's GENIUS Act proposals, not deposit or withdrawal limits.",
-   "last_success": "2026-12-15"
+   "note": "Dec 15: Vice Chair Bowman's Senate testimony and FSB outreach remarks on supervision; hearing summaries show questions on deposit safety and the United Fidelity failure, but no regulator discussed deposit or withdrawal limits.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "November 2026 report is the latest; no new report.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
-   "status": "Not checked",
-   "note": "The current-release page returned an older cached copy; the Dec 10 release is tracked and the next is Dec 17.",
-   "last_success": "2026-12-13"
+   "status": "Checked",
+   "note": "Current release is still Dec 10 (tracked); the next is Dec 17.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Newest releases Dec 10 (GENIUS Act final rule, capital rules, budget); nothing new.",
-   "last_success": "2026-12-15"
+   "note": "Newest releases Dec 10; nothing new.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
    "note": "No failure since United Fidelity Bank on Nov 27; seven in 2026.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
-   "note": "Newest FIL-81-2026 (Dec 10, GENIUS Act reporting forms); nothing new.",
-   "last_success": "2026-12-15"
+   "note": "Newest FIL-81-2026 (Dec 10); nothing new.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
-   "note": "Dec 14: NR 2026-115 and Bulletins 2026-64 and 2026-65 open stablecoin issuer license applications and waiver requests (tracked).",
-   "last_success": "2026-12-15"
+   "note": "Dec 15: NR 2026-116, Comptroller Gould's Senate testimony on the GENIUS Act rule, capital rules and debanking; nothing on limits.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Newest release Dec 4; nothing new on fund liquidity or redemptions.",
-   "last_success": "2026-12-15"
+   "note": "Dec 15: an examinations summit with the CFTC; Dec 11 securities-loan reporting proposal; nothing on fund liquidity or redemptions.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "Newest release Dec 2; a routine Privacy Act notice appears in the Dec 15 Federal Register.",
-   "last_success": "2026-12-15"
+   "note": "No new releases on payments or account access.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "Dec 14: semiweekly Commitments of Traders schedule (routine).",
-   "last_success": "2026-12-15"
+   "note": "Dec 15: joint examinations summit readout (routine).",
+   "last_success": "2026-12-16"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Dec 9-11 orders cover visa screening, a Dec 24 federal closure and a crime compact; none touches finance.",
-   "last_success": "2026-12-15"
+   "note": "Newest actions Dec 11 (a land port permit, NSPM-19, a Dec 24 closure, an order on foreign extremism); none touches finance.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "Site search found no new bills on transfers abroad, a digital dollar or capital controls; defense bill status taken from news reports and the Rules Committee page.",
-   "last_success": "2026-12-15"
+   "note": "No new bills on transfers abroad, a digital dollar or capital controls found; defense bill status taken from news reports (rule failed 212-216 on Dec 15).",
+   "last_success": "2026-12-16"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
    "note": "No hearings or markups scheduled after Dec 2.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Checked",
-   "note": "Oversight hearing with Bowman, Gould, Crews and Hill is Dec 15 at 10:00 AM EST, after this check; export controls hearing Dec 17.",
-   "last_success": "2026-12-15"
+   "note": "Dec 15 oversight hearing held (regulators' testimony on GENIUS Act, capital, debanking); next is an export controls hearing Dec 17, not about money.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Checked",
-   "note": "No new related reports found.",
-   "last_success": "2026-12-15"
+   "note": "Dec 11 reports on CFPB financial statements and AI agents; nothing related.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Partial",
    "note": "Search found no new related reports.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Partial",
-   "note": "Texas prefiled bills unchanged (HB 165 last action Nov 9); no new state bills on cash, CBDCs or payment limits found.",
-   "last_success": "2026-12-15"
+   "note": "No new state bills on cash, CBDCs or payment limits found; Texas prefiled bills unchanged.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
-   "note": "No new papers on capital flows or stablecoins found since the Dec 9 financial repression paper (tracked).",
-   "last_success": "2026-12-15"
+   "note": "December Finance & Development issue includes an essay warning of a new kind of fiscal pressure on government creditors, and an IMF staff brief on financial repression; both expand on the Dec 9 paper already tracked, not new proposals.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Partial",
-   "note": "Homepage read: Dec 11-14 working papers and speeches on tariffs, AI, quantum and payments innovation; nothing on limits.",
-   "last_success": "2026-12-15"
+   "note": "Homepage read: Dec 15 central bank speeches on resilience, AI and financial stability; nothing on limits.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
-   "note": "Dec 14-15: nonbank financial intermediation monitoring report and a consultation on leveraged trading in government bond markets; nothing on limits for individuals.",
-   "last_success": "2026-12-15"
+   "note": "Dec 15 nonbank monitoring report and resolution report; nothing on limits for individuals.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Checked",
-   "note": "No new publications since the U.S. evaluation (tracked).",
-   "last_success": "2026-12-15"
+   "note": "Newest item Dec 7 (risk-based approach principles); nothing new on payment transparency.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Partial",
-   "note": "Page served an old cached copy; news searches show no change since the Dec 10 political deal (tracked).",
-   "last_success": "2026-12-15"
+   "note": "Page served an old copy; the European Parliament's lead negotiator presented the Dec 10 deal on Dec 16 (holding limit, no programmable money); no new legislative step.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
    "note": "No decision announced; still due in 2026, per earlier statements.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "Dec 10-11 items on fellowships, market notices and payments standards; nothing related.",
-   "last_success": "2026-12-15"
+   "note": "Dec 15 speech by the Governor in Vancouver; nothing related.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
-   "status": "Not checked",
-   "note": "Not read this run; no OSFI items turned up in searches. Not checked doesn't mean nothing happened.",
-   "last_success": "2026-12-14"
+   "status": "Checked",
+   "note": "Newest items Dec 8 (risk appetite statement and speech); nothing related.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Partial",
    "note": "Tracker page has no dated update visible; no change found.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
-   "note": "No new papers on capital controls or bank runs this week; recent stablecoin papers already known.",
-   "last_success": "2026-12-15"
+   "note": "No new papers on capital controls or bank runs found this week.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Blog posts through Dec 8 cover other topics; nothing new on money limits.",
-   "last_success": "2026-12-15"
+   "note": "Recent posts cover other topics; nothing new on money limits.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Partial",
-   "note": "General search surfaced only an older Brookings explainer on why the Fed can't issue a CBDC; no new related work found.",
-   "last_success": "2026-12-15"
+   "note": "No new related work found by search.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
-   "note": "Dec 10 pieces on the Fed and ECB, Russia and AI jobs; nothing on capital controls.",
-   "last_success": "2026-12-15"
+   "note": "Dec 15 pieces on economic policy and the trade deficit; nothing on capital controls.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
    "note": "No new related work found by search.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Partial",
    "note": "No new related work found by search.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Dec 10-12 items on capital rules and the FDIC's GENIUS proposal; nothing on limits.",
-   "last_success": "2026-12-15"
+   "note": "Recent items on capital rules, AI agents and stablecoin reserves; nothing on limits.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
    "note": "No new posts since Nov 6.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Partial",
-   "note": "New client alerts (Dec 9-14) only re-explain FinCEN's customer due diligence proposal (tracked).",
-   "last_success": "2026-12-15"
+   "note": "New alerts (Dec 15) re-explain FinCEN's customer due diligence proposal and the stalled CLARITY Act (both tracked).",
+   "last_success": "2026-12-16"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "Dec 14 episode listings (politics and a shooting) show no new claim about limits on money; full transcripts not reviewed.",
-   "last_success": "2026-12-15"
+   "note": "Channel page couldn't be read; Dec 14-15 episode listings (politics, Christmas history) show no new claim about limits on money; full transcripts not reviewed.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "glennbeck.com",
    "url": null,
-   "status": "Partial",
-   "note": "A site article titled 'Insiders only: The plan to control your cash & how to stop it' appeared in search but couldn't be read or dated; treated as an unverified lead.",
+   "status": "Not checked",
+   "note": "Site can't be read; the 'Insiders only: The plan to control your cash' article still appears in search, undated and unread; treated as an unverified lead.",
    "last_success": "2026-12-15"
   },
   {
@@ -10657,28 +10721,28 @@
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
    "note": "No final regulations found; the 1% tax on cash-funded transfers continues.",
-   "last_success": "2026-12-15"
+   "last_success": "2026-12-16"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "Searches found older videos on frozen accounts and CBDCs (Nov and Oct); no new widely shared claim since the last report.",
-   "last_success": "2026-12-15"
+   "note": "Searches found no new widely shared claim since the last report; gold-confiscation explainers are general and undated claims.",
+   "last_success": "2026-12-16"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "Kotak Mahindra Bank's precautionary suspension (new) and Principal's restored access (eased); some crypto exchanges paused transfers of one token after a network fault (technical, not tracked).",
-   "last_success": "2026-12-15"
+   "note": "Principal restored full service Dec 15 (eased); Kraken and Binance still pause transfers of one token after a network fault (technical, not tracked); Tether's year-end review reports over $3.7 billion frozen in 2026 tied to hacks and sanctions (context for the tracked freeze rules).",
+   "last_success": "2026-12-16"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "No new government measures found since Dec 12; Sri Lanka's order still pending.",
-   "last_success": "2026-12-15"
+   "note": "China eased 11 foreign-exchange rules for companies (new); Bolivia sent lenders $30.1 million for more dollar refunds (eased); Sri Lanka's replacement order still not reported as gazetted ahead of the Dec 19 expiry.",
+   "last_success": "2026-12-16"
   }
  ],
  "raise_level_triggers": [
