@@ -10775,43 +10775,34 @@
   {
    "date": "2026-12-20",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-21",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since the Dec 19 report the new items are a Brazilian rule that will delay large use of money received at night or on weekends from Mar 1, an Australian private credit manager's withdrawal limits until 2028, and a U.S. bill that would give depositors real-time access to their money.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play: GENIUS Act implementation continues ahead of the Act's Jan 18 effective date, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, the reported Fed suspension of Libya's central bank names one foreign central bank, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: Brazil's night-and-weekend limits apply only in Brazil; Metrics' withdrawal limits are a private fund's own terms in Australia; the new U.S. real-time deposit bills point away from controls; the Senate's Dec 20 vote blocking the defense bill stalls the reported digital-dollar ban extension but leaves the current ban through Dec 31, 2030 in place; no tracked bill on transfers abroad has had a hearing, markup or vote; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Three items are flagged since the Dec 19 report, all new. Abroad: Brazil's central bank issued Resolution BCB No. 639 on Dec 18; from Mar 1, 2027, money received between 8 p.m. and 6 a.m., on weekends or on holidays can be used only up to R$7,000 for individuals (R$30,000 for companies) until 6 a.m. the next business day, to slow scam transfers, with higher limits available after a bank's risk review. Bank stress abroad: Australia's Metrics Credit Partners said Dec 18-19 it will reopen its frozen private credit funds by Dec 31 but limit withdrawals until at least April 1, 2028. Good news: the Payments Modernization Act (S. 6023 and H.R. 11513), introduced Dec 16, would require banks to make deposited money available in real time; it has no hearing and lapses Jan 3 unless reintroduced. Also noted, without a change in movement: the Senate voted 56-42 early Dec 20 against advancing the defense bill, so the reported extension of the digital-dollar ban to June 12, 2031 is stalled while the current ban through Dec 31, 2030 stands; the Senate passed the FISA surveillance renewal 73-25; Sri Lanka's replacement outward-transfer order still has not been confirmed as published after the old one expired Dec 19; the Fed has made no public statement on the reported Libya suspension; Monday's Federal Register holds nothing on limits; no new FDIC bank failure (seven in 2026); and Glenn Beck's Dec 18-19 episodes made no new claim about limits on money. Checked as of about 7:22 AM EST on Sunday.",
-  "flags_lede": "What's new or changed since the previous report on Dec 19, 2026.",
-  "flags": [
-   {
-    "id": "intl-brazil-bcb-639-night-weekend-limits-2026-12",
-    "movement": "NEW"
-   },
-   {
-    "id": "intl-australia-metrics-redemption-limits-2026-12",
-    "movement": "NEW"
-   },
-   {
-    "id": "s6023-hr11513-119-payments-modernization",
-    "movement": "NEW"
-   }
-  ],
-  "sources_checked_through": "2026-12-20T07:22:41-05:00",
-  "refreshed_at": "2026-12-20T06:23:54-06:00",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; nothing new or changed since the Dec 20 report, as official U.S. agencies, Congress, international bodies and the policy groups we follow published nothing new on money limits over the weekend.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, the reported Fed suspension of Libya's central bank names one foreign central bank, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Senate's Dec 20 vote blocking the defense bill leaves the current digital-dollar ban through Dec 31, 2030 in place; limits abroad (Brazil, Sri Lanka, Russia) apply only in those countries; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. No items are flagged since the Dec 20 report. Checked and found nothing new on limits: Monday's Federal Register (Dec 21) holds only an OFAC sanctions notice and Fed change-in-control notices from finance agencies, and the public inspection list for Dec 22 had not yet posted; Treasury, FinCEN, the Fed, FDIC, OCC, SEC, CFTC, CFPB and the White House posted nothing new since Dec 18; no new FDIC bank failure (seven in 2026). Also noted, without a change in movement: AP confirmed on Dec 21 that the defense bill failed 56-42 in the Senate, so the reported extension of the digital-dollar ban to June 12, 2031 stays stalled while the current ban stands; follow-up reports on Dec 19 said Libya's dinar has fallen to nearly 12 per dollar on unofficial markets after the reported Fed suspension, which the Fed still has not confirmed; Sri Lanka's replacement order on transfers abroad has been approved by its Cabinet but its publication has still not been confirmed; a claimed Dec 19 Japanese yen intervention appeared only on low-quality sites and was not confirmed, and buying a currency is not a limit on moving money; Glenn Beck's latest podcast episodes made no new claim about limits on money. Checked as of about 7:19 AM EST on Monday.",
+  "flags_lede": "What's new or changed since the previous report on Dec 20, 2026.",
+  "flags": [],
+  "sources_checked_through": "2026-12-21T07:19:15-05:00",
+  "refreshed_at": "2026-12-21T06:20:31-06:00",
   "plain": {
-   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Today's new items are a rule in Brazil, a fund problem in Australia, and a U.S. bill to speed up access to money.",
-   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money. The new rule in Brazil is about scams and only applies there.",
+   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Nothing new happened since yesterday's report.",
+   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money, and no new step toward one showed up today.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or rules that make people wait to use money they get.",
     "Rules that keep people from their own savings for old age, or make those savings buy government bonds."
    ],
-   "changes_lede": "Three new things since yesterday's report. None of them limits how people in the U.S. use their money, and one U.S. bill would give people faster access to it."
+   "changes_lede": "Nothing new or changed since yesterday's report. The rules and ideas we already track are listed below."
   },
   "layout": "v2-plain-first"
  },
@@ -11117,337 +11108,337 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Public inspection list is offline until Dec 21 at 8:45 AM EST; the Dec 21 issue's table of contents shows only an OFAC sanctions notice, Fed change-in-control notices and SEC notices from finance agencies; nothing on limits.",
-   "last_success": "2026-12-20"
+   "note": "Public inspection list is offline until Dec 21 at 8:45 AM EST, so Dec 22 filings were not yet visible; the Dec 21 issue holds only an OFAC sanctions notice and Fed change-in-control notices from finance agencies.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Searches of the Dec 18 and Dec 21 issues found no new Treasury, FinCEN or banking-agency rule; the newest relevant item is still the Dec 18 paper-check rule.",
-   "last_success": "2026-12-20"
+   "note": "Dec 21 issue (117 documents) has no Treasury, FinCEN or banking-agency rule on limits; the newest relevant item is still the Dec 18 paper-check rule. Dec 22 public inspection shows a Commerce Entity List rule (export controls, not money).",
+   "last_success": "2026-12-21"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
    "note": "Page truncated before the Treasury entries; searches show no completed review for the pending GENIUS Act final rules (Treasury, NCUA, FinCEN/OFAC) or the AML program rules.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "Landing page only; no new agenda edition since the fall agenda already tracked.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
-   "note": "Search found no new related dockets; the paper-check rule (Dec 18) is the newest Treasury item.",
-   "last_success": "2026-12-20"
+   "note": "Trending dockets show no new Treasury or banking-agency docket on limits.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Newest release shown is Dec 10 (FSOC annual report); nothing new on limits.",
-   "last_success": "2026-12-20"
+   "note": "Newest release is still Dec 18 (FinCEN identity-fraud analysis); nothing new on limits.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "No change; the final COINS Act rule is due by Mar 13, 2027.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Newest action is still Dec 18 (counter-terrorism, Cuba, Iran-related and criminal-organization designations); sanctions on named parties only.",
-   "last_success": "2026-12-20"
+   "note": "Recent actions list is cached at Dec 16; the Dec 21 Federal Register carries an OFAC sanctions notice on named parties only.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
    "note": "Newest item is still the Dec 18 identity-fraud trend analysis; no new order or rule.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "FSOC page not refreshed in the index; Treasury's press list shows no FSOC release since Dec 10.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "No new remarks on stablecoins, payments or capital flows found since the Treasury Secretary's G20 remarks.",
-   "last_success": "2026-12-20"
+   "note": "No new remarks on stablecoins, payments or capital flows found.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Newest press releases Dec 17 (threshold-indexing proposal, enforcement terminations); nothing on deposit or withdrawal limits. The Fed has still not commented publicly on the reported Libya suspension.",
-   "last_success": "2026-12-20"
+   "note": "No new press releases since Dec 17; nothing on deposit or withdrawal limits. The Fed has still not commented publicly on the reported Libya suspension.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
-   "note": "Dec 18 opening remarks by Vice Chair for Supervision Bowman at a Little Rock roundtable covered community banking and capital rules; nothing on limits.",
-   "last_success": "2026-12-20"
+   "note": "Newest is still Vice Chair for Supervision Bowman's Dec 18 roundtable remarks; nothing on limits.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "November 2026 report is the latest; no new report.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
    "status": "Checked",
    "note": "Latest release still Dec 17 (primary credit about $8.7 billion, no emergency facility use); next release around the Dec 24 closure.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
    "note": "Newest releases still Dec 10; nothing new.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Partial",
-   "note": "List page cached; an independent tracker updated Dec 18 and FDIC press releases show no failure since United Fidelity Bank on Nov 27 (seven in 2026).",
-   "last_success": "2026-12-20"
+   "note": "List page cached; FDIC press releases show no failure since United Fidelity Bank on Nov 27 (seven in 2026).",
+   "last_success": "2026-12-21"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
    "note": "Newest is still FIL-82-2026 (Dec 18, disaster relief, routine).",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
-   "status": "Partial",
-   "note": "Search shows the December enforcement actions (Dec 17, routine); no news release on limits found.",
-   "last_success": "2026-12-20"
+   "status": "Checked",
+   "note": "Home page shows Dec 17 enforcement actions and Dec 14 GENIUS Act licensing bulletins as the newest items; nothing on limits.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Dec 18 releases: rescission of two order-routing rules and market statistics; nothing on fund redemptions.",
-   "last_success": "2026-12-20"
+   "note": "Newest releases still Dec 18 (order-routing rule rescission, market statistics); nothing on fund redemptions.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "No new release on payments or account access found.",
-   "last_success": "2026-12-20"
+   "note": "Newest release Dec 10 (mortgage servicing rule); nothing on payments or account access.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "Newest release Dec 17 (routine no-action relief).",
-   "last_success": "2026-12-20"
+   "note": "Newest release still Dec 17 (routine no-action relief).",
+   "last_success": "2026-12-21"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
    "note": "Newest actions listed are Dec 15 proclamations; none touches finance.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "New find: S. 6023 and H.R. 11513 (Dec 16) would require real-time access to deposits (new item). The Senate blocked the defense bill 56-42 on Dec 20, stalling the reported digital-dollar ban extension; no new bills on transfers abroad or capital controls found.",
-   "last_success": "2026-12-20"
+   "note": "No new bills on transfers abroad or capital controls found; AP confirmed Dec 21 that the defense bill (with the reported digital-dollar ban extension) failed 56-42 in the Senate. The Senate passed three AI-chip export bills Dec 20 (exports, not money).",
+   "last_success": "2026-12-21"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
    "note": "No hearings or markups after Dec 2.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Partial",
-   "note": "Nothing scheduled on limits found by search; the Senate has ended its votes for the year.",
-   "last_success": "2026-12-20"
+   "note": "Home page cached; nothing scheduled on limits found by search; the Senate has ended its votes for the year.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
-   "status": "Partial",
-   "note": "Reports page blocked; GAO home page shows Dec 18 reports on Grants.gov, generic drugs and tribal housing; nothing on limits.",
-   "last_success": "2026-12-20"
+   "status": "Checked",
+   "note": "Home page shows Dec 18 reports, including one on retirement-plan disaster withdrawals (few participants used them); nothing on limits.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Partial",
-   "note": "Search found no new related reports.",
-   "last_success": "2026-12-20"
+   "note": "Site returned no text; search found no new related reports.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Partial",
-   "note": "No new state bills on cash, CBDCs or payment limits found; Missouri pre-filing continues (1,312 bills) with no related bill identified.",
-   "last_success": "2026-12-20"
+   "note": "No new state bills on cash, CBDCs or payment limits found.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Checked",
-   "note": "Dec 17-18 news: Bolivia, Honduras, Congo, Jordan and other program reviews; nothing new on capital flow measures.",
-   "last_success": "2026-12-20"
+   "note": "Dec 17-18 news: Honduras, Congo, Gambia, Jordan and Bolivia program reviews and Article IV missions; nothing new on capital flow measures.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
-   "status": "Checked",
-   "note": "Dec 18: acting General Manager named; BIS Bulletins 144-145 on private credit and exchange rates; nothing on limits.",
-   "last_success": "2026-12-20"
+   "status": "Partial",
+   "note": "Home page cached; search found nothing new on limits since the Dec 18 bulletins.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
    "note": "Recent items on nonbank leverage, 2027 priorities and cross-border payments; nothing new on limits for individuals.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Partial",
-   "note": "Home page shows the October plenary, the U.S. and Mexico evaluations and the risk-based approach statement; nothing new on payment transparency.",
-   "last_success": "2026-12-20"
+   "note": "Home page shows the October plenary lists and recent evaluations; nothing new on payment transparency.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
-   "status": "Checked",
-   "note": "No change to the holding-limit plan since the Dec 10 political deal; Dec 19 commentary only recaps it.",
-   "last_success": "2026-12-20"
+   "status": "Partial",
+   "note": "Digital euro page cached; ECB press page and news show no change to the holding-limit plan since the Dec 10 political deal.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
-   "note": "Digital pound page not refreshed; search found no decision announced yet.",
-   "last_success": "2026-12-20"
+   "note": "Digital pound page cached; search found no decision announced yet.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
    "note": "Dec 17 rate decision is the latest; nothing on limits.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
-   "status": "Checked",
-   "note": "Dec 17 domestic stability buffer held at 3.0% is the latest; nothing related.",
-   "last_success": "2026-12-20"
+   "status": "Partial",
+   "note": "Home page cached; Dec 17 domestic stability buffer decision is the latest found; nothing related.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
-   "status": "Partial",
-   "note": "No dated update visible; no change found.",
-   "last_success": "2026-12-20"
+   "status": "Checked",
+   "note": "Tracker still shows its May 2026 update; no change found.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
-   "note": "Papers page read; no new papers on capital controls or bank runs found.",
-   "last_success": "2026-12-20"
+   "note": "Papers page cached; no new papers on capital controls or bank runs found.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
    "note": "Recent posts cover other topics; nothing new on money limits.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
-   "status": "Checked",
-   "note": "Newest pieces Dec 17 (current account) and Dec 14 (CBDC explainer); nothing new proposing limits.",
-   "last_success": "2026-12-20"
+   "status": "Partial",
+   "note": "Center page cached; no new Hutchins work proposing limits found since the Dec 17 piece.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
    "note": "Recent pieces on trade and economic policy; nothing on capital controls.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
    "note": "No new related work found.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
-   "status": "Partial",
+   "status": "Checked",
    "note": "Home page features chip export controls and other topics; no related work found.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Dec 19 newsletter is the latest; nothing proposing limits.",
-   "last_success": "2026-12-20"
+   "note": "Latest items cover capital rules, AI agents in bank accounts and stablecoin risks; nothing proposing limits.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
    "note": "Newest post still Dec 17 (Project CTRL); nothing new on money limits.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
-   "status": "Partial",
-   "note": "Recent alerts cover GENIUS Act anti-money-laundering rules and stablecoin licensing; no circulating drafts on money limits found.",
-   "last_success": "2026-12-20"
+   "status": "Checked",
+   "note": "Recent alerts cover OCC stablecoin licensing, a CFTC 24/7 trading roundtable and EU trade tools; no circulating drafts on money limits found.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "Channel page returned no text; podcast listings show the Dec 18 show (Epstein-bill veto, minimum wage) and a Dec 19 episode of predictions for 2027; no new claim about limits on money found.",
-   "last_success": "2026-12-20"
+   "note": "Channel page returned no text; podcast listings show the Dec 19 episode as the latest, and Monday's show had not aired at check time; no new claim about limits on money found.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "glennbeck.com",
@@ -11461,28 +11452,28 @@
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
    "note": "No final regulations found; the 1% tax on cash-funded transfers continues.",
-   "last_success": "2026-12-20"
+   "last_success": "2026-12-21"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "Peter Schiff's Dec 19 interview and other podcasts discussed a dollar decline, gold and financial repression in general terms; no new specific claim of U.S. limits to check.",
-   "last_success": "2026-12-20"
+   "note": "Peter Schiff's Dec 17 interview and other commentary discussed gold and the dollar in general terms; no new specific claim of U.S. limits to check.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No new U.S. bank withdrawal limits; short outages at a few U.S. credit unions and a planned four-hour Coinbase upgrade halt on Dec 19 are not tracked; Australia's Metrics fund withdrawal limits until 2028 are a new item.",
-   "last_success": "2026-12-20"
+   "note": "No new U.S. bank withdrawal limits; Coinbase's planned Dec 19 four-hour upgrade halt ended as scheduled and is not tracked; Metrics' fund limits and Kenya's ABC Bank freeze continue as tracked.",
+   "last_success": "2026-12-21"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "Brazil's night-and-weekend limits on using received money (new item); Sri Lanka's replacement order still not confirmed as gazetted; the reported Fed suspension of Libya's central bank still has no official statement; Kenya's ABC Bank freeze continues.",
-   "last_success": "2026-12-20"
+   "note": "No new limits found; Sri Lanka's replacement order still not confirmed as published; Libya's dinar near 12 per dollar on unofficial markets after the reported Fed suspension; a claimed Dec 19 yen intervention by Japan was reported only by low-quality sites and is not a limit on moving money.",
+   "last_success": "2026-12-21"
   }
  ],
  "raise_level_triggers": [
