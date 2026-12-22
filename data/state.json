@@ -9020,12 +9020,12 @@
   "private-credit-withdrawal-caps-2026-q4": {
    "id": "private-credit-withdrawal-caps-2026-q4",
    "section": "banking_stress",
-   "headline": "Private credit funds keep capping investor withdrawals: Morgan Stanley's North Haven Private Income Fund joins Blackstone's BCRED and Cliffwater in paying out only 5% this quarter",
-   "date": "2026-12-11",
+   "headline": "Private credit funds keep capping investor withdrawals: Apollo Debt Solutions pays out 5% for a fourth straight quarter as requests ease to 13.3%",
+   "date": "2026-12-21",
    "org": "Private credit funds (Morgan Stanley's North Haven Private Income Fund, Blackstone Private Credit Fund, Cliffwater Corporate Lending Fund and others)",
-   "what_changed": "Update, Dec 11: Caproasia reported that Morgan Stanley's North Haven Private Income Fund, a non-traded business development company of about $6 billion that lends to middle-market companies, limited fourth-quarter withdrawals to 5% of net asset value after investors asked to withdraw 9.1%. It is the fund's third straight quarter at the 5% limit (11.6% was requested in June and 11.4% in September, per the same report). Earlier: Update, Dec 4: Bloomberg reported that the $74.5 billion Blackstone Private Credit Fund (BCRED) kept its 5% limit on withdrawals for the third quarter in a row. Investors asked to pull an estimated $3.7 billion, or 9% of the fund, slightly less than the 10% asked the quarter before, and the fund said it would pay out more than half of that. BCRED told shareholders that investors who sought money in each of the last three quarters will have received nearly 90% of it within about six months. Earlier: On Dec 3, 2026, Bloomberg reported that the Cliffwater Corporate Lending Fund (about $30 billion) would buy back 5% of its shares this quarter while investors asked to withdraw roughly 15%, its fourth straight quarter of caps; across private credit funds tracked by Bloomberg that had announced fourth-quarter results, withdrawal requests totaled almost 10% of about $133 billion in net assets.",
+   "what_changed": "Update, Dec 21: Apollo Debt Solutions BDC told shareholders that investors asked to withdraw about 13.3% of its shares in the fourth quarter, down from 14.7% in the third, and that it will buy back 5% (about $700 million), its fourth straight quarter at the cap; Apollo said most requests were carried over from earlier quarters and that 2026 sellers will have received about 84% of what they asked for. Oaktree Strategic Credit Fund met all requests (4.9% of shares, under its 5% cap). Earlier: Update, Dec 11: Caproasia reported that Morgan Stanley's North Haven Private Income Fund, a non-traded business development company of about $6 billion that lends to middle-market companies, limited fourth-quarter withdrawals to 5% of net asset value after investors asked to withdraw 9.1%. It is the fund's third straight quarter at the 5% limit (11.6% was requested in June and 11.4% in September, per the same report). Earlier: Update, Dec 4: Bloomberg reported that the $74.5 billion Blackstone Private Credit Fund (BCRED) kept its 5% limit on withdrawals for the third quarter in a row. Investors asked to pull an estimated $3.7 billion, or 9% of the fund, slightly less than the 10% asked the quarter before, and the fund said it would pay out more than half of that. BCRED told shareholders that investors who sought money in each of the last three quarters will have received nearly 90% of it within about six months. Earlier: On Dec 3, 2026, Bloomberg reported that the Cliffwater Corporate Lending Fund (about $30 billion) would buy back 5% of its shares this quarter while investors asked to withdraw roughly 15%, its fourth straight quarter of caps; across private credit funds tracked by Bloomberg that had announced fourth-quarter results, withdrawal requests totaled almost 10% of about $133 billion in net assets.",
    "summary": "These funds sell shares mainly to wealthy individuals and promise to buy back only a set share, often 5% a quarter, so caps are part of their own terms, not a government order. The Fed's November Financial Stability Report already noted that some private-credit funds were limiting withdrawals. The caps don't touch bank deposits or money market funds; ICI data released Dec 3 showed money market fund assets rose $96.74 billion to $8.08 trillion in the week to Dec 2.",
-   "plain": "A third big private loan fund, run by Morgan Stanley and sold mostly to wealthy investors, paid out only 5% when 9.1% was asked for. This follows the fund's own rules and does not affect bank accounts.",
+   "plain": "Apollo's big private loan fund, sold mostly to wealthy investors, again paid out only 5% when 13.3% was asked for, though fewer people asked than last time. This follows the fund's rules and does not affect bank accounts.",
    "control_type": "None",
    "affected": "Sector or group",
    "stage": "In effect",
@@ -9040,6 +9040,20 @@
     "date": null
    },
    "sources": [
+    {
+     "title": "Apollo Debt Solutions Fund Gets Withdrawal Requests for 13.3% of Shares, Down From 14.7%, and Again Pays Out Only 5%",
+     "url": "https://leprivatebanker.com/2026/12/21/apollo-debt-solutions-fund-gets-withdrawal-requests-for-13-3-of-shares-down-from-14-7-and-again-pays-out-only-5/",
+     "publisher": "The Private Banker",
+     "date": "2026-12-21",
+     "primary": false
+    },
+    {
+     "title": "Apollo Debt Solutions BDC Caps Q4 Redemptions Again as 13.3% of Shares Seek Exit, While Oaktree Meets Every Request",
+     "url": "https://alpha-maven.com/story/hedge-fund/apollo-debt-solutions-bdc-caps-q4-redemptions-again-as-133-of-shares-seek-exit-while-oaktree-meets-every-request",
+     "publisher": "AlphaMaven (HedgeCo.Net)",
+     "date": "2026-12-22",
+     "primary": false
+    },
     {
      "title": "Morgan Stanley Sets 5% of NAV Withdrawal Limit on $6 Billion Private Credit Fund (North Haven Private Income Fund) in 2026 Q4 after Receiving 9.1% Redemption Requests",
      "url": "https://www.caproasia.com/2026/12/11/morgan-stanley-sets-5-of-nav-net-asset-value-withdrawal-limit-on-6-billion-private-credit-fund-north-haven-private-income-fund-in-2026-q4-after-receiving-9-1-redemption-requests-fund-focused-on/",
@@ -9074,8 +9088,8 @@
     "source_url": ""
    },
    "first_seen": "2026-12-04",
-   "updated_on": "2026-12-12",
-   "last_change": "2026-12-11",
+   "updated_on": "2026-12-22",
+   "last_change": "2026-12-21",
    "status": "EXPANDED",
    "open": true,
    "status_history": [
@@ -9391,7 +9405,7 @@
    "headline": "Sri Lanka's Cabinet approves new rules to keep limits on residents' outward capital transfers when the current order expires Dec 19",
    "date": "2026-12-08",
    "org": "Government of Sri Lanka (Cabinet; Ministry of Finance) and Central Bank of Sri Lanka",
-   "what_changed": "Dec 20 check: no report or Gazette listing found showing the replacement Section 22 order was published by the Dec 19 expiry; the Department of Foreign Exchange's list still shows the June 18 order as the latest, so whether the limits were renewed on time, and at what levels, is not confirmed. 12 of 2017 to keep restrictions on certain capital transactions by residents, replacing temporary controls that expire on Dec 19, 2026. The step follows a Central Bank of Sri Lanka recommendation; the government cited foreign exchange market conditions and renewed economic and geopolitical uncertainty. The Cabinet spokesman said the paper did not state the new limits. Daily FT reported that the central bank recommends raising limits on certain capital transactions by residents, and another business outlet described the new order as raising outward capital limits; the exact caps have not been published.",
+   "what_changed": "Dec 22 check: the old order's Dec 19 expiry has passed and no published replacement order or new limits were found in news or Gazette searches. Dec 20 check: no report or Gazette listing found showing the replacement Section 22 order was published by the Dec 19 expiry; the Department of Foreign Exchange's list still shows the June 18 order as the latest, so whether the limits were renewed on time, and at what levels, is not confirmed. 12 of 2017 to keep restrictions on certain capital transactions by residents, replacing temporary controls that expire on Dec 19, 2026. The step follows a Central Bank of Sri Lanka recommendation; the government cited foreign exchange market conditions and renewed economic and geopolitical uncertainty. The Cabinet spokesman said the paper did not state the new limits. Daily FT reported that the central bank recommends raising limits on certain capital transactions by residents, and another business outlet described the new order as raising outward capital limits; the exact caps have not been published.",
    "summary": "Sri Lanka has limited or suspended some outward capital transfers by residents since its 2020 balance-of-payments crisis, renewing the order in six-month steps and easing it gradually since June 2023. Its IMF program expects the measures to be removed over time, but a planned easing in June 2026 was put off amid geopolitical tensions. The new order must be published in the Gazette to take effect. Export earnings rules (repatriation within 180 days) are unchanged. This is a renewal of a long-standing measure in another country, not a new step. A Dec 11 report again said the new order raises some limits, but the order had not appeared in the Gazette with exact figures as of this check.",
    "plain": "Sri Lanka planned new limits on how much money people living there can move abroad, but the new order due Dec 19 has not been made public yet. This is not a U.S. rule.",
    "control_type": "Prohibition",
@@ -9435,7 +9449,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "updated_on": "2026-12-20",
+   "updated_on": "2026-12-22",
    "last_change": "2026-12-08",
    "status": "NEW",
    "open": true,
@@ -10312,7 +10326,7 @@
    "headline": "Reuters: the Federal Reserve suspends dollar transactions with Libya's central bank amid a dispute over its new governor",
    "date": "2026-12-18",
    "org": "Federal Reserve Bank of New York (as reported); Central Bank of Libya",
-   "what_changed": "Reuters reported Dec 18, 2026, citing three Libyan officials and a U.S. official, that the Federal Reserve suspended the Central Bank of Libya's dollar transactions, so it can no longer withdraw or transfer funds from its Fed accounts, which hold about two-thirds of Libya's accessible foreign reserves. The step reportedly followed the process to appoint a new governor after the previous governor resigned. Other correspondent banks have reportedly tightened checks on the central bank's transfers.",
+   "what_changed": "Dec 21 update: an IMF staff team that met Libyan officials Dec 14-18 said Libya's spending path is unsustainable, that it lost about $6 billion in reserves from January to November, and that the gap between the official and parallel-market exchange rates widened to about 80% in December; inflation passed 21% in November. The statement did not mention the reported Fed suspension, which the Fed and Treasury still have not confirmed. Earlier: Reuters reported Dec 18, 2026, citing three Libyan officials and a U.S. official, that the Federal Reserve suspended the Central Bank of Libya's dollar transactions, so it can no longer withdraw or transfer funds from its Fed accounts, which hold about two-thirds of Libya's accessible foreign reserves. The step reportedly followed the process to appoint a new governor after the previous governor resigned. Other correspondent banks have reportedly tightened checks on the central bank's transfers.",
    "summary": "The freeze is hurting Libya's ability to supply dollars for imports; the dinar weakened to nearly 12 per dollar on the parallel market from 9 in October, per the report. Neither the Fed nor Treasury has publicly confirmed the step. It targets one foreign central bank's accounts, not individuals or U.S. residents.",
    "control_type": "Prohibition",
    "affected": "Named parties",
@@ -10330,6 +10344,13 @@
    },
    "sources": [
     {
+     "title": "IMF Staff Concludes Visit to Libya (Press Release No. 26/424)",
+     "url": "https://www.imf.org/en/news/articles/2026/12/21/pr26424-libya-imf-staff-concludes-visit",
+     "publisher": "IMF",
+     "date": "2026-12-21",
+     "primary": true
+    },
+    {
      "title": "US Restrictions Limit Libya's Access To Billions Of Dollars In Foreign Reserves (citing Reuters)",
      "url": "https://libyareview.com/70457/us-restrictions-limit-libyas-access-to-billions-of-dollars-in-foreign-reserves/",
      "publisher": "Libya Review",
@@ -10339,7 +10360,7 @@
    ],
    "plain": "News reports say the Federal Reserve stopped Libya's central bank from using its dollar accounts in the U.S. This touches one foreign bank, not Americans' money.",
    "first_seen": "2026-12-19",
-   "updated_on": "2026-12-19",
+   "updated_on": "2026-12-22",
    "status": "NEW",
    "open": true,
    "status_history": [
@@ -10585,6 +10606,139 @@
      "stage": "Proposal"
     }
    ]
+  },
+  "claim-howse-capital-controls-401k-2026-12": {
+   "id": "claim-howse-capital-controls-401k-2026-12",
+   "section": "claims_checked",
+   "headline": "Brannon Howse Live episodes warn of capital controls, '401(k) lockouts' and banks on 'DEFCON 1' alert amid AI cyberattack fears",
+   "date": "2026-12-21",
+   "org": "Brannon Howse Live (WorldviewTube)",
+   "who": "Brannon Howse, host of the online Christian commentary show Brannon Howse Live",
+   "what_changed": "Episodes posted Dec 18, Dec 20 and Dec 21, 2026 carry the titles '401(k) Lockouts, AI Cyberattacks & a Banking Crisis?', 'Sharia Law, Tucker Carlson & Banks on DEFCON 1 Alert' and 'AI Cyberattack Fears, Capital Controls & Digital Money'. Only the titles and audio were found; no transcript or written summary was available.",
+   "summary": "We could check the titles, not what was said. On the record: the only recent '401(k) lockout' we found is Principal Financial's 12-day 401(k) service outage, which the company fixed on Dec 15 and which was a technology failure, not a government order. We found no regulator alert, emergency order or proposal limiting withdrawals, retirement accounts or transfers, and no official statement putting banks on a special alert. U.S. law bars a Fed retail digital dollar through Dec 31, 2030.",
+   "control_type": "None",
+   "affected": "All Americans",
+   "stage": "Talk",
+   "tier": null,
+   "signal_numbers": [],
+   "direction": "Neutral",
+   "evidence": "Commentary only",
+   "momentum": "New",
+   "verdict": "Unsupported",
+   "official_acknowledgment": "None found",
+   "linked_bills_or_rules": "None cited in the titles",
+   "claim": "Capital controls, 401(k) lockouts and a banking crisis may be coming, with banks on 'DEFCON 1' alert amid fears of AI cyberattacks.",
+   "claimant": "Brannon Howse (Brannon Howse Live)",
+   "claim_rating": "Can't verify",
+   "why_it_matters": "The episodes tie real events, such as a 401(k) outage and warnings about AI-driven cyberattacks, to government limits on money, which can spread worry.",
+   "why_it_might_not": "Only episode titles were available, some phrased as questions; no official source supports a coming limit on withdrawals or retirement accounts.",
+   "us_link": "",
+   "next_milestone": {
+    "what": "Recheck if a transcript or a specific claim (a named rule, order or bank) appears",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "AI Cyberattack Fears, Capital Controls & Digital Money",
+     "url": "https://worldviewtube.com/tv/video/ai-cyberattack-fears-capital-controls-digital-money",
+     "publisher": "WorldviewTube",
+     "date": "2026-12-21",
+     "primary": true
+    },
+    {
+     "title": "AI Cyberattack Fears, Capital Controls & Digital Money (podcast)",
+     "url": "https://www.spreaker.com/episode/ai-cyberattack-fears-capital-controls-digital-money--77184280",
+     "publisher": "Spreaker",
+     "date": "2026-12-22",
+     "primary": false
+    }
+   ],
+   "plain": "A podcast host, Brannon Howse, warned of money limits and of people being locked out of 401(k) savings. Verdict: Can't tell yet. We found only episode titles, and no official step like that.",
+   "first_seen": "2026-12-22",
+   "updated_on": "2026-12-22",
+   "last_change": "2026-12-21",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-22",
+     "status": "NEW",
+     "stage": "Talk"
+    }
+   ]
+  },
+  "intl-syria-foreign-currency-ban-2026-12": {
+   "id": "intl-syria-foreign-currency-ban-2026-12",
+   "section": "international",
+   "headline": "Syria bans the Turkish lira and other foreign currencies in everyday trade in the northwest and moves to pull the lira out of circulation",
+   "date": "2026-12-21",
+   "org": "Government of Syria (Finance Ministry; Industry, Internal Trade and Consumer Protection Ministry) and Central Bank of Syria",
+   "what_changed": "Through a series of December circulars, Syria's government required businesses in Idlib, Azaz and rural Aleppo to price and settle all sales only in Syrian pounds. The Finance Ministry barred foreign currency for invoices, payments and contracts in central government bodies on Dec 13; the trade ministry ordered prices shown only in Syrian pounds on Dec 16; local offices gave shops three days to remove foreign-currency price tags, with closure and fines for violators. The Central Bank of Syria said it will gradually withdraw Turkish lira from the region and halt new inflows, working with Türkiye's central bank and postal service. Hurriyet Daily News reported the full package on Dec 21.",
+   "summary": "The Turkish lira became the main currency in northwest Syria from 2020 as the Syrian pound collapsed; its share of daily trade had already fallen to about 30% after new Syrian banknotes were introduced in January 2026, according to an economist quoted by Turkish media. The central bank governor said on Dec 18 the steps aim to build confidence in the pound and curb exchange-rate swings, and that they are not coercive. Al Jazeera reported that rules on transfers and payments abroad remain under central bank instructions. The measures force domestic trade into the national currency; no limit on holding foreign cash or on bank withdrawals was reported.",
+   "plain": "Syria now makes shops in its northwest use only Syrian money, not Turkish money, and plans to collect the Turkish bills. This is in Syria, not the U.S.",
+   "quote": {
+    "text": "",
+    "source_url": ""
+   },
+   "control_type": "Prohibition",
+   "affected": "Sector or group",
+   "stage": "In effect",
+   "tier": 3,
+   "signal_numbers": [
+    8,
+    15
+   ],
+   "direction": "Neutral",
+   "evidence": "Credible reporting",
+   "us_link": "None. The U.S. dollar is the only legal tender in the U.S. and no U.S. rule restricts using or holding foreign currency; this shows how a country rebuilding its currency can force trade back into it.",
+   "why_it_matters": "Requiring all trade in the national currency and withdrawing a foreign one is a form of mandatory currency use, a classic step when a government wants to rebuild a weak currency and keep foreign exchange at home.",
+   "why_it_might_not": "Syria is rebuilding after a long war with a currency that collapsed, conditions far from the U.S.; the rules mainly end a temporary arrangement in one region rather than freezing savings.",
+   "next_milestone": {
+    "what": "Central bank sets the timetable and final date for exchanging Turkish lira in the region (not yet announced)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "Syria moves to phase out Turkish lira in north",
+     "url": "https://www.hurriyetdailynews.com/syria-moves-to-phase-out-turkish-lira-in-north-230833",
+     "publisher": "Hurriyet Daily News",
+     "date": "2026-12-21",
+     "primary": false
+    },
+    {
+     "title": "Suriye, kuzeybatıda yıllardır kullanılan Türk lirasını tedavülden kaldırıyor",
+     "url": "https://www.patronlardunyasi.com/suriye-kuzeybatida-yillardir-kullanilan-turk-lirasini-tedavulden-kaldiriyor-merkez-bankasi-tcmb-ve-ptt-ile-geri-cekme-hazirliginda",
+     "publisher": "Patronlar Dünyası",
+     "date": "2026-12-20",
+     "primary": false
+    },
+    {
+     "title": "Syria plans to withdraw and replace the Turkish lira in northern markets (Arabic)",
+     "url": "https://alsouriya.tv/syria-plans-withdraw-replace-turkish-lira-northern-markets/",
+     "publisher": "Al-Souriya TV",
+     "date": "2026-12-19",
+     "primary": false
+    },
+    {
+     "title": "Syria bans use of foreign currency",
+     "url": "https://mriguide.com/syria-bans-use-of-foreign-currency/",
+     "publisher": "MRI Bankers' Guide to Foreign Currency",
+     "date": "2026-12-21",
+     "primary": false
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "updated_on": "2026-12-22",
+   "last_change": "2026-12-21",
+   "status": "NEW",
+   "open": true,
+   "status_history": [
+    {
+     "date": "2026-12-22",
+     "status": "NEW",
+     "stage": "In effect"
+    }
+   ]
   }
  },
  "levels": [
@@ -10779,30 +10933,43 @@
   {
    "date": "2026-12-21",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-22",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; nothing new or changed since the Dec 20 report, as official U.S. agencies, Congress, international bodies and the policy groups we follow published nothing new on money limits over the weekend.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, the reported Fed suspension of Libya's central bank names one foreign central bank, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Senate's Dec 20 vote blocking the defense bill leaves the current digital-dollar ban through Dec 31, 2030 in place; limits abroad (Brazil, Sri Lanka, Russia) apply only in those countries; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. No items are flagged since the Dec 20 report. Checked and found nothing new on limits: Monday's Federal Register (Dec 21) holds only an OFAC sanctions notice and Fed change-in-control notices from finance agencies, and the public inspection list for Dec 22 had not yet posted; Treasury, FinCEN, the Fed, FDIC, OCC, SEC, CFTC, CFPB and the White House posted nothing new since Dec 18; no new FDIC bank failure (seven in 2026). Also noted, without a change in movement: AP confirmed on Dec 21 that the defense bill failed 56-42 in the Senate, so the reported extension of the digital-dollar ban to June 12, 2031 stays stalled while the current ban stands; follow-up reports on Dec 19 said Libya's dinar has fallen to nearly 12 per dollar on unofficial markets after the reported Fed suspension, which the Fed still has not confirmed; Sri Lanka's replacement order on transfers abroad has been approved by its Cabinet but its publication has still not been confirmed; a claimed Dec 19 Japanese yen intervention appeared only on low-quality sites and was not confirmed, and buying a currency is not a limit on moving money; Glenn Beck's latest podcast episodes made no new claim about limits on money. Checked as of about 7:19 AM EST on Monday.",
-  "flags_lede": "What's new or changed since the previous report on Dec 20, 2026.",
-  "flags": [],
-  "sources_checked_through": "2026-12-21T07:19:15-05:00",
-  "refreshed_at": "2026-12-21T06:20:31-06:00",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since the Dec 21 report the only new items are abroad (Syria now requires trade in its northwest to use only Syrian pounds) and a podcast claim we could not verify.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, the reported Fed suspension of Libya's central bank names one foreign central bank, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Senate's Dec 20 vote blocking the defense bill leaves the current digital-dollar ban through Dec 31, 2030 in place; limits abroad (Brazil, Sri Lanka, Russia, Syria) apply only in those countries; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Two items are flagged: Syria's December rules banning foreign currency in everyday trade in its northwest (new, abroad), and Brannon Howse Live episodes warning of capital controls and '401(k) lockouts' (new claim, rated Can't tell yet). Checked and found nothing new on limits: Tuesday's Federal Register (Dec 22) holds a Fed proposal updating regulatory thresholds, routine CFPB threshold adjustments and an OFAC sanctions notice; on Dec 21 FinCEN finalized its whistleblower-award rule (rewards for tips; it adds no power over anyone's money) and Treasury and the IRS finalized rules on refundable tax credits; the Fed kept its largest-bank capital surcharge at 2026 levels, and Reuters reported regulators have shelved a planned overhaul of bank liquidity rules. No new FDIC bank failure (seven in 2026). Also noted without a change in movement: Apollo's flagship private credit fund capped fourth-quarter withdrawals at 5% again as requests eased to 13.3%; the IMF said Dec 21 that Libya's parallel-market currency premium widened to about 80%, while the reported Fed suspension remains unconfirmed; Sri Lanka's replacement order on transfers abroad still has not been published after the Dec 19 expiry; a report that Treasury issued final GENIUS Act stablecoin rules on Dec 21 appeared only on a low-quality site and is not on Treasury's own list. Checked as of about 7:22 AM EST on Tuesday.",
+  "flags_lede": "What's new or changed since the previous report on Dec 21, 2026.",
+  "flags": [
+   {
+    "id": "intl-syria-foreign-currency-ban-2026-12",
+    "movement": "NEW"
+   },
+   {
+    "id": "claim-howse-capital-controls-401k-2026-12",
+    "movement": "NEW"
+   }
+  ],
+  "sources_checked_through": "2026-12-22T07:22:16-05:00",
+  "refreshed_at": "2026-12-22T06:23:15-06:00",
   "plain": {
-   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Nothing new happened since yesterday's report.",
+   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. The only new rule today is in Syria.",
    "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money, and no new step toward one showed up today.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or rules that make people wait to use money they get.",
     "Rules that keep people from their own savings for old age, or make those savings buy government bonds."
    ],
-   "changes_lede": "Nothing new or changed since yesterday's report. The rules and ideas we already track are listed below."
+   "changes_lede": "Two new items: a money rule in Syria and a podcast claim we checked. Nothing changed in U.S. rules."
   },
   "layout": "v2-plain-first"
  },
@@ -11108,343 +11275,343 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Public inspection list is offline until Dec 21 at 8:45 AM EST, so Dec 22 filings were not yet visible; the Dec 21 issue holds only an OFAC sanctions notice and Fed change-in-control notices from finance agencies.",
-   "last_success": "2026-12-21"
+   "note": "Dec 22 issue (114 documents) holds a Fed proposal updating regulatory thresholds, CFPB threshold adjustments and an OFAC sanctions notice; nothing on limits. The Dec 23 public inspection list had not posted at check time.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Dec 21 issue (117 documents) has no Treasury, FinCEN or banking-agency rule on limits; the newest relevant item is still the Dec 18 paper-check rule. Dec 22 public inspection shows a Commerce Entity List rule (export controls, not money).",
-   "last_success": "2026-12-21"
+   "note": "No Treasury, FinCEN or banking-agency rule on limits in the Dec 22 issue; FinCEN's Dec 21 whistleblower-award final rule had not yet been published there.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
-   "note": "Page truncated before the Treasury entries; searches show no completed review for the pending GENIUS Act final rules (Treasury, NCUA, FinCEN/OFAC) or the AML program rules.",
-   "last_success": "2026-12-21"
+   "note": "Page truncated before the Treasury entries; searches show no completed review for the pending GENIUS Act final rules (Treasury, NCUA, FinCEN/OFAC). A Dec 21 web report of final Treasury stablecoin rules is not supported by Treasury's own releases.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "Landing page only; no new agenda edition since the fall agenda already tracked.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
-   "note": "Trending dockets show no new Treasury or banking-agency docket on limits.",
-   "last_success": "2026-12-21"
+   "note": "Home page shows no new Treasury or banking-agency docket on limits.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Newest release is still Dec 18 (FinCEN identity-fraud analysis); nothing new on limits.",
-   "last_success": "2026-12-21"
+   "note": "Dec 21 releases: FinCEN whistleblower-award final rule and a Treasury/IRS refundable tax credit rule; nothing on limits.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "No change; the final COINS Act rule is due by Mar 13, 2027.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Recent actions list is cached at Dec 16; the Dec 21 Federal Register carries an OFAC sanctions notice on named parties only.",
-   "last_success": "2026-12-21"
+   "note": "Newest listed action Dec 18 (sanctions designations and general licenses on named parties); Dec 22 Federal Register carries an OFAC sanctions notice.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Newest item is still the Dec 18 identity-fraud trend analysis; no new order or rule.",
-   "last_success": "2026-12-21"
+   "note": "Dec 21: final rule to pay whistleblower awards (10% to 30% of penalties, payouts from June 2027); it adds no power to block or delay transactions.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
-   "note": "FSOC page not refreshed in the index; Treasury's press list shows no FSOC release since Dec 10.",
-   "last_success": "2026-12-21"
+   "note": "FSOC page not refreshed in the index; no FSOC release since Dec 10.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "No new remarks on stablecoins, payments or capital flows found.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "No new press releases since Dec 17; nothing on deposit or withdrawal limits. The Fed has still not commented publicly on the reported Libya suspension.",
-   "last_success": "2026-12-21"
+   "note": "Dec 21: the Fed kept its extra capital requirement for the largest banks at 2026 levels through 2027; nothing on deposit or withdrawal limits. No public comment on the reported Libya suspension.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
    "note": "Newest is still Vice Chair for Supervision Bowman's Dec 18 roundtable remarks; nothing on limits.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "November 2026 report is the latest; no new report.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
-   "status": "Checked",
-   "note": "Latest release still Dec 17 (primary credit about $8.7 billion, no emergency facility use); next release around the Dec 24 closure.",
-   "last_success": "2026-12-21"
+   "status": "Partial",
+   "note": "Release pages cached; the latest confirmed release is still Dec 17 (primary credit about $8.7 billion, no emergency facility use). Next release expected around the Dec 24 closure.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
    "note": "Newest releases still Dec 10; nothing new.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Partial",
    "note": "List page cached; FDIC press releases show no failure since United Fidelity Bank on Nov 27 (seven in 2026).",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
    "note": "Newest is still FIL-82-2026 (Dec 18, disaster relief, routine).",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
    "note": "Home page shows Dec 17 enforcement actions and Dec 14 GENIUS Act licensing bulletins as the newest items; nothing on limits.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Newest releases still Dec 18 (order-routing rule rescission, market statistics); nothing on fund redemptions.",
-   "last_success": "2026-12-21"
+   "note": "Listing shows nothing after Dec 15 on fund redemptions or liquidity; nothing on limits.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "Newest release Dec 10 (mortgage servicing rule); nothing on payments or account access.",
-   "last_success": "2026-12-21"
+   "note": "Newest release Dec 10 (mortgage servicing rule); Dec 22 Federal Register has routine CFPB threshold adjustments.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
    "note": "Newest release still Dec 17 (routine no-action relief).",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
    "note": "Newest actions listed are Dec 15 proclamations; none touches finance.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "No new bills on transfers abroad or capital controls found; AP confirmed Dec 21 that the defense bill (with the reported digital-dollar ban extension) failed 56-42 in the Senate. The Senate passed three AI-chip export bills Dec 20 (exports, not money).",
-   "last_success": "2026-12-21"
+   "note": "No new bills on transfers abroad or capital controls found; Congress is out for the holidays. The SECURE 2.0 technical corrections bill (H.R. 11373), passed Dec 14-16, awaits signature and makes technical retirement fixes, not new limits.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
    "note": "No hearings or markups after Dec 2.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Partial",
    "note": "Home page cached; nothing scheduled on limits found by search; the Senate has ended its votes for the year.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Checked",
-   "note": "Home page shows Dec 18 reports, including one on retirement-plan disaster withdrawals (few participants used them); nothing on limits.",
-   "last_success": "2026-12-21"
+   "note": "Dec 21 reports cover submarines and Medicare; nothing on limits.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Partial",
    "note": "Site returned no text; search found no new related reports.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Partial",
-   "note": "No new state bills on cash, CBDCs or payment limits found.",
-   "last_success": "2026-12-21"
+   "note": "No new state bills on cash, CBDCs or payment limits found; an Arizona 2027 bill concerns a state bitcoin reserve, not limits.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Checked",
-   "note": "Dec 17-18 news: Honduras, Congo, Gambia, Jordan and Bolivia program reviews and Article IV missions; nothing new on capital flow measures.",
-   "last_success": "2026-12-21"
+   "note": "Dec 21 news: Libya staff visit (reserves falling, parallel-market premium about 80%), Senegal program and misreporting decision, Canada Article IV, Financial Access Survey; nothing new on capital flow measures.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Partial",
-   "note": "Home page cached; search found nothing new on limits since the Dec 18 bulletins.",
-   "last_success": "2026-12-21"
+   "note": "Home page cached; search found nothing new on limits.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
    "note": "Recent items on nonbank leverage, 2027 priorities and cross-border payments; nothing new on limits for individuals.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Partial",
-   "note": "Home page shows the October plenary lists and recent evaluations; nothing new on payment transparency.",
-   "last_success": "2026-12-21"
+   "note": "Home page shows no new publication on payment transparency.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Partial",
-   "note": "Digital euro page cached; ECB press page and news show no change to the holding-limit plan since the Dec 10 political deal.",
-   "last_success": "2026-12-21"
+   "note": "Digital euro page cached; no change to the holding-limit plan since the Dec 10 political deal (a Dec 21 roundup confirms it still needs formal approval).",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
-   "note": "Digital pound page cached; search found no decision announced yet.",
-   "last_success": "2026-12-21"
+   "note": "Digital pound page cached; a Dec 21 roundup notes the promised 2026 decision has not been delivered.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
    "note": "Dec 17 rate decision is the latest; nothing on limits.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Partial",
-   "note": "Home page cached; Dec 17 domestic stability buffer decision is the latest found; nothing related.",
-   "last_success": "2026-12-21"
+   "note": "Home page cached; nothing related found.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Checked",
    "note": "Tracker still shows its May 2026 update; no change found.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
    "note": "Papers page cached; no new papers on capital controls or bank runs found.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
    "note": "Recent posts cover other topics; nothing new on money limits.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Partial",
-   "note": "Center page cached; no new Hutchins work proposing limits found since the Dec 17 piece.",
-   "last_success": "2026-12-21"
+   "note": "Center page cached; no new Hutchins work proposing limits found.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
-   "note": "Recent pieces on trade and economic policy; nothing on capital controls.",
-   "last_success": "2026-12-21"
+   "note": "No new work on capital controls found.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
-   "note": "No new related work found.",
-   "last_success": "2026-12-21"
+   "note": "Home page cached; no new related work found.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
-   "note": "Home page features chip export controls and other topics; no related work found.",
-   "last_success": "2026-12-21"
+   "note": "Home page features chip export controls; no related work found.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
    "note": "Latest items cover capital rules, AI agents in bank accounts and stablecoin risks; nothing proposing limits.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
    "note": "Newest post still Dec 17 (Project CTRL); nothing new on money limits.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Checked",
-   "note": "Recent alerts cover OCC stablecoin licensing, a CFTC 24/7 trading roundtable and EU trade tools; no circulating drafts on money limits found.",
-   "last_success": "2026-12-21"
+   "note": "Recent alerts cover the EU's 22nd Russia sanctions package and other topics; no circulating drafts on money limits found.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "Channel page returned no text; podcast listings show the Dec 19 episode as the latest, and Monday's show had not aired at check time; no new claim about limits on money found.",
-   "last_success": "2026-12-21"
+   "note": "Channel page lists recent clips on other topics; the Dec 21 show (guest host) covered election news; no new claim about limits on money found.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "glennbeck.com",
    "url": null,
    "status": "Not checked",
-   "note": "Site can't be read directly; podcast listings were used instead.",
+   "note": "Site can't be read directly; podcast listings and the YouTube channel were used instead.",
    "last_success": "2026-12-15"
   },
   {
@@ -11452,28 +11619,28 @@
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
    "note": "No final regulations found; the 1% tax on cash-funded transfers continues.",
-   "last_success": "2026-12-21"
+   "last_success": "2026-12-22"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "Peter Schiff's Dec 17 interview and other commentary discussed gold and the dollar in general terms; no new specific claim of U.S. limits to check.",
-   "last_success": "2026-12-21"
+   "note": "Brannon Howse Live episodes (Dec 18-21) warned of capital controls and '401(k) lockouts'; added as a claim rated Can't tell yet.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No new U.S. bank withdrawal limits; Coinbase's planned Dec 19 four-hour upgrade halt ended as scheduled and is not tracked; Metrics' fund limits and Kenya's ABC Bank freeze continue as tracked.",
-   "last_success": "2026-12-21"
+   "note": "No new U.S. bank withdrawal limits; Apollo's private credit fund capped withdrawals at 5% again (tracked); offshore exchange CoinEx's planned shutdown closes withdrawals Dec 22, as announced in September.",
+   "last_success": "2026-12-22"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "No new limits found; Sri Lanka's replacement order still not confirmed as published; Libya's dinar near 12 per dollar on unofficial markets after the reported Fed suspension; a claimed Dec 19 yen intervention by Japan was reported only by low-quality sites and is not a limit on moving money.",
-   "last_success": "2026-12-21"
+   "note": "New: Syria's ban on foreign currency in northwest trade (added). Sri Lanka's replacement order still unpublished; IMF staff described Argentina's remaining currency controls being removed gradually; Kyrgyzstan extended a ban on certain transfer fees.",
+   "last_success": "2026-12-22"
   }
  ],
  "raise_level_triggers": [
