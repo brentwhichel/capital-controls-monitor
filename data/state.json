@@ -8111,12 +8111,12 @@
   "fincen-fin-2026-r002": {
    "id": "fincen-fin-2026-r002",
    "section": "official_us",
-   "headline": "FinCEN investigates a cyber intrusion and lets affected filers delay certain reports until Dec 30; bank regulators say they won't penalize late filings caused by the outage",
-   "date": "2026-11-25",
+   "headline": "FinCEN investigates a cyber intrusion and lets affected filers delay reports: bank reports until Dec 30, and beneficial ownership reports now until Jan 15",
+   "date": "2026-12-23",
    "org": "Financial Crimes Enforcement Network (FinCEN), U.S. Treasury; Federal Reserve, FDIC, OCC and NCUA",
-   "what_changed": "Update, Dec 15: the ABA Banking Journal updated its report to say FinCEN's bulk e-filing channel is back online; the Dec 30 deadline for delayed filings is unchanged. Update, Dec 8: FinCEN said it is targeting Dec 14 to bring its bulk e-filing channel (Secure Direct Transfer Mode) back online, the ABA Banking Journal reported; the Dec 30 deadline for delayed filings is unchanged. On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
+   "what_changed": "Update, Dec 23: FinCEN issued Order FIN-2026-R003, amending its earlier relief so that companies and individuals whose beneficial ownership reports or FinCEN ID updates fall due from Nov 18, 2026 through Jan 14, 2027 may file them by Jan 15, 2027; the Dec 30 deadline for banks' delayed Bank Secrecy Act reports is unchanged. Update, Dec 15: the ABA Banking Journal updated its report to say FinCEN's bulk e-filing channel is back online; the Dec 30 deadline for delayed filings is unchanged. Update, Dec 8: FinCEN said it is targeting Dec 14 to bring its bulk e-filing channel (Secure Direct Transfer Mode) back online, the ABA Banking Journal reported; the Dec 30 deadline for delayed filings is unchanged. On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
    "summary": "Neither the order nor the joint statement pauses anti-money-laundering duties: institutions must keep monitoring for suspicious transactions and can use FinCEN's hotline for urgent cases. FinCEN hasn't said when the intrusion began, who was behind it or whether any data was taken; forensic work continues, and FinCEN may modify or extend the order. News reports noted other recent intrusions at federal agencies, including an unclassified CIA and ODNI analysis system, but officials haven't linked them to FinCEN's incident. As of Nov 26, news reports said FinCEN's e-filing site still warned that some services may be unavailable, and FinCEN still hadn't said what was accessed.",
-   "plain": "Bank regulators said they won't punish banks for late reports caused by the hacking problem at FinCEN, a Treasury office that gets bank reports. No one's money is limited.",
+   "plain": "After a hacking problem, FinCEN (a Treasury office that gets bank reports) gave firms until Jan 15 to file some reports. This does not limit anyone's money.",
    "control_type": "Visibility",
    "affected": "Sector or group",
    "stage": "In effect",
@@ -8127,7 +8127,7 @@
    "why_it_matters": "FinCEN receives the reports banks file about customers' large cash transactions and suspicious activity, the government's main window into how Americans move money. A breach could expose sensitive financial details, and the outage shows this reporting system can be interrupted.",
    "why_it_might_not": "It doesn't let anyone block or delay transactions: banks keep processing payments, and the relief only delays some filings until Dec 30. FinCEN hasn't said that any data was taken, and a person familiar with the matter said there was no evidence so far that its main report databases were breached.",
    "next_milestone": {
-    "what": "Delayed filings come due Dec 30 unless FinCEN extends the order",
+    "what": "Delayed bank reports due Dec 30; delayed beneficial ownership reports and FinCEN ID updates due Jan 15, 2027 (FinCEN may extend)",
     "date": "2026-12-30"
    },
    "quote": {
@@ -8135,6 +8135,13 @@
     "source_url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident"
    },
    "sources": [
+    {
+     "title": "Order FIN-2026-R003: Temporary, limited exceptive relief for certain Beneficial Ownership Information Reports and FinCEN ID submissions",
+     "url": "https://www.fincen.gov/sites/default/files/100/BOI-ORDER-FIN-2026-R003.pdf",
+     "publisher": "FinCEN",
+     "date": "2026-12-23",
+     "primary": true
+    },
     {
      "title": "FinCEN plans to soon reopen BSA e-filing system following outage",
      "url": "https://bankingjournal.aba.com/2026/12/fincen-plans-to-soon-reopen-bsa-e-filing-system-following-outage/",
@@ -8221,9 +8228,9 @@
     }
    ],
    "first_seen": "2026-11-25",
-   "updated_on": "2026-12-15",
-   "last_change": "2026-11-25",
-   "status": "EXPANDED",
+   "updated_on": "2026-12-24",
+   "last_change": "2026-12-23",
+   "status": "EASED",
    "status_history": [
     {
      "date": "2026-11-25",
@@ -8233,6 +8240,11 @@
     {
      "date": "2026-11-26",
      "status": "EXPANDED",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-24",
+     "status": "EASED",
      "stage": "In effect"
     }
    ],
@@ -10826,13 +10838,13 @@
   "intl-turkey-paribu-withdrawal-halt-2026-12": {
    "id": "intl-turkey-paribu-withdrawal-halt-2026-12",
    "section": "banking_stress",
-   "headline": "Turkish crypto exchange Paribu halts withdrawals after funds are stolen from a hot wallet; deposits reopen Dec 23",
-   "date": "2026-12-22",
+   "headline": "Turkish crypto exchange Paribu restores withdrawals on Dec 23 after a $13.6 million hot-wallet theft",
+   "date": "2026-12-23",
    "org": "Paribu (Türkiye)",
    "who": "Paribu, one of Türkiye's largest crypto exchanges",
-   "what_changed": "On Dec 22, 2026, Paribu suspended lira and crypto deposits and withdrawals after detecting a security incident affecting its hot wallets (wallets kept online for daily payouts), while trading stayed open. The exchange confirmed customer funds were taken through unauthorized withdrawals and pledged to cover all losses. On Dec 23 it reopened deposits; reports differed on whether withdrawals had resumed.",
-   "summary": "Founder Yasin Oral said the cause had been identified and that most assets are held in offline cold wallets. One trade site put the theft at about $13.6 million; that figure was not confirmed by the larger outlets we read. This is a private firm's security pause after a theft, not a limit ordered by a government, and it does not involve U.S. bank accounts.",
-   "plain": "Paribu, a crypto exchange in Turkey, paused withdrawals on Dec 22 after thieves took funds from it. The company says it will cover the losses. No government ordered the pause.",
+   "what_changed": "Update, Dec 23: Paribu's CEO said hackers took about $13.6 million in 39 transactions over 12 minutes before its security system blocked further requests, and the exchange began restoring withdrawals; by late Dec 23 one tracker reported withdrawals reopened on all networks. Earlier: on Dec 22, 2026, Paribu suspended lira and crypto deposits and withdrawals after detecting a security incident affecting its hot wallets (wallets kept online for daily payouts), while trading stayed open, and pledged to cover all losses.",
+   "summary": "CEO Yasin Oral said about $9.9 million of the stolen assets had not moved and that the exchange is tracking the funds with blockchain analytics firms and public institutions and will publish a report. Paribu says the theft hit a small share of customer funds and it will cover losses in full. This was a private firm's security pause after a theft, not a limit ordered by a government, and it did not involve U.S. bank accounts.",
+   "plain": "Paribu, a crypto company in Turkey, let people take out money again on Dec 23 after thieves stole about $13.6 million. The company says it will cover the losses, and no government ordered the pause.",
    "control_type": "None",
    "affected": "Named parties",
    "stage": "In effect",
@@ -10842,12 +10854,19 @@
    "evidence": "Credible reporting",
    "verdict": "Confirmed",
    "why_it_matters": "Withdrawal pauses at platforms that hold people's money are worth logging; several unexplained limits at once would be a Tier 2 signal.",
-   "why_it_might_not": "It is one foreign exchange's response to a theft, deposits are already back, and no government role was reported.",
+   "why_it_might_not": "It was one foreign exchange's short response to a theft, withdrawals are back, and no government role was reported.",
    "next_milestone": {
-    "what": "Full restart of withdrawals and any loss report from Paribu (no date given)",
+    "what": "Paribu's promised incident report (no date given)",
     "date": null
    },
    "sources": [
+    {
+     "title": "Paribu Restores Withdrawals After $13.6M Crypto Theft",
+     "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+     "publisher": "Cointelegraph",
+     "date": "2026-12-23",
+     "primary": false
+    },
     {
      "title": "Paribu Confirms Customer Funds Stolen in Hot Wallet Breach",
      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
@@ -10868,14 +10887,19 @@
     "source_url": ""
    },
    "first_seen": "2026-12-23",
-   "updated_on": "2026-12-23",
-   "last_change": "2026-12-22",
-   "status": "NEW",
+   "updated_on": "2026-12-24",
+   "last_change": "2026-12-23",
+   "status": "EASED",
    "open": true,
    "status_history": [
     {
      "date": "2026-12-23",
      "status": "NEW",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-24",
+     "status": "EASED",
      "stage": "In effect"
     }
    ]
@@ -10946,6 +10970,179 @@
      "date": "2026-12-23",
      "status": "NEW",
      "stage": "Proposal"
+    }
+   ]
+  },
+  "intl-cambodia-nbc-transfer-cap-2026-12": {
+   "id": "intl-cambodia-nbc-transfer-cap-2026-12",
+   "quote": {
+    "text": "",
+    "source_url": ""
+   },
+   "first_seen": "2026-12-24",
+   "updated_on": "2026-12-24",
+   "status": "NEW",
+   "open": true,
+   "section": "international",
+   "headline": "Cambodia's central bank caps transfers between banks at about $500 each for two weeks from Dec 25, citing cyberattack risks",
+   "date": "2026-12-23",
+   "org": "National Bank of Cambodia",
+   "what_changed": "In an announcement dated Dec 23, 2026, the National Bank of Cambodia told all banks and financial institutions to limit transfers between institutions and cross-institution KHQR code payments to 2 million riels (about $500) per transaction for two weeks starting Dec 25, 2026. It also allowed institutions to suspend cross-institution transactions entirely if they judge it necessary for security.",
+   "summary": "The central bank called the step a precaution against rising cyberattacks on financial systems in the region and worldwide, and said it should not be read as a sign that Cambodian banks have been breached. Customers who need to send more can still do so in person at their bank's counter. Several institutions had already paused some digital services, added verification steps and cut transaction limits. The cap applies only in Cambodia and to transfers between different institutions; it is not a limit on cash withdrawals.",
+   "plain": "For two weeks, Cambodia's central bank will cap app transfers between banks at about $500 each to guard against hackers. People there can still send more in person at a bank.",
+   "control_type": "Prohibition",
+   "affected": "Sector or group",
+   "stage": "Adopted",
+   "tier": 2,
+   "signal_numbers": [
+    13
+   ],
+   "direction": "Toward controls",
+   "evidence": "Official document",
+   "us_link": "None direct. It shows a central bank using a temporary, government-ordered per-transfer cap as a cybersecurity tool, a type of measure the tracker watches for in the U.S.",
+   "why_it_matters": "It is a government-ordered cap on everyday digital transfers for a whole country's banking system, justified by cyber risk rather than a currency or bank crisis.",
+   "why_it_might_not": "It lasts two weeks, applies only in Cambodia, leaves in-person transfers open, and targets hacking risk rather than money leaving the country.",
+   "next_milestone": {
+    "what": "Two-week cap ends unless the central bank extends it (about Jan 8, 2027; computed from the Dec 25 start)",
+    "date": "2027-01-08"
+   },
+   "sources": [
+    {
+     "title": "National Bank of Cambodia Imposes Two-Week Emergency Limits on Digital Transfers",
+     "url": "https://www.akp.gov.kh/post/detail/390445",
+     "publisher": "Agence Kampuchea Presse (Cambodia's state news agency)",
+     "date": "2026-12-24",
+     "primary": true
+    },
+    {
+     "title": "Cambodia to temporarily cap cross-bank mobile transfers at 500 USD amid cyber threats",
+     "url": "https://english.news.cn/asiapacific/20261224/28a89e08709746f094332033b248d03a/c.html",
+     "publisher": "Xinhua",
+     "date": "2026-12-24",
+     "primary": false
+    }
+   ],
+   "last_change": "2026-12-23",
+   "status_history": [
+    {
+     "date": "2026-12-24",
+     "status": "NEW",
+     "stage": "Adopted"
+    }
+   ]
+  },
+  "intl-iraq-treasury-fx-easing-2026-12": {
+   "id": "intl-iraq-treasury-fx-easing-2026-12",
+   "quote": {
+    "text": "",
+    "source_url": ""
+   },
+   "first_seen": "2026-12-24",
+   "updated_on": "2026-12-24",
+   "status": "NEW",
+   "open": true,
+   "section": "international",
+   "headline": "U.S. Treasury letter lifts non-dollar currency limits on three Iraqi banks and backs a higher $10,000 monthly card limit for Iraqis",
+   "date": "2026-12-23",
+   "org": "Central Bank of Iraq; U.S. Department of the Treasury",
+   "what_changed": "The Central Bank of Iraq said that a U.S. Treasury letter dated Dec 23, 2026 lifted restrictions on dealing in foreign currencies other than the U.S. dollar for three Iraqi banks (Investment Bank of Iraq, Mosul Bank and Arab Islamic Bank), letting them set up correspondent banking relationships under the central bank's supervision. It said Treasury also supported raising the monthly limit on Iraqi citizens' debit and credit cards to $10,000, subject to customer checks and risk controls.",
+   "summary": "The change comes from ongoing talks between Iraq's central bank and Treasury over limits imposed on some Iraqi banks to stop dollars reaching sanctioned parties. The account comes from the Central Bank of Iraq's statement as reported by Iraqi media; Treasury had not published the letter. It loosens limits on named Iraqi banks and on Iraqi cardholders and does not affect Americans' accounts.",
+   "plain": "The U.S. Treasury eased some money limits on three banks in Iraq and supported letting Iraqis spend up to $10,000 a month on cards. It does not change anything for Americans.",
+   "control_type": "Permission",
+   "affected": "Named parties",
+   "stage": "Adopted",
+   "tier": null,
+   "signal_numbers": [],
+   "direction": "Away from controls",
+   "evidence": "Credible reporting",
+   "us_link": "U.S. Treasury sets the conditions under which these Iraqi banks may reach the dollar and other currencies; the easing shows Treasury using its leverage over foreign banks in both directions.",
+   "why_it_matters": "It shows how Treasury's anti-sanctions-evasion limits on foreign banks can be eased as well as tightened, and it raises card spending limits for ordinary Iraqis.",
+   "why_it_might_not": "It concerns named foreign banks and Iraqi cardholders; the details come from Iraq's central bank, not a published Treasury document.",
+   "next_milestone": {
+    "what": "Iraq's central bank sets the new card limit rules; further talks with Treasury (no date given)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "Central Bank of Iraq: Talks With US Treasury Advance on Foreign Transactions and Card Limits",
+     "url": "https://www.channel8.com/english/news/90c12a1d-914c-40d5-891f-e9fa92786066",
+     "publisher": "Channel8",
+     "date": "2026-12-24",
+     "primary": false
+    }
+   ],
+   "last_change": "2026-12-23",
+   "status_history": [
+    {
+     "date": "2026-12-24",
+     "status": "NEW",
+     "stage": "Adopted"
+    }
+   ]
+  },
+  "intl-jamaica-stablecoin-cbdc-offramp-2026-12": {
+   "id": "intl-jamaica-stablecoin-cbdc-offramp-2026-12",
+   "quote": {
+    "text": "",
+    "source_url": ""
+   },
+   "first_seen": "2026-12-24",
+   "updated_on": "2026-12-24",
+   "status": "NEW",
+   "open": true,
+   "section": "international",
+   "headline": "Jamaica's central bank says a planned law would make people convert dollar stablecoins into its JAM-DEX digital currency to use or withdraw them",
+   "date": "2026-12-21",
+   "org": "Bank of Jamaica (Governor Brian Langrin)",
+   "what_changed": "On Dec 1, 2026, Bank of Jamaica Governor Brian Langrin told Reuters that Jamaica is writing a law that would require holders of dollar-linked stablecoins to convert them into JAM-DEX, the country's central bank digital currency, if they want to use or withdraw the money. On Dec 21, the Cato Institute's Nicholas Anthony criticized the plan in a blog post titled 'Jamaica Turns to Force with CBDC'. It is new to this tracker.",
+   "summary": "Langrin said stablecoins threaten monetary policy and currency convertibility and that Jamaica does not want a parallel system where people hold them in self-hosted wallets or on foreign platforms. He also said Jamaica has no problem with people owning foreign deposits. Parliament passed a Virtual Assets Service Providers Act in October 2026; no bill text or timetable for the conversion rule has been published. JAM-DEX launched in 2022 and has seen little voluntary use, according to Cato's earlier research.",
+   "plain": "Jamaica plans a law that would make people trade digital dollars, called stablecoins, for Jamaica's own digital cash before they can spend or take them out. It is only a plan, and only in Jamaica.",
+   "control_type": "Prohibition",
+   "affected": "Sector or group",
+   "stage": "Talk",
+   "tier": 1,
+   "signal_numbers": [
+    6,
+    8
+   ],
+   "direction": "Toward controls",
+   "evidence": "Credible reporting",
+   "us_link": "It is a live example of a government using a CBDC as a required exit for dollar stablecoins, the kind of forced conversion Tier 3 watches for; U.S. law bars a Fed retail digital dollar through Dec 31, 2030.",
+   "why_it_matters": "A required conversion into a central bank digital currency would combine two things the tracker watches: currency conversion limits and government digital money that can be monitored.",
+   "why_it_might_not": "It is a stated plan in one small country, with no published bill, and it targets stablecoins rather than bank deposits; Jamaica says people may still hold foreign deposits.",
+   "next_milestone": {
+    "what": "Publication of the bill text or its tabling in Jamaica's Parliament (no date given)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "Jamaica is preparing new stablecoin 'off-ramp' law",
+     "url": "https://www.reuters.com/business/finance/jamaica-is-preparing-new-stablecoin-off-ramp-law-2026-12-01/",
+     "publisher": "Reuters",
+     "date": "2026-12-01",
+     "primary": true
+    },
+    {
+     "title": "Jamaica Turns to Force with CBDC (blog listing)",
+     "url": "https://www.cato.org/blog",
+     "publisher": "Cato Institute",
+     "date": "2026-12-21",
+     "primary": false
+    },
+    {
+     "title": "CBDC Lessons from the Caribbean (briefing paper)",
+     "url": "https://www.cato.org/briefing-paper/cbdc-lessons-caribbean",
+     "publisher": "Cato Institute",
+     "date": "2025-07-24",
+     "primary": false
+    }
+   ],
+   "last_change": "2026-12-21",
+   "status_history": [
+    {
+     "date": "2026-12-24",
+     "status": "NEW",
+     "stage": "Talk"
     }
    ]
   }
@@ -11150,57 +11347,69 @@
   {
    "date": "2026-12-23",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-24",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since the Dec 22 report the new items are a New Jersey bill banning crypto ATMs that awaits the governor, a private tokenized-deposit network opening to all U.S. banks, and a theft-driven withdrawal pause at a Turkish crypto exchange.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, the reported Fed suspension of Libya's central bank names one foreign central bank, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. New Jersey's crypto ATM ban, passed by the Legislature on Dec 17 and awaiting the governor, covers one kind of machine and not bank accounts or cash, so under the triggers it does not raise the level. Nothing raises it: no tracked bill on transfers abroad has had a hearing, markup or vote; the Senate's Dec 20 vote blocking the defense bill leaves the current digital-dollar ban through Dec 31, 2030 in place; limits abroad (Brazil, Sri Lanka, Russia, Syria) apply only in those countries; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Three items are flagged: New Jersey's Legislature passed a statewide ban on crypto ATMs (final vote Dec 17; new to this tracker; it awaits the governor and would not limit bank accounts or cash); Hazel Network, a tokenized-deposit network built by two banks, opened to any U.S. bank on Dec 21 (new); and Turkish crypto exchange Paribu paused withdrawals on Dec 22 after a hot-wallet theft (new; no government role). Checked and found nothing new on limits: Wednesday's Federal Register (Dec 23) carries FinCEN's whistleblower-award rule (rewards for tips, no new power over anyone's money), an SEC trading-rule overhaul and a Labor Department proposed exemption for retirement-plan banking services; on Dec 22 the OCC said it may ease the 12-month expense backstop it requires of stablecoin issuers (Bulletin 2026-67), which does not touch freeze powers; no new Treasury, FinCEN, Fed, FDIC, SEC, CFPB or White House action on limits; no new FDIC bank failure (seven in 2026). Also noted without a change in movement: the IMF now lists a new governor for Libya's central bank while the reported Fed suspension remains unconfirmed; Thailand's securities regulator and central bank face a parliamentary hearing on Dec 24 over their draft stablecoin transfer caps; Bangladesh's central bank sent inspectors to 12 banks after cyber intrusions disrupted online banking; and the Brannon Howse and Glenn Beck shows (guest host) aired no new specific claim about limits. Checked as of about 7:21 AM EST on Wednesday.",
-  "flags_lede": "What's new or changed since the previous report on Dec 22, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since the Dec 23 report the new items are Cambodia's two-week cap on transfers between banks over cyber risks, a Treasury letter easing limits on three Iraqi banks, and Jamaica's planned rule forcing stablecoins into its digital currency, while Paribu reopened withdrawals and FinCEN extended some filing deadlines.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: Cambodia's transfer cap, Jamaica's planned stablecoin conversion and other limits abroad apply only in those countries; New Jersey's crypto ATM ban, still awaiting the governor, covers one kind of machine; no tracked bill on transfers abroad has had a hearing, markup or vote; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Five items are flagged: Cambodia's central bank capped transfers between banks at 2 million riels (about $500) each for two weeks from Dec 25, citing cyberattack risks (new); Iraq's central bank said a Dec 23 U.S. Treasury letter lifted non-dollar currency limits on three Iraqi banks and backed a $10,000 monthly card limit (new; eases limits); Jamaica's central bank plans a law making people convert dollar stablecoins into its JAM-DEX digital currency to use or withdraw them (new to this tracker; announced Dec 1, criticized by Cato on Dec 21); Turkish exchange Paribu restored withdrawals on Dec 23 after a $13.6 million theft (eased); and FinCEN's Order FIN-2026-R003 gave beneficial ownership filers until Jan 15 after its systems disruption (eased). Checked and found nothing new on limits: no new Treasury, OFAC, Fed, FDIC, OCC, SEC, CFPB or CFTC action; the White House's Dec 23 orders cover SNAP program integrity and coal imports; no new FDIC bank failure (seven in 2026); the Federal Register public inspection list is offline until Dec 28 for the Dec 24-25 federal closure; a web claim that Treasury issued final stablecoin rules on Dec 21 is not supported by Treasury's own pages. Glenn Beck's guest-hosted shows aired no new claim about limits. Checked as of about 7:21 AM EST on Thursday, Dec 24.",
+  "flags_lede": "What's new or changed since the previous report on Dec 23, 2026.",
   "flags": [
    {
-    "id": "nj-s2141-a3244-crypto-atm-ban",
+    "id": "intl-cambodia-nbc-transfer-cap-2026-12",
     "movement": "NEW"
    },
    {
-    "id": "hazel-network-tokenized-deposits-2026-12",
+    "id": "intl-jamaica-stablecoin-cbdc-offramp-2026-12",
+    "movement": "NEW"
+   },
+   {
+    "id": "intl-iraq-treasury-fx-easing-2026-12",
     "movement": "NEW"
    },
    {
     "id": "intl-turkey-paribu-withdrawal-halt-2026-12",
-    "movement": "NEW"
+    "movement": "EASED"
+   },
+   {
+    "id": "fincen-fin-2026-r002",
+    "movement": "EASED"
    }
   ],
-  "sources_checked_through": "2026-12-23T07:21:45-05:00",
-  "refreshed_at": "2026-12-23T06:23:08-06:00",
+  "sources_checked_through": "2026-12-24T07:21:38-05:00",
+  "refreshed_at": "2026-12-24T06:22:47-06:00",
   "plain": {
-   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. A New Jersey bill would ban crypto ATMs, but not touch bank accounts or cash.",
+   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. The new limits we found today are in other countries.",
    "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money, and nothing new today points toward one.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
-    "Limits on how much cash people can take out of the bank, or rules that make people wait to use money they get.",
+    "Limits on how much cash people can take out of the bank, or caps on sending money between banks.",
     "Rules that keep people from their own savings for old age, or make those savings buy government bonds."
    ],
-   "changes_lede": "There are three new items. New Jersey may ban crypto ATMs. A new bank network moves money as digital tokens. A crypto firm in Turkey paused withdrawals."
+   "changes_lede": "There are five changes. Cambodia will cap bank-to-bank transfers for two weeks. Jamaica plans to make people swap stablecoins for its own digital money. Some limits eased in Iraq, Turkey and at a U.S. agency."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
   {
-   "date": "2026-12-23",
-   "what": "Canada Stablecoin Regulations consultation closes",
-   "item_id": "intl-canada-stablecoin-regulations",
-   "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-24/html/reg1-eng.html"
-  },
-  {
    "date": "2026-12-24",
    "what": "Thai parliamentary hearing summoning the SEC and Bank of Thailand over draft rules capping foreign-currency stablecoin transfers (as reported)",
    "url": "https://thailandedition.com/i/sec-bot-stablecoin-restrictions-face-dec-24-00a16b215adcd0c73b1e5274"
+  },
+  {
+   "date": "2026-12-25",
+   "what": "Cambodia's two-week cap of 2 million riels (about $500) per transfer between banks takes effect",
+   "item_id": "intl-cambodia-nbc-transfer-cap-2026-12",
+   "url": "https://www.akp.gov.kh/post/detail/390445"
   },
   {
    "date": "2026-12-30",
@@ -11267,6 +11476,12 @@
    "url": "https://www.goodman-macro.com/en/articles/20261218-crypto-policy/"
   },
   {
+   "date": "2027-01-08",
+   "what": "Cambodia's temporary cap on transfers between banks ends unless extended (computed: two weeks from Dec 25)",
+   "item_id": "intl-cambodia-nbc-transfer-cap-2026-12",
+   "url": "https://english.news.cn/asiapacific/20261224/28a89e08709746f094332033b248d03a/c.html"
+  },
+  {
    "date": "2027-01-09",
    "what": "FinCEN's order barring U.S. transfers to or from MEXC Global takes effect (delayed from Dec 10)",
    "item_id": "fincen-9714-mexc-global",
@@ -11283,6 +11498,12 @@
    "what": "China's eased foreign-exchange rules for companies' cross-border investment and borrowing take effect (SAFE notice of Dec 14)",
    "item_id": "intl-china-safe-crossborder-facilitation-2026-12",
    "url": "https://news.bjd.com.cn/2026/12/15/12067897.shtml"
+  },
+  {
+   "date": "2027-01-15",
+   "what": "Deadline for beneficial ownership reports and FinCEN ID updates delayed by FinCEN's systems disruption (Order FIN-2026-R003)",
+   "item_id": "fincen-fin-2026-r002",
+   "url": "https://www.fincen.gov/sites/default/files/100/BOI-ORDER-FIN-2026-R003.pdf"
   },
   {
    "date": "2027-01-18",
@@ -11492,337 +11713,337 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Dec 22 filings for Dec 23 publication (140 documents): FinCEN's whistleblower-award final rule, an SEC Regulation NMS overhaul and a Labor Department proposed exemption for retirement-plan banking and brokerage services; nothing on limits. The Dec 23 list posts at 8:45 AM.",
-   "last_success": "2026-12-23"
+   "note": "Dec 23 filings (for Dec 28 publication) include routine notices such as a federal appraisal-registry fee collection; nothing from Treasury, FinCEN or the banking agencies on limits. The public inspection list is offline until Dec 28 because of the Dec 24-25 federal closure.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Dec 22 issue: an OFAC notice updating one sanctioned person's details and routine CFPB threshold adjustments; no Treasury, FinCEN or banking-agency rule on limits.",
-   "last_success": "2026-12-23"
+   "note": "Dec 23 issue (142 documents) carried FinCEN's whistleblower-award rule and an SEC trading-rule change already noted; no new Treasury or banking-agency rule on limits. No Federal Register issue on Dec 24 or 25.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
-   "note": "Page truncated before the Treasury entries; searches show no completed review for the pending GENIUS Act final rules (Treasury, NCUA, FinCEN/OFAC).",
-   "last_success": "2026-12-23"
+   "note": "List dated Dec 23 reached but truncated; searches show no completed review of the pending GENIUS Act final rules (Treasury, NCUA, FinCEN/OFAC).",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
-   "note": "Landing page only; no new agenda edition since the fall agenda already tracked.",
-   "last_success": "2026-12-23"
+   "note": "Landing page only; no new agenda edition.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
    "note": "Home page shows no new Treasury or banking-agency docket on limits.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Newest releases still Dec 21 (FinCEN whistleblower awards; refundable tax credit rules); nothing on limits.",
-   "last_success": "2026-12-23"
+   "note": "Listing still shows Dec 10 as newest; a Dec 21 article claiming Treasury 'issued final stablecoin rules' came from low-quality sites and is not supported by Treasury's own pages, so it was not added.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "No change; the final COINS Act rule is due by Mar 13, 2027.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Newest listed action still Dec 18 (designations and general licenses on named parties); nothing new.",
-   "last_success": "2026-12-23"
+   "note": "Newest listed action still Dec 18; nothing new.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Newest item still the Dec 21 whistleblower-award final rule; nothing new on limits.",
-   "last_success": "2026-12-23"
+   "note": "Dec 23: Order FIN-2026-R003 gives beneficial ownership filers until Jan 15, 2027 after the systems disruption (updated the FinCEN outage item). Nothing on limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "FSOC page not refreshed in the index; no FSOC release since Dec 10.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "No new remarks on stablecoins, payments or capital flows found.",
-   "last_success": "2026-12-23"
+   "note": "No new remarks on stablecoins, payments or capital flows. Iraq's central bank reported a Dec 23 Treasury letter easing limits on three Iraqi banks (added).",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Newest listed release Dec 21 (large-bank capital surcharge held at 2026 levels); Dec 22 postings are research papers only; nothing on limits.",
-   "last_success": "2026-12-23"
+   "note": "Listing reached; nothing new on limits since the items already logged.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
    "note": "Newest is still Vice Chair for Supervision Bowman's Dec 18 remarks; nothing on limits.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
-   "note": "November 2026 report is the latest; no new report.",
-   "last_success": "2026-12-23"
+   "note": "November 2026 report is the latest.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
    "status": "Partial",
-   "note": "Release page reached; the latest confirmed release is still Dec 17 (primary credit about $8.7 billion, no emergency facility use). This week's release is expected around the Dec 24 closure.",
-   "last_success": "2026-12-23"
+   "note": "Release page lists Dec 17 as the latest; this week's Thursday release falls on the Dec 24 federal closure and may shift to the next business day.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
    "note": "Newest releases still Dec 10; nothing new.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
    "note": "No failure since United Fidelity Bank on Nov 27 (seven in 2026).",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
-   "note": "Newest is still FIL-82-2026 (Dec 18, disaster relief, routine).",
-   "last_success": "2026-12-23"
+   "note": "Newest is still FIL-82-2026 (Dec 18, disaster relief).",
+   "last_success": "2026-12-24"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
-   "note": "Dec 22: Bulletin 2026-67 says the OCC may revise the 12-month operational backstop it requires of stablecoin issuers (noted in the GENIUS Act item); also a routine HMDA bulletin. Nothing on limits.",
-   "last_success": "2026-12-23"
+   "note": "Newsroom shows Bulletin 2026-67 (stablecoin backstop, Dec 22) and a HMDA bulletin as newest; nothing on limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Listing shows nothing after Dec 15 on fund redemptions or liquidity; a Regulation NMS rule goes to the Federal Register Dec 23 (trading rules, not limits).",
-   "last_success": "2026-12-23"
+   "note": "Newest is a Dec 21 fraud case; nothing on fund redemptions or liquidity.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "Newest release Dec 10; the Senate confirmed a new CFPB director on Dec 20; routine threshold rules Dec 22.",
-   "last_success": "2026-12-23"
+   "note": "Newest release still Dec 10; court filing in staffing litigation Dec 23 (not limits).",
+   "last_success": "2026-12-24"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "Dec 22: 2026 accomplishments, an enforcement penalty and a lawsuit against California over event contracts; nothing on limits.",
-   "last_success": "2026-12-23"
+   "note": "Newest items Dec 22, already logged; nothing on limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Newest actions listed are Dec 15 proclamations; none touches finance.",
-   "last_success": "2026-12-23"
+   "note": "Dec 23: an executive order on SNAP program integrity (about states' liability for benefit fraud, as reported) and a proclamation on coal imports; Dec 24 closure order already known. Nothing limiting how people use or move money found.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
    "note": "No new bills on transfers abroad or capital controls; Congress is out until the 119th Congress ends Jan 3.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
-   "note": "No hearings or markups after Dec 2; a Dec 22 letter with the Intelligence Committee urged post-quantum cryptography, not limits.",
-   "last_success": "2026-12-23"
+   "note": "No hearings or markups after Dec 2.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Partial",
-   "note": "Newest majority releases cover export controls (Dec 21); nothing on limits.",
-   "last_success": "2026-12-23"
+   "note": "Newest releases Dec 17-18 (export controls; a letter on West Bank banking ties); nothing on limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Checked",
-   "note": "Dec 22 reports cover animal diseases, grants, drug safety and tribal housing; nothing on limits.",
-   "last_success": "2026-12-23"
+   "note": "Newest reports Dec 22 on unrelated topics; nothing on limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Partial",
    "note": "Site returned no text; search found no new related reports.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Checked",
-   "note": "New Jersey's crypto ATM ban (S2141/A3244) passed the Legislature Dec 17 and awaits the governor (added); Texas prefiled bills unchanged.",
-   "last_success": "2026-12-23"
+   "note": "No action found yet by New Jersey's governor on the crypto ATM ban; Texas prefiled bills unchanged.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Checked",
-   "note": "Dec 22 news: Ukraine and Comoros reviews, Senegal briefing, Chad staff agreement; IMF lists a new Libya governor. Nothing new on capital flow measures.",
-   "last_success": "2026-12-23"
+   "note": "Dec 21-23 news: Egypt, Senegal, Comoros and Ukraine items and a staff visit to Libya; nothing new on capital flow measures.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Partial",
-   "note": "Home page cached (Dec 18 leadership statement, Dec 7 Quarterly Review); a CPMI survey shows central banks shifting to tokenised wholesale money; nothing on limits.",
-   "last_success": "2026-12-23"
+   "note": "Home page cached (Dec 18 leadership statement); nothing on limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
-   "note": "Recent items on nonbank leverage, G-SIB list and 2027 priorities; nothing new on limits for individuals.",
-   "last_success": "2026-12-23"
+   "note": "Recent items on nonbank leverage and regulatory modernisation; nothing on limits for individuals.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Partial",
    "note": "Home page shows no new publication on payment transparency.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Partial",
-   "note": "No change to the holding-limit plan since the Dec 10 political deal; ECB rate rise took effect Dec 23 (not a limit).",
-   "last_success": "2026-12-23"
+   "note": "No change to the holding-limit plan since the Dec 10 political deal.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
-   "note": "Digital pound page cached; the promised 2026 decision still has not been announced.",
-   "last_success": "2026-12-23"
+   "note": "Page cached; the promised 2026 decision still has not been announced.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "Home page shows nothing new on limits; Canada's stablecoin regulations consultation closes Dec 23.",
-   "last_success": "2026-12-23"
+   "note": "Dec 23: summary of the Dec 9 rate deliberations; nothing on limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Partial",
    "note": "Home page cached; nothing related found.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Checked",
-   "note": "Tracker shows no new update; no change found.",
-   "last_success": "2026-12-23"
+   "note": "No new update found.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
-   "note": "Papers page cached; no new papers on capital controls or bank runs found.",
-   "last_success": "2026-12-23"
+   "note": "This week's papers include none on capital controls or bank runs.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Dec 21 posts on the failed defense bill and other topics; nothing new on money limits.",
-   "last_success": "2026-12-23"
+   "note": "Dec 21 post 'Jamaica Turns to Force with CBDC' led to the Jamaica stablecoin conversion plan (added).",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
-   "status": "Partial",
-   "note": "Center page cached; no new Hutchins work proposing limits found.",
-   "last_success": "2026-12-23"
+   "status": "Checked",
+   "note": "Dec 22-23: fiscal impact measure and a piece on financing the U.S. current account deficit; nothing proposing limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
-   "note": "No new work on capital controls found.",
-   "last_success": "2026-12-23"
+   "note": "Dec 22 post by Blanchard and Hagan on a possible French debt crisis and eurozone options; the parts read do not propose capital controls. Nothing else related.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
-   "note": "Home page cached; no new related work found.",
-   "last_success": "2026-12-23"
+   "note": "Home page returned little text; no related work found.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "No related work found.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Latest items cover capital rules and AI agents in bank accounts; nothing proposing limits.",
-   "last_success": "2026-12-23"
+   "note": "Nothing proposing limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
-   "note": "Newest post still Dec 17 (Project CTRL); nothing new on money limits.",
-   "last_success": "2026-12-23"
+   "note": "Nothing new on money limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Checked",
-   "note": "Recent alerts cover FinCEN's whistleblower rule, marijuana banking guidance and bank regulatory roundups; no circulating drafts on money limits.",
-   "last_success": "2026-12-23"
+   "note": "Recent alerts cover the new CFPB director, debanking report and other topics; no circulating drafts on money limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "Channel page cached; podcast listings show Dec 21-22 shows with a guest host on politics and elections; no new claim about limits.",
-   "last_success": "2026-12-23"
+   "note": "Channel page cached; Dec 22-23 radio shows had guest host Chris Salcedo (Dec 23: tribute to Clint Eastwood); no new claim about limits.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "glennbeck.com",
@@ -11836,28 +12057,28 @@
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
    "note": "No final regulations found; the 1% tax on cash-funded transfers continues.",
-   "last_success": "2026-12-23"
+   "last_success": "2026-12-24"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "Brannon Howse Live's Dec 22 episode covered AI cyberattacks and world government; no new specific claim about U.S. limits beyond the claim already tracked.",
-   "last_success": "2026-12-23"
+   "note": "No new specific claim about U.S. limits found; Tether's year-end review (cumulative freezes over $7.2 billion) is noted as context for the stablecoin freeze items.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No new U.S. bank withdrawal limits; Turkish exchange Paribu paused withdrawals after a theft (added); CoinEx's planned shutdown closed withdrawals Dec 22 as announced; Bangladesh's central bank inspected 12 banks after cyber disruptions.",
-   "last_success": "2026-12-23"
+   "note": "No new U.S. bank withdrawal limits; Paribu restored withdrawals (eased); Bangladesh's central bank said most money taken in cyberattacks is traceable and blocked inside banking networks.",
+   "last_success": "2026-12-24"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "No new currency limits found; Sri Lanka's replacement order still unpublished; Thailand's stablecoin transfer caps face a Dec 24 parliamentary hearing; Iran's official and street dollar rates remain about 41% apart.",
-   "last_success": "2026-12-23"
+   "note": "Cambodia capped transfers between banks for two weeks (added); a Treasury letter eased limits on three Iraqi banks (added); no news on Thailand's Dec 24 stablecoin hearing yet.",
+   "last_success": "2026-12-24"
   }
  ],
  "raise_level_triggers": [
@@ -11886,7 +12107,8 @@
   "The FDIC, OCC or another regulator using its power to extend stablecoin redemption deadlines across many issuers at once, or any rule that pauses redemptions of stablecoins or tokenized deposits broadly rather than for one troubled issuer.",
   "A rule or law that makes receiving federal payments depend on government-run accounts or digital wallets with spending conditions, or that limits how federal payment recipients may withdraw or move those funds.",
   "A bill or proposal that caps or adds new limits on retirement-account balances, withdrawals or rollovers, going beyond the GAO's Dec 17 study of tax-break caps in other countries.",
-  "A U.S. rule or bill that caps or delays the use of money received at night, on weekends or on holidays, as Brazil's central bank will from Mar 1, 2027, rather than case-by-case fraud holds."
+  "A U.S. rule or bill that caps or delays the use of money received at night, on weekends or on holidays, as Brazil's central bank will from Mar 1, 2027, rather than case-by-case fraud holds.",
+  "A U.S. regulator or bank group capping or pausing ordinary transfers across many banks in response to cyberattacks, as Cambodia's central bank did from Dec 25, rather than case-by-case fraud holds at one firm."
  ],
  "live_page": "https://brentwhichel.github.io/capital-controls-monitor/"
 }
