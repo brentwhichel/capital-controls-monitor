@@ -11020,6 +11020,13 @@
      "publisher": "Xinhua",
      "date": "2026-12-24",
      "primary": false
+    },
+    {
+     "title": "NBC Imposes Temporary KHQR Transaction Limits Amid Cybersecurity Threats",
+     "url": "https://en.kampucheathmey.com/economy/1154033/",
+     "publisher": "Kampucheathmey Daily",
+     "date": "2026-12-24",
+     "primary": false
     }
    ],
    "last_change": "2026-12-23",
@@ -11067,6 +11074,13 @@
      "title": "Central Bank of Iraq: Talks With US Treasury Advance on Foreign Transactions and Card Limits",
      "url": "https://www.channel8.com/english/news/90c12a1d-914c-40d5-891f-e9fa92786066",
      "publisher": "Channel8",
+     "date": "2026-12-24",
+     "primary": false
+    },
+    {
+     "title": "Iraq lifts restrictions on foreign-currency dealings for 3 banks, except the dollar (Arabic)",
+     "url": "https://www.aljazeera.net/ebusiness/2026/12/24/%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%8a%d8%b1%d9%81%d8%b9-%d9%82%d9%8a%d9%88%d8%af-%d8%a7%d9%84%d8%aa%d8%b9%d8%a7%d9%85%d9%84-%d8%a8%d8%a7%d9%84%d8%b9%d9%85%d9%84%d8%a7%d8%aa",
+     "publisher": "Al Jazeera",
      "date": "2026-12-24",
      "primary": false
     }
@@ -11145,6 +11159,262 @@
      "stage": "Talk"
     }
    ]
+  },
+  "claim-silvertrade-canada-christmas-bank-run-2026-12": {
+   "section": "claims_checked",
+   "headline": "SilverTrade article calls Canada's branch cash shortages a 'Christmas bank run'",
+   "date": "2026-12-23",
+   "org": "SilverTrade (precious-metals dealer website)",
+   "who": "Jon Lindau, writing for SilverTrade, a website that sells and tracks gold and silver",
+   "claim": "Canadian banks are having a 'Christmas bank run' and have run out of cash days after the government told citizens to hoard it.",
+   "claimant": "SilverTrade article by Jon Lindau, Dec 23, 2026",
+   "claim_rating": "Partly supported",
+   "verdict": "Partly supported",
+   "what_changed": "A Dec 23, 2026 SilverTrade article headlined 'Christmas Bank Run' described branches of RBC and TD in Ottawa and branches in Kelowna running short of cash after federal advice to keep emergency cash, and compared it with the bank run in the film It's a Wonderful Life.",
+   "summary": "Part of it is true: Global News, the BBC and others confirmed that some branches ran short of cash or small bills after the government's Dec 15 preparedness advice, and the Bank of Canada said demand was above normal holiday levels. But the government advised keeping a small amount of cash, not hoarding it, and the article itself says banks did not fail and deposits were not lost. The Bank of Canada says it has enough notes, the bankers' association says banks are managing demand, and an economist called it a temporary supply problem, not a bank run.",
+   "plain": "A gold-selling website said Canada is having a Christmas bank run. Verdict: Partly true. Some branches did run low on small bills, but banks did not fail and Canada's central bank says it has enough cash.",
+   "control_type": "None",
+   "affected": "Sector or group",
+   "stage": "Talk",
+   "tier": null,
+   "signal_numbers": [],
+   "direction": "Neutral",
+   "evidence": "Commentary only",
+   "momentum": "New",
+   "official_acknowledgment": "The Bank of Canada confirmed higher cash demand and said it has enough notes; no official called it a bank run.",
+   "linked_bills_or_rules": "Canadian Centre for Cyber Security digital disruption checklist (Dec 15, 2026); Canadian branch cash shortages (tracked)",
+   "why_it_matters": "Calling a shortage of small bills a 'bank run' can push more people to withdraw cash at once, which is how local shortages spread.",
+   "why_it_might_not": "Credible reporting describes a short-term note-supply problem at some branches, not depositors losing confidence in banks, and the article is from a seller of precious metals.",
+   "next_milestone": {
+    "what": "Recheck if Canadian banks or regulators report wider withdrawal limits",
+    "date": null
+   },
+   "quote": {
+    "text": "the banks did not fail and deposits were not lost",
+    "source_url": "https://silvertrade.com/news/economy/christmas-bank-run-canadian-banks-run-out-of-cash-days-after-government-tells-citizens-to-hoard-it/"
+   },
+   "sources": [
+    {
+     "title": "CHRISTMAS BANK RUN: Canadian Banks Run Out of Cash Days After Government Tells Citizens to Hoard It",
+     "url": "https://silvertrade.com/news/economy/christmas-bank-run-canadian-banks-run-out-of-cash-days-after-government-tells-citizens-to-hoard-it/",
+     "publisher": "SilverTrade",
+     "date": "2026-12-23",
+     "primary": true
+    },
+    {
+     "title": "Some bank branches running out of cash after Ottawa's cyberattack warning",
+     "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/",
+     "publisher": "Global News",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "title": "Demand for cash jumps in Canada after cyber-attack warning",
+     "url": "https://ca.finance.yahoo.com/news/canadian-banks-seek-ease-cash-191639278.html",
+     "publisher": "BBC News (via Yahoo Finance Canada)",
+     "date": "2026-12-24",
+     "primary": false
+    }
+   ],
+   "id": "claim-silvertrade-canada-christmas-bank-run-2026-12",
+   "first_seen": "2026-12-25",
+   "updated_on": "2026-12-25",
+   "status": "NEW",
+   "open": true,
+   "last_change": "2026-12-23",
+   "status_history": [
+    {
+     "date": "2026-12-25",
+     "status": "NEW",
+     "stage": "Talk"
+    }
+   ]
+  },
+  "intl-canada-branch-cash-shortages-2026-12": {
+   "section": "banking_stress",
+   "headline": "Some Canadian bank branches run short of cash, mostly small bills, after the federal government advises households to keep emergency cash for cyberattacks",
+   "date": "2026-12-24",
+   "org": "Canadian banks (branches of RBC and TD reported); Bank of Canada",
+   "who": "Branches of Canada's largest banks, including an RBC branch and a TD branch in Ottawa and branches in Kelowna, B.C.; the Bank of Canada supplies bank notes to financial institutions",
+   "what_changed": "Global News reported on Dec 22, 2026 that some branches ran out of cash or of certain bills after the federal government's mid-December advice to keep a small amount of emergency cash in case cyberattacks disrupt digital payments. A teller said an Ottawa RBC branch ran out of cash the previous week, then raised its cash deliveries and stopped restricting withdrawals; one of five Ottawa TD branches visited had no $5 or $10 bills. On Dec 23 the Bank of Canada said demand for bank notes was above normal holiday levels, that it had enough cash and was working to meet the demand; BBC reporting on Dec 24 said some customers could not withdraw the exact amounts they wanted.",
+   "summary": "The government's advice, in a Canadian Centre for Cyber Security 'digital disruption checklist' dated Dec 15, suggests keeping a small amount of emergency cash in small bills alongside other preparedness steps; it was not a warning that an attack was imminent. The Canadian Bankers Association said banks have well-established processes to manage swings in cash demand, and an economist told Global News the shortages are temporary supply problems, not a bank run or a sign of weakness. No government or bank announced a policy limiting withdrawals; the limits customers met came from branches running low on notes. Canada's deposit insurer said on Dec 20 that eligible deposits stay protected if a member bank fails, including from a cyberattack.",
+   "plain": "Some banks in Canada ran low on cash, mostly small bills, after the government told people to keep a little cash for emergencies. Canada's central bank says it has enough cash and is sending more.",
+   "control_type": "Friction",
+   "affected": "Sector or group",
+   "stage": "In effect",
+   "tier": null,
+   "signal_numbers": [],
+   "direction": "Neutral",
+   "evidence": "Credible reporting",
+   "us_link": "None direct. It shows how official cyber-preparedness advice can briefly strain branch cash supplies; no U.S. agency has issued similar advice or any limit on withdrawals.",
+   "why_it_matters": "Customers at some branches could not get the cash or bills they asked for, the kind of local withdrawal friction this tracker watches, and it was triggered by government advice tied to cyberattack fears.",
+   "why_it_might_not": "It is a short-term supply problem with bank notes in Canada, not a government or bank limit on accounts; the central bank says it has enough cash, banks stayed open and deposits are not at risk.",
+   "next_milestone": {
+    "what": "Whether branch cash supplies return to normal after the holidays (no date set)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "Some bank branches running out of cash after Ottawa's cyberattack warning",
+     "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/",
+     "publisher": "Global News",
+     "date": "2026-12-22",
+     "primary": false
+    },
+    {
+     "title": "Demand for cash jumps in Canada after cyber-attack warning",
+     "url": "https://ca.finance.yahoo.com/news/canadian-banks-seek-ease-cash-191639278.html",
+     "publisher": "BBC News (via Yahoo Finance Canada)",
+     "date": "2026-12-24",
+     "primary": false
+    },
+    {
+     "title": "Digital disruption checklist",
+     "url": "https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist",
+     "publisher": "Canadian Centre for Cyber Security",
+     "date": "2026-12-15",
+     "primary": true
+    },
+    {
+     "title": "How much cash should you keep on hand in case of a major cyberattack?",
+     "url": "https://ici.radio-canada.ca/rci/en/news/2307868/how-much-cash-should-you-keep-on-hand-in-case-of-a-major-cyberattack-heres-what-some-suggest",
+     "publisher": "CBC News (Radio Canada International)",
+     "date": "2026-12-16",
+     "primary": false
+    }
+   ],
+   "id": "intl-canada-branch-cash-shortages-2026-12",
+   "first_seen": "2026-12-25",
+   "updated_on": "2026-12-25",
+   "status": "NEW",
+   "open": true,
+   "last_change": "2026-12-24",
+   "status_history": [
+    {
+     "date": "2026-12-25",
+     "status": "NEW",
+     "stage": "In effect"
+    }
+   ],
+   "quote": {
+    "text": "",
+    "source_url": ""
+   }
+  },
+  "intl-china-safe-current-account-easing-2026-12": {
+   "section": "international",
+   "headline": "China's currency regulator eases nine rules on foreign exchange for trade, services and individuals, from Feb 1, 2027",
+   "date": "2026-12-24",
+   "org": "State Administration of Foreign Exchange (SAFE, China's currency regulator)",
+   "what_changed": "On Dec 24, 2026, SAFE issued a notice (Huifa [2026] No. 55) with nine measures to ease current-account foreign exchange, effective Feb 1, 2027. It takes a trade-settlement facilitation pilot nationwide, lets licensed payment firms handle currency settlement for more kinds of trade, extends border-trade netting to nine border regions, lets some firms skip or simplify trade-credit reporting (date to be announced separately), removes pre-transaction document checks for authorized international events, and widens help for individuals' foreign-exchange transactions, including handling by a proxy.",
+   "summary": "The measures cut paperwork for trade and services payments; they keep China's system of currency controls, including its yearly personal conversion quota, in place. They follow SAFE's Dec 14 notice easing companies' cross-border investment and borrowing (tracked). Officials present both as part of China's opening-up and cutting costs for small firms.",
+   "plain": "China made it a little easier for businesses and people to change money for trade and travel, starting Feb 1. China still keeps tight limits on moving money out of the country.",
+   "control_type": "Permission",
+   "affected": "Sector or group",
+   "stage": "Adopted",
+   "tier": 1,
+   "signal_numbers": [
+    3
+   ],
+   "direction": "Away from controls",
+   "evidence": "Official document",
+   "us_link": "No direct link. The U.S. does not require approval for ordinary currency conversion or payments abroad.",
+   "why_it_matters": "A major economy with strict capital controls is loosening them a little for trade and individuals, the opposite of the tightening this monitor watches for.",
+   "why_it_might_not": "The changes are technical paperwork relief, China's overall caps and approvals remain, and they don't affect Americans.",
+   "next_milestone": {
+    "what": "Measures take effect",
+    "date": "2027-02-01"
+   },
+   "sources": [
+    {
+     "title": "China unveils new forex measures to cut costs for small firms, boost opening-up",
+     "url": "https://english.news.cn/20261224/3a37c737961749149583f3c67152d520/c.html",
+     "publisher": "Xinhua",
+     "date": "2026-12-24",
+     "primary": false
+    },
+    {
+     "title": "SAFE widens cross-border FX remit for payment firms under nine-point reform",
+     "url": "https://www.chinafintech.com/2026/12/25/safe-expands-payment-firms-cross-border-fx/",
+     "publisher": "China Fintech",
+     "date": "2026-12-25",
+     "primary": false
+    }
+   ],
+   "id": "intl-china-safe-current-account-easing-2026-12",
+   "first_seen": "2026-12-25",
+   "updated_on": "2026-12-25",
+   "status": "NEW",
+   "open": true,
+   "last_change": "2026-12-24",
+   "status_history": [
+    {
+     "date": "2026-12-25",
+     "status": "NEW",
+     "stage": "Adopted"
+    }
+   ],
+   "quote": {
+    "text": "",
+    "source_url": ""
+   }
+  },
+  "intl-uk-persia-international-bank-administration-2026-12": {
+   "section": "banking_stress",
+   "headline": "UK: sanctioned Iranian-owned Persia International Bank asks to enter administration; insured deposits to be paid out in line with sanctions",
+   "date": "2026-12-22",
+   "org": "Persia International Bank Plc; Bank of England and Prudential Regulation Authority (UK)",
+   "who": "Persia International Bank, a small London-based UK subsidiary of Iran's Bank Mellat and Bank Tejarat, under UK sanctions since Sept 29, 2025",
+   "what_changed": "On Dec 22, 2026, the Bank of England said Persia International Bank's board had petitioned the court for an administration order and that the Bank and the Prudential Regulation Authority were minded not to object. Subject to the court, eligible deposits will be paid by the UK's deposit insurance scheme (FSCS) up to £120,000 per person, or £240,000 for joint accounts, 'in line with applicable sanctions'.",
+   "summary": "The bank has been under UK sanctions since Sept 29, 2025, when the regulator also restricted its ability to take deposits. The Bank of England said the bank's problems do not reflect the wider UK banking sector, which it called safe, sound and well capitalised. Sanctions may affect when or whether some depositors are paid.",
+   "plain": "A small bank in the UK owned by Iranian banks is closing. Most savers there will be paid back by the UK's deposit insurance, though sanctions may affect some.",
+   "control_type": "Prohibition",
+   "affected": "Named parties",
+   "stage": "In effect",
+   "tier": null,
+   "signal_numbers": [],
+   "direction": "Neutral",
+   "evidence": "Official document",
+   "us_link": "None direct. It is a single sanctioned foreign bank; U.S. depositors are protected separately by the FDIC.",
+   "why_it_matters": "It shows sanctions shaping how and when depositors of a failed bank are paid back.",
+   "why_it_might_not": "It is one small, already-sanctioned bank in the UK, and regulators say the wider UK banking system is sound.",
+   "next_milestone": {
+    "what": "Court decision on administration and start of FSCS payouts (no date given)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "Bank of England statement: Persia International Bank Plc",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+     "publisher": "Bank of England",
+     "date": "2026-12-22",
+     "primary": true
+    },
+    {
+     "title": "Persia International Bank Plc intention to enter administration",
+     "url": "https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration",
+     "publisher": "Financial Conduct Authority",
+     "date": "2026-12-22",
+     "primary": true
+    }
+   ],
+   "id": "intl-uk-persia-international-bank-administration-2026-12",
+   "first_seen": "2026-12-25",
+   "updated_on": "2026-12-25",
+   "status": "NEW",
+   "open": true,
+   "last_change": "2026-12-22",
+   "status_history": [
+    {
+     "date": "2026-12-25",
+     "status": "NEW",
+     "stage": "In effect"
+    }
+   ],
+   "quote": {
+    "text": "",
+    "source_url": ""
+   }
   }
  },
  "levels": [
@@ -11351,60 +11621,55 @@
   {
    "date": "2026-12-24",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-25",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since the Dec 23 report the new items are Cambodia's two-week cap on transfers between banks over cyber risks, a Treasury letter easing limits on three Iraqi banks, and Jamaica's planned rule forcing stablecoins into its digital currency, while Paribu reopened withdrawals and FinCEN extended some filing deadlines.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: Cambodia's transfer cap, Jamaica's planned stablecoin conversion and other limits abroad apply only in those countries; New Jersey's crypto ATM ban, still awaiting the governor, covers one kind of machine; no tracked bill on transfers abroad has had a hearing, markup or vote; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Five items are flagged: Cambodia's central bank capped transfers between banks at 2 million riels (about $500) each for two weeks from Dec 25, citing cyberattack risks (new); Iraq's central bank said a Dec 23 U.S. Treasury letter lifted non-dollar currency limits on three Iraqi banks and backed a $10,000 monthly card limit (new; eases limits); Jamaica's central bank plans a law making people convert dollar stablecoins into its JAM-DEX digital currency to use or withdraw them (new to this tracker; announced Dec 1, criticized by Cato on Dec 21); Turkish exchange Paribu restored withdrawals on Dec 23 after a $13.6 million theft (eased); and FinCEN's Order FIN-2026-R003 gave beneficial ownership filers until Jan 15 after its systems disruption (eased). Checked and found nothing new on limits: no new Treasury, OFAC, Fed, FDIC, OCC, SEC, CFPB or CFTC action; the White House's Dec 23 orders cover SNAP program integrity and coal imports; no new FDIC bank failure (seven in 2026); the Federal Register public inspection list is offline until Dec 28 for the Dec 24-25 federal closure; a web claim that Treasury issued final stablecoin rules on Dec 21 is not supported by Treasury's own pages. Glenn Beck's guest-hosted shows aired no new claim about limits. Checked as of about 7:21 AM EST on Thursday, Dec 24.",
-  "flags_lede": "What's new or changed since the previous report on Dec 23, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; since the Dec 24 report the new items are short-lived cash shortages at some Canadian bank branches after a government preparedness warning, a gold dealer's claim calling them a bank run, China's easing of foreign-exchange paperwork, and a sanctioned Iranian-owned bank closing in the UK.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, while the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders is still under White House review alongside the NCUA's and Treasury's final rules; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: Canada's branch cash shortages are a temporary note-supply problem abroad, not a government or bank limit; Cambodia's transfer cap, Jamaica's planned stablecoin conversion and other limits abroad apply only in those countries; no tracked bill on transfers abroad has had a hearing, markup or vote; and commentary can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Four items are flagged: some Canadian bank branches ran short of cash, mostly small bills, after the federal government's Dec 15 advice to keep emergency cash in case of cyberattacks, and the Bank of Canada said on Dec 23 it has enough notes and is meeting the demand (new); a SilverTrade article called this a 'Christmas bank run' (rated partly true: shortages were real, but banks did not fail); China's currency regulator issued nine measures easing foreign-exchange paperwork for trade and individuals, effective Feb 1 (new; eases controls abroad); and the UK's sanctioned, Iranian-owned Persia International Bank petitioned to enter administration, with insured deposits to be paid in line with sanctions (new). Checked and found nothing new on limits: federal offices were closed Dec 24-25, and Treasury, OFAC, FinCEN, the Fed, FDIC, OCC, SEC, CFPB and CFTC posted no new action on limits; the White House posted nothing new after its Dec 23 orders; no new FDIC bank failure (seven in 2026); the Federal Register public inspection list stays offline until Dec 28. Cambodia's two-week transfer cap starts today as announced; no report yet on Thailand's Dec 24 parliamentary stablecoin hearing. Glenn Beck's channel showed no new claim about limits. Checked as of about 7:21 AM EST on Friday, Dec 25.",
+  "flags_lede": "What's new or changed since the previous report on Dec 24, 2026.",
   "flags": [
    {
-    "id": "intl-cambodia-nbc-transfer-cap-2026-12",
+    "id": "intl-canada-branch-cash-shortages-2026-12",
     "movement": "NEW"
    },
    {
-    "id": "intl-jamaica-stablecoin-cbdc-offramp-2026-12",
+    "id": "claim-silvertrade-canada-christmas-bank-run-2026-12",
     "movement": "NEW"
    },
    {
-    "id": "intl-iraq-treasury-fx-easing-2026-12",
+    "id": "intl-china-safe-current-account-easing-2026-12",
     "movement": "NEW"
    },
    {
-    "id": "intl-turkey-paribu-withdrawal-halt-2026-12",
-    "movement": "EASED"
-   },
-   {
-    "id": "fincen-fin-2026-r002",
-    "movement": "EASED"
+    "id": "intl-uk-persia-international-bank-administration-2026-12",
+    "movement": "NEW"
    }
   ],
-  "sources_checked_through": "2026-12-24T07:21:38-05:00",
-  "refreshed_at": "2026-12-24T06:22:47-06:00",
+  "sources_checked_through": "2026-12-25T07:21:31-05:00",
+  "refreshed_at": "2026-12-25T06:22:49-06:00",
   "plain": {
-   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. The new limits we found today are in other countries.",
+   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Today's news is from other countries.",
    "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money, and nothing new today points toward one.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or caps on sending money between banks.",
     "Rules that keep people from their own savings for old age, or make those savings buy government bonds."
    ],
-   "changes_lede": "There are five changes. Cambodia will cap bank-to-bank transfers for two weeks. Jamaica plans to make people swap stablecoins for its own digital money. Some limits eased in Iraq, Turkey and at a U.S. agency."
+   "changes_lede": "There are four changes, all outside the U.S. Some banks in Canada ran low on cash for a short time. China eased some money rules, and a small bank in the UK is closing."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
-  {
-   "date": "2026-12-24",
-   "what": "Thai parliamentary hearing summoning the SEC and Bank of Thailand over draft rules capping foreign-currency stablecoin transfers (as reported)",
-   "url": "https://thailandedition.com/i/sec-bot-stablecoin-restrictions-face-dec-24-00a16b215adcd0c73b1e5274"
-  },
   {
    "date": "2026-12-25",
    "what": "Cambodia's two-week cap of 2 million riels (about $500) per transfer between banks takes effect",
@@ -11543,6 +11808,12 @@
    "what": "South Korea's margin-loan collateral relief ends unless extended",
    "item_id": "intl-asia-market-support-2026-11-06",
    "url": "https://en.sedaily.com/finance/2026/11/08/korea-eases-margin-collateral-rules-to-curb-forced-stock"
+  },
+  {
+   "date": "2027-02-01",
+   "what": "China's nine measures easing foreign exchange for trade, services and individuals take effect (SAFE Huifa [2026] No. 55)",
+   "item_id": "intl-china-safe-current-account-easing-2026-12",
+   "url": "https://english.news.cn/20261224/3a37c737961749149583f3c67152d520/c.html"
   },
   {
    "date": "2027-02-03",
@@ -11713,343 +11984,343 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Dec 23 filings (for Dec 28 publication) include routine notices such as a federal appraisal-registry fee collection; nothing from Treasury, FinCEN or the banking agencies on limits. The public inspection list is offline until Dec 28 because of the Dec 24-25 federal closure.",
-   "last_success": "2026-12-24"
+   "note": "Page reached; the public inspection list stays offline until Dec 28 after the Dec 24-25 federal closure, so no new filings.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Dec 23 issue (142 documents) carried FinCEN's whistleblower-award rule and an SEC trading-rule change already noted; no new Treasury or banking-agency rule on limits. No Federal Register issue on Dec 24 or 25.",
-   "last_success": "2026-12-24"
+   "note": "No Federal Register issue on Dec 24 or 25; searches found no new Treasury or banking-agency rule on limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
-   "note": "List dated Dec 23 reached but truncated; searches show no completed review of the pending GENIUS Act final rules (Treasury, NCUA, FinCEN/OFAC).",
-   "last_success": "2026-12-24"
+   "note": "List dated Dec 24 reached but truncated; no completed review found for the pending GENIUS Act final rules (Treasury, NCUA, FinCEN/OFAC).",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "Landing page only; no new agenda edition.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
    "note": "Home page shows no new Treasury or banking-agency docket on limits.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Listing still shows Dec 10 as newest; a Dec 21 article claiming Treasury 'issued final stablecoin rules' came from low-quality sites and is not supported by Treasury's own pages, so it was not added.",
-   "last_success": "2026-12-24"
+   "note": "Listing still shows Dec 10 as newest; offices closed Dec 24-25.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "No change; the final COINS Act rule is due by Mar 13, 2027.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
    "note": "Newest listed action still Dec 18; nothing new.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Dec 23: Order FIN-2026-R003 gives beneficial ownership filers until Jan 15, 2027 after the systems disruption (updated the FinCEN outage item). Nothing on limits.",
-   "last_success": "2026-12-24"
+   "note": "Newest item still Order FIN-2026-R003 (Dec 23), already logged; nothing on limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "FSOC page not refreshed in the index; no FSOC release since Dec 10.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "No new remarks on stablecoins, payments or capital flows. Iraq's central bank reported a Dec 23 Treasury letter easing limits on three Iraqi banks (added).",
-   "last_success": "2026-12-24"
+   "note": "No new remarks on stablecoins, payments or capital flows. Iraq's central bank confirmed on Dec 24 the Treasury letter easing limits on three Iraqi banks (source added to that item).",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Listing reached; nothing new on limits since the items already logged.",
-   "last_success": "2026-12-24"
+   "note": "Listing reached; nothing new on limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
    "note": "Newest is still Vice Chair for Supervision Bowman's Dec 18 remarks; nothing on limits.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "November 2026 report is the latest.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
    "status": "Partial",
-   "note": "Release page lists Dec 17 as the latest; this week's Thursday release falls on the Dec 24 federal closure and may shift to the next business day.",
-   "last_success": "2026-12-24"
+   "note": "Release page cached with Dec 17 as latest; this week's release was moved by the Dec 24-25 closures.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
    "note": "Newest releases still Dec 10; nothing new.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
-   "note": "No failure since United Fidelity Bank on Nov 27 (seven in 2026).",
-   "last_success": "2026-12-24"
+   "note": "FDIC's 2026 summary still lists seven failures, none in December; the last was United Fidelity Bank on Nov 27.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
    "note": "Newest is still FIL-82-2026 (Dec 18, disaster relief).",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
-   "note": "Newsroom shows Bulletin 2026-67 (stablecoin backstop, Dec 22) and a HMDA bulletin as newest; nothing on limits.",
-   "last_success": "2026-12-24"
+   "note": "Newest is still Bulletin 2026-67 (Dec 22), in which the OCC is weighing changes to stablecoin issuers' 12-month expense backstop; the Bank Policy Institute objected on Dec 24. This concerns issuers' finances, not freezes or limits on holders.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
    "note": "Newest is a Dec 21 fraud case; nothing on fund redemptions or liquidity.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "Newest release still Dec 10; court filing in staffing litigation Dec 23 (not limits).",
-   "last_success": "2026-12-24"
+   "note": "No new release on limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "Newest items Dec 22, already logged; nothing on limits.",
-   "last_success": "2026-12-24"
+   "note": "Newest items Dec 17-22, already logged; nothing on limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Dec 23: an executive order on SNAP program integrity (about states' liability for benefit fraud, as reported) and a proclamation on coal imports; Dec 24 closure order already known. Nothing limiting how people use or move money found.",
-   "last_success": "2026-12-24"
+   "note": "Nothing new after the Dec 23 orders on SNAP program integrity and coal imports and a memorandum on agricultural research; nothing limiting how people use or move money.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
    "note": "No new bills on transfers abroad or capital controls; Congress is out until the 119th Congress ends Jan 3.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
    "note": "No hearings or markups after Dec 2.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Partial",
-   "note": "Newest releases Dec 17-18 (export controls; a letter on West Bank banking ties); nothing on limits.",
-   "last_success": "2026-12-24"
+   "note": "Minority releases of Dec 21-23 cover Cuba, federal statistics and inflation; no hearings scheduled; nothing on limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Checked",
-   "note": "Newest reports Dec 22 on unrelated topics; nothing on limits.",
-   "last_success": "2026-12-24"
+   "note": "Newest reports Dec 21-22 on unrelated topics; nothing on limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Partial",
    "note": "Site returned no text; search found no new related reports.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Checked",
-   "note": "No action found yet by New Jersey's governor on the crypto ATM ban; Texas prefiled bills unchanged.",
-   "last_success": "2026-12-24"
+   "note": "New Jersey's crypto ATM ban (S2141) still shows 'Passed both Houses' with no governor action; Texas prefiled bills unchanged.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Checked",
-   "note": "Dec 21-23 news: Egypt, Senegal, Comoros and Ukraine items and a staff visit to Libya; nothing new on capital flow measures.",
-   "last_success": "2026-12-24"
+   "note": "Dec 21-23 news on Egypt and other country items; nothing new on capital flow measures. The December F&D primer on financial repression is background to the tracked IMF item.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Partial",
-   "note": "Home page cached (Dec 18 leadership statement); nothing on limits.",
-   "last_success": "2026-12-24"
+   "note": "Home page cached (Dec 18 newest); nothing on limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
-   "note": "Recent items on nonbank leverage and regulatory modernisation; nothing on limits for individuals.",
-   "last_success": "2026-12-24"
+   "note": "Newest items Dec 14-15; nothing on limits for individuals.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Partial",
    "note": "Home page shows no new publication on payment transparency.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Partial",
-   "note": "No change to the holding-limit plan since the Dec 10 political deal.",
-   "last_success": "2026-12-24"
+   "note": "No change to the holding-limit plan since the Dec 10 political deal; ECB releases through Dec 22 are routine.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
-   "note": "Page cached; the promised 2026 decision still has not been announced.",
-   "last_success": "2026-12-24"
+   "note": "Page cached; the promised 2026 decision still has not been announced. Bank of England news of Dec 22 on Persia International Bank added.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "Dec 23: summary of the Dec 9 rate deliberations; nothing on limits.",
-   "last_success": "2026-12-24"
+   "note": "Dec 23 summary of deliberations; separately, the Bank told media cash demand is above normal holiday levels and it has enough notes (added with the branch cash shortages item).",
+   "last_success": "2026-12-25"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Partial",
-   "note": "Home page cached; nothing related found.",
-   "last_success": "2026-12-24"
+   "note": "News page cached (Dec 17 newest); nothing on withdrawal limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Checked",
    "note": "No new update found.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
-   "note": "This week's papers include none on capital controls or bank runs.",
-   "last_success": "2026-12-24"
+   "note": "Page cached; no new paper on capital controls or bank runs found.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Dec 21 post 'Jamaica Turns to Force with CBDC' led to the Jamaica stablecoin conversion plan (added).",
-   "last_success": "2026-12-24"
+   "note": "Newest posts Dec 18-21 already logged (Jamaica CBDC); nothing new.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Checked",
-   "note": "Dec 22-23: fiscal impact measure and a piece on financing the U.S. current account deficit; nothing proposing limits.",
-   "last_success": "2026-12-24"
+   "note": "Dec 22-23 items already logged; nothing proposing limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
-   "note": "Dec 22 post by Blanchard and Hagan on a possible French debt crisis and eurozone options; the parts read do not propose capital controls. Nothing else related.",
-   "last_success": "2026-12-24"
+   "note": "Dec 22-23 posts already logged; nothing proposing capital controls.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
-   "note": "Home page returned little text; no related work found.",
-   "last_success": "2026-12-24"
+   "note": "Home page cached (Dec 10 newest); no related work found.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "No related work found.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Nothing proposing limits.",
-   "last_success": "2026-12-24"
+   "note": "Dec 24 statement urging the OCC not to weaken stablecoin issuers' operational backstop; nothing proposing limits on holders.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
-   "note": "Nothing new on money limits.",
-   "last_success": "2026-12-24"
+   "note": "Nothing new on money limits (Dec 17 newest).",
+   "last_success": "2026-12-25"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Checked",
-   "note": "Recent alerts cover the new CFPB director, debanking report and other topics; no circulating drafts on money limits.",
-   "last_success": "2026-12-24"
+   "note": "Recent alerts (Dec 19-22) include a Dechert review of national-security investment rules noting the broader outbound proposal is still pending; no circulating drafts on money limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "Channel page cached; Dec 22-23 radio shows had guest host Chris Salcedo (Dec 23: tribute to Clint Eastwood); no new claim about limits.",
-   "last_success": "2026-12-24"
+   "note": "Channel page cached Dec 23; holiday programming; no new claim about limits. His November 'Capital Controls' special is already tracked.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "glennbeck.com",
    "url": null,
    "status": "Not checked",
-   "note": "Site can't be read directly; podcast listings and the YouTube channel were used instead.",
+   "note": "Site can't be read directly; the YouTube channel and searches were used instead.",
    "last_success": "2026-12-15"
   },
   {
@@ -12057,28 +12328,28 @@
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
    "note": "No final regulations found; the 1% tax on cash-funded transfers continues.",
-   "last_success": "2026-12-24"
+   "last_success": "2026-12-25"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "No new specific claim about U.S. limits found; Tether's year-end review (cumulative freezes over $7.2 billion) is noted as context for the stablecoin freeze items.",
-   "last_success": "2026-12-24"
+   "note": "SilverTrade's 'Christmas bank run' article on Canada was checked (added and rated partly true); no new specific claim about U.S. limits found.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No new U.S. bank withdrawal limits; Paribu restored withdrawals (eased); Bangladesh's central bank said most money taken in cyberattacks is traceable and blocked inside banking networks.",
-   "last_success": "2026-12-24"
+   "note": "Canadian branch cash shortages (added). Upbit paused deposits and withdrawals of one token, XCN, after a suspected hack on Dec 24, and wallet tracker Cielo is shutting down with withdrawals open until Jan 20; both are single-firm events, not tracked. No U.S. bank withdrawal limits.",
+   "last_success": "2026-12-25"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "Cambodia capped transfers between banks for two weeks (added); a Treasury letter eased limits on three Iraqi banks (added); no news on Thailand's Dec 24 stablecoin hearing yet.",
-   "last_success": "2026-12-24"
+   "note": "China eased foreign-exchange rules for trade and individuals (added); India's central bank barred exclusive inward-remittance deals while consolidating payment rules (not a limit); Pakistan kept exchange companies' exposure cap; no report yet on Thailand's Dec 24 stablecoin hearing; Cambodia's cap starts Dec 25.",
+   "last_success": "2026-12-25"
   }
  ],
  "raise_level_triggers": [
@@ -12108,7 +12379,8 @@
   "A rule or law that makes receiving federal payments depend on government-run accounts or digital wallets with spending conditions, or that limits how federal payment recipients may withdraw or move those funds.",
   "A bill or proposal that caps or adds new limits on retirement-account balances, withdrawals or rollovers, going beyond the GAO's Dec 17 study of tax-break caps in other countries.",
   "A U.S. rule or bill that caps or delays the use of money received at night, on weekends or on holidays, as Brazil's central bank will from Mar 1, 2027, rather than case-by-case fraud holds.",
-  "A U.S. regulator or bank group capping or pausing ordinary transfers across many banks in response to cyberattacks, as Cambodia's central bank did from Dec 25, rather than case-by-case fraud holds at one firm."
+  "A U.S. regulator or bank group capping or pausing ordinary transfers across many banks in response to cyberattacks, as Cambodia's central bank did from Dec 25, rather than case-by-case fraud holds at one firm.",
+  "U.S. banks or regulators limiting cash withdrawals across many branches after a cyber warning or outage, beyond brief local shortages of particular bills like those at some Canadian branches in December 2026."
  ],
  "live_page": "https://brentwhichel.github.io/capital-controls-monitor/"
 }
