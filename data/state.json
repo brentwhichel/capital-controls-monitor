@@ -8176,12 +8176,12 @@
   "fincen-fin-2026-r002": {
    "id": "fincen-fin-2026-r002",
    "section": "official_us",
-   "headline": "FinCEN investigates a cyber intrusion and lets affected filers delay reports: bank reports until Dec 30, and beneficial ownership reports now until Jan 15",
-   "date": "2026-12-23",
+   "headline": "FinCEN explains its November cyber intrusion in new FAQs and keeps the Dec 30 deadline for delayed bank reports; beneficial ownership reports are due Jan 15",
+   "date": "2026-12-28",
    "org": "Financial Crimes Enforcement Network (FinCEN), U.S. Treasury; Federal Reserve, FDIC, OCC and NCUA",
-   "what_changed": "Update, Dec 23: FinCEN issued Order FIN-2026-R003, amending its earlier relief so that companies and individuals whose beneficial ownership reports or FinCEN ID updates fall due from Nov 18, 2026 through Jan 14, 2027 may file them by Jan 15, 2027; the Dec 30 deadline for banks' delayed Bank Secrecy Act reports is unchanged. Update, Dec 15: the ABA Banking Journal updated its report to say FinCEN's bulk e-filing channel is back online; the Dec 30 deadline for delayed filings is unchanged. Update, Dec 8: FinCEN said it is targeting Dec 14 to bring its bulk e-filing channel (Secure Direct Transfer Mode) back online, the ABA Banking Journal reported; the Dec 30 deadline for delayed filings is unchanged. On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
+   "what_changed": "Update, Dec 28: FinCEN published FAQs on the service disruption. It said Treasury was notified of unusual activity in FinCEN's unclassified systems on Nov 18, that the threat actor is no longer in its systems, and that it found no evidence the access reached any law enforcement, regulatory or financial institution system. The bulk e-filing channel (SDTM) resumed on Dec 14; the Dec 30 deadline for delayed bank reports still stands; the BSA E-Filing website stayed secure throughout; and acknowledgments are delayed but filers need not resubmit. The ABA Banking Journal reported that the 314 portal, used for section 314(a) requests and geographic targeting order submissions, remained offline as of Dec 28. FinCEN said it does not intend to pursue enforcement against institutions acting in good faith over reasonable delays. Earlier: Update, Dec 23: FinCEN issued Order FIN-2026-R003, amending its earlier relief so that companies and individuals whose beneficial ownership reports or FinCEN ID updates fall due from Nov 18, 2026 through Jan 14, 2027 may file them by Jan 15, 2027; the Dec 30 deadline for banks' delayed Bank Secrecy Act reports is unchanged. Update, Dec 15: the ABA Banking Journal updated its report to say FinCEN's bulk e-filing channel is back online; the Dec 30 deadline for delayed filings is unchanged. Update, Dec 8: FinCEN said it is targeting Dec 14 to bring its bulk e-filing channel (Secure Direct Transfer Mode) back online, the ABA Banking Journal reported; the Dec 30 deadline for delayed filings is unchanged. On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
    "summary": "Neither the order nor the joint statement pauses anti-money-laundering duties: institutions must keep monitoring for suspicious transactions and can use FinCEN's hotline for urgent cases. FinCEN hasn't said when the intrusion began, who was behind it or whether any data was taken; forensic work continues, and FinCEN may modify or extend the order. News reports noted other recent intrusions at federal agencies, including an unclassified CIA and ODNI analysis system, but officials haven't linked them to FinCEN's incident. As of Nov 26, news reports said FinCEN's e-filing site still warned that some services may be unavailable, and FinCEN still hadn't said what was accessed.",
-   "plain": "After a hacking problem, FinCEN (a Treasury office that gets bank reports) gave firms until Jan 15 to file some reports. This does not limit anyone's money.",
+   "plain": "FinCEN, a Treasury office that gets bank reports, explained a hacking problem from November. It kept its new due dates. This does not limit anyone's money.",
    "control_type": "Visibility",
    "affected": "Sector or group",
    "stage": "In effect",
@@ -8200,6 +8200,20 @@
     "source_url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident"
    },
    "sources": [
+    {
+     "title": "Frequently Asked Questions Regarding Service Disruption",
+     "url": "https://www.fincen.gov/news/news-releases/frequently-asked-questions-regarding-service-disruption",
+     "publisher": "FinCEN",
+     "date": "2026-12-28",
+     "primary": true
+    },
+    {
+     "title": "FinCEN publishes update, FAQs about recent system outage",
+     "url": "https://bankingjournal.aba.com/2026/12/fincen-publishes-update-faqs-about-recent-system-outage/",
+     "publisher": "ABA Banking Journal",
+     "date": "2026-12-28",
+     "primary": false
+    },
     {
      "title": "Order FIN-2026-R003: Temporary, limited exceptive relief for certain Beneficial Ownership Information Reports and FinCEN ID submissions",
      "url": "https://www.fincen.gov/sites/default/files/100/BOI-ORDER-FIN-2026-R003.pdf",
@@ -8293,8 +8307,8 @@
     }
    ],
    "first_seen": "2026-11-25",
-   "updated_on": "2026-12-24",
-   "last_change": "2026-12-23",
+   "updated_on": "2026-12-29",
+   "last_change": "2026-12-28",
    "status": "EASED",
    "status_history": [
     {
@@ -9105,9 +9119,9 @@
    "id": "private-credit-withdrawal-caps-2026-q4",
    "section": "banking_stress",
    "headline": "Private credit funds keep capping investor withdrawals: Apollo Debt Solutions pays out 5% for a fourth straight quarter as requests ease to 13.3%",
-   "date": "2026-12-21",
+   "date": "2026-12-28",
    "org": "Private credit funds (Morgan Stanley's North Haven Private Income Fund, Blackstone Private Credit Fund, Cliffwater Corporate Lending Fund and others)",
-   "what_changed": "Update, Dec 21: Apollo Debt Solutions BDC told shareholders that investors asked to withdraw about 13.3% of its shares in the fourth quarter, down from 14.7% in the third, and that it will buy back 5% (about $700 million), its fourth straight quarter at the cap; Apollo said most requests were carried over from earlier quarters and that 2026 sellers will have received about 84% of what they asked for. Oaktree Strategic Credit Fund met all requests (4.9% of shares, under its 5% cap). Earlier: Update, Dec 11: Caproasia reported that Morgan Stanley's North Haven Private Income Fund, a non-traded business development company of about $6 billion that lends to middle-market companies, limited fourth-quarter withdrawals to 5% of net asset value after investors asked to withdraw 9.1%. It is the fund's third straight quarter at the 5% limit (11.6% was requested in June and 11.4% in September, per the same report). Earlier: Update, Dec 4: Bloomberg reported that the $74.5 billion Blackstone Private Credit Fund (BCRED) kept its 5% limit on withdrawals for the third quarter in a row. Investors asked to pull an estimated $3.7 billion, or 9% of the fund, slightly less than the 10% asked the quarter before, and the fund said it would pay out more than half of that. BCRED told shareholders that investors who sought money in each of the last three quarters will have received nearly 90% of it within about six months. Earlier: On Dec 3, 2026, Bloomberg reported that the Cliffwater Corporate Lending Fund (about $30 billion) would buy back 5% of its shares this quarter while investors asked to withdraw roughly 15%, its fourth straight quarter of caps; across private credit funds tracked by Bloomberg that had announced fourth-quarter results, withdrawal requests totaled almost 10% of about $133 billion in net assets.",
+   "what_changed": "Update, Dec 28: a fund-tracking site that cites SEC filings estimated that five of ten private credit funds with December results paid out only part of what investors asked for: about 55% at Blackstone's BCRED, 55% at North Haven, 53% at HPS's HLEND, 42.1% at Ares's ASIF (filed Dec 28) and about 38% at Apollo's ADS, while Oaktree, Fidelity, HPS Capital Solutions, BlackRock and New Mountain met all requests. It said these are early estimates and that offers at KKR, Blue Owl, Barings and Carlyle stay open until Dec 30 to Jan 5. Reuters reported on Dec 24 that withdrawal pressure is easing as 2026 closes. Earlier: Update, Dec 21: Apollo Debt Solutions BDC told shareholders that investors asked to withdraw about 13.3% of its shares in the fourth quarter, down from 14.7% in the third, and that it will buy back 5% (about $700 million), its fourth straight quarter at the cap; Apollo said most requests were carried over from earlier quarters and that 2026 sellers will have received about 84% of what they asked for. Oaktree Strategic Credit Fund met all requests (4.9% of shares, under its 5% cap). Earlier: Update, Dec 11: Caproasia reported that Morgan Stanley's North Haven Private Income Fund, a non-traded business development company of about $6 billion that lends to middle-market companies, limited fourth-quarter withdrawals to 5% of net asset value after investors asked to withdraw 9.1%. It is the fund's third straight quarter at the 5% limit (11.6% was requested in June and 11.4% in September, per the same report). Earlier: Update, Dec 4: Bloomberg reported that the $74.5 billion Blackstone Private Credit Fund (BCRED) kept its 5% limit on withdrawals for the third quarter in a row. Investors asked to pull an estimated $3.7 billion, or 9% of the fund, slightly less than the 10% asked the quarter before, and the fund said it would pay out more than half of that. BCRED told shareholders that investors who sought money in each of the last three quarters will have received nearly 90% of it within about six months. Earlier: On Dec 3, 2026, Bloomberg reported that the Cliffwater Corporate Lending Fund (about $30 billion) would buy back 5% of its shares this quarter while investors asked to withdraw roughly 15%, its fourth straight quarter of caps; across private credit funds tracked by Bloomberg that had announced fourth-quarter results, withdrawal requests totaled almost 10% of about $133 billion in net assets.",
    "summary": "These funds sell shares mainly to wealthy individuals and promise to buy back only a set share, often 5% a quarter, so caps are part of their own terms, not a government order. The Fed's November Financial Stability Report already noted that some private-credit funds were limiting withdrawals. The caps don't touch bank deposits or money market funds; ICI data released Dec 3 showed money market fund assets rose $96.74 billion to $8.08 trillion in the week to Dec 2.",
    "plain": "Apollo's big private loan fund, sold mostly to wealthy investors, again paid out only 5% when 13.3% was asked for, though fewer people asked than last time. This follows the fund's rules and does not affect bank accounts.",
    "control_type": "None",
@@ -9120,10 +9134,24 @@
    "why_it_matters": "Rising withdrawal requests and repeated caps show strain in a fast-growing, lightly regulated corner of finance; if losses spread to banks that lend to these funds, regulators could face pressure to act.",
    "why_it_might_not": "The caps are contractual features of interval and tender-offer funds that investors agree to up front; no regulator has imposed or proposed them, and they don't apply to bank accounts, money market funds or ordinary mutual funds.",
    "next_milestone": {
-    "what": "Other private credit funds report fourth-quarter withdrawal results; any SEC or bank-regulator statement on fund liquidity (none announced)",
-    "date": null
+    "what": "Remaining fourth-quarter offers close (KKR Dec 30, Blue Owl and Barings Dec 31, Carlyle Jan 5); any SEC or bank-regulator statement on fund liquidity (none announced)",
+    "date": "2027-01-05"
    },
    "sources": [
+    {
+     "title": "Private Credit Redemptions: December 2026 Results by Fund",
+     "url": "https://www.crowdfundedwealth.com/articles/private-credit-fund-redemptions-tracker-2026",
+     "publisher": "CrowdfundedWealth",
+     "date": "2026-12-28",
+     "primary": false
+    },
+    {
+     "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
+     "url": "https://www.reuters.com/legal/transactional/private-credit-roundup-2026-closes-redemptions-ease-loan-stress-rises-2026-12-24/",
+     "publisher": "Reuters",
+     "date": "2026-12-24",
+     "primary": false
+    },
     {
      "title": "Apollo Debt Solutions Fund Gets Withdrawal Requests for 13.3% of Shares, Down From 14.7%, and Again Pays Out Only 5%",
      "url": "https://leprivatebanker.com/2026/12/21/apollo-debt-solutions-fund-gets-withdrawal-requests-for-13-3-of-shares-down-from-14-7-and-again-pays-out-only-5/",
@@ -9172,8 +9200,8 @@
     "source_url": ""
    },
    "first_seen": "2026-12-04",
-   "updated_on": "2026-12-22",
-   "last_change": "2026-12-21",
+   "updated_on": "2026-12-29",
+   "last_change": "2026-12-28",
    "status": "EXPANDED",
    "open": true,
    "status_history": [
@@ -11525,6 +11553,13 @@
    },
    "sources": [
     {
+     "title": "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services",
+     "url": "https://bfsi.economictimes.indiatimes.com/articles/at-least-9-banks-report-cyber-incidents-in-december-6-temporarily-suspend-digital-services/137104098",
+     "publisher": "ETBFSI (The Economic Times)",
+     "date": "2026-12-29",
+     "primary": false
+    },
+    {
      "title": "Bank of Cyprus restores services after suspected cyberattack",
      "url": "https://cyprus-mail.com/2026/12/28/bank-of-cyprus-restores-services-after-suspected-cyberattack",
      "publisher": "Cyprus Mail",
@@ -11610,7 +11645,7 @@
     }
    ],
    "first_seen": "2026-12-26",
-   "updated_on": "2026-12-28",
+   "updated_on": "2026-12-29",
    "last_change": "2026-12-28",
    "status": "EXPANDED",
    "open": true,
@@ -11688,6 +11723,69 @@
      "stage": "Study or pilot"
     }
    ]
+  },
+  "claim-2027-bank-account-limit-rumor-2026-12": {
+   "id": "claim-2027-bank-account-limit-rumor-2026-12",
+   "section": "claims_checked",
+   "headline": "Viral videos ask whether a new limit on bank accounts, such as a '$500 IRS checking account limit,' starts in 2027",
+   "date": "2026-12-28",
+   "org": "Social media videos (several YouTube channels)",
+   "what_changed": "New Dec 26-28: several YouTube videos with titles such as 'Could Your Bank Account Limit Change in 2027?' and 'New Bank Account Limit in 2027?' spread the idea that a new cap or IRS limit on checking accounts begins in 2027. Fact-check videos posted Dec 28 said they found no such limit in FDIC, FinCEN, IRS or SSI rules, and traced the '$500 or $600' figure to a 2021 bank-reporting proposal that never became law.",
+   "summary": "The tracker found no federal rule, proposal or bill that caps how much money a person may keep in, or take out of, a bank account starting in 2027. The figures the videos cite are long-standing rules: cash transactions over $10,000 are reported to FinCEN (a report, not a limit), FDIC insurance covers $250,000 per depositor per bank, and SSI recipients face a $2,000 resource limit for the benefit itself. None of these stops a person from holding or withdrawing their own money.",
+   "plain": "Videos asked if a new limit on bank accounts starts in 2027. No proof: we found no rule that caps how much money people can keep or take out.",
+   "claim": "A new limit on how much money Americans can keep in, or take out of, bank accounts (for example a '$500 IRS checking account limit') starts in 2027.",
+   "claimant": "Anonymous viral social media videos (claim debunked in fact-check videos by Money Desk America and TheMoneyUpgrade)",
+   "claim_rating": "Unsupported",
+   "control_type": "Prohibition",
+   "affected": "All Americans",
+   "stage": "Talk",
+   "tier": null,
+   "signal_numbers": [
+    13
+   ],
+   "direction": "Neutral",
+   "evidence": "Commentary only",
+   "why_it_matters": "A rumor about bank account caps can cause needless worry or rushed withdrawals, so it is worth checking against official rules.",
+   "why_it_might_not": "No official source supports it, and the numbers cited are long-standing reporting, insurance or benefit rules, not limits on holding or withdrawing money.",
+   "next_milestone": {
+    "what": "Any official FDIC, FinCEN or IRS notice of a new account limit (none found)",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "New Bank Account Limit in 2027? 12/28/26",
+     "url": "https://www.youtube.com/watch?v=eD98Z7zK9jU",
+     "publisher": "Money Desk America (YouTube)",
+     "date": "2026-12-28",
+     "primary": false
+    },
+    {
+     "title": "New IRS $500 Checking Account Limit for 2027? (Here's What's Actually True)",
+     "url": "https://www.youtube.com/watch?v=ZaQvU3UJDmo",
+     "publisher": "TheMoneyUpgrade (YouTube)",
+     "date": "2026-12-28",
+     "primary": false
+    },
+    {
+     "title": "Could Your Bank Account Limit Change in 2027? What To Know Right Now",
+     "url": "https://www.youtube.com/watch?v=VmA1m0OiSxI",
+     "publisher": "Lana Maynes (YouTube)",
+     "date": "2026-12-27",
+     "primary": false
+    }
+   ],
+   "first_seen": "2026-12-29",
+   "updated_on": "2026-12-29",
+   "last_change": "2026-12-28",
+   "status": "NEW",
+   "status_history": [
+    {
+     "date": "2026-12-29",
+     "status": "NEW",
+     "stage": "Talk"
+    }
+   ],
+   "open": true
   }
  },
  "levels": [
@@ -11910,39 +12008,39 @@
   {
    "date": "2026-12-28",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-29",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; abroad, India's Saraswat Co-operative Bank became the latest bank to pause digital banking after a cyber incident while Bank of Cyprus restored all services, and South Korean crypto exchange Gopax partly reopened transfers and trading after a 52-day halt.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, and the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders has cleared White House review (Dec 16) and awaits publication, while Treasury's Dec 23 final rule on state stablecoin regimes is out and the NCUA's rule is still under review; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment proposal must be finalized by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so under the rules these count toward YELLOW, not ORANGE. Nothing raises it: the bank outages abroad, including Saraswat Co-operative Bank's on Dec 27, were single-bank security steps; Gopax's reopening eases a private platform's pause; today's Federal Register carries no rule on limits; no tracked bill on transfers abroad has had a hearing, markup or vote; and commentary can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Two items are flagged: India's Saraswat Co-operative Bank put its mobile banking, internet banking and website on hold on Dec 27 after a cyber incident, with ATM withdrawals also interrupted, and expected service back on Dec 28, while Bank of Cyprus restored all services on Dec 28 and an Indian trade publication counted at least nine Indian banks reporting cyber incidents in December (expanded); and South Korean crypto exchange Gopax resumed some deposits, withdrawals and trading on Dec 28 after a 52-day halt, with 38 coins still on manual withdrawal only (eased). Also checked: the Central Bank of Iraq's own statement confirms the Dec 23 Treasury letter easing limits on three Iraqi banks (source added, no new step); today's Federal Register (135 documents) has no Treasury, FinCEN or banking-agency rule on limits, only routine Treasury notices, and the public inspection list returns at 8:45 AM; Cambodia's $500 cap for personal accounts still runs to Jan 8; Canada's branch cash demand had no new official step; a small crypto platform, DeBank, paused withdrawals from its own network on Dec 27 after disputed charges of about $315 (AI-generated report, not added); no new FDIC bank failure (seven in 2026); Treasury, OFAC, FinCEN, the Fed, FDIC, OCC, SEC, CFPB, CFTC and the White House posted no new action on limits. Glenn Beck's channel showed year-end predictions and holiday programming and no new specific claim about limits. Checked as of about 7:20 AM EST on Monday, Dec 28.",
-  "flags_lede": "What's new or changed since the previous report on Dec 27, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; today's only new item is a viral rumor of a 2027 bank account limit, which official rules do not support.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, and the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders has cleared White House review (Dec 16) and still awaits publication; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment rule must be final by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so these count toward YELLOW, not ORANGE. Nothing raises it: today's Federal Register list has no rule on limits, FinCEN's Dec 28 FAQs only explain its own systems outage, no tracked bill on transfers abroad has moved, and the new bank-limit rumor is commentary, which can't raise the level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. One item is flagged: viral videos asking whether a new limit on bank accounts, such as a '$500 IRS checking account limit,' starts in 2027 (new claim, rated No proof). Also checked: FinCEN's Dec 28 FAQs on its November cyber intrusion keep the Dec 30 deadline for delayed bank reports and say its 314 portal is still offline (no limits); private credit funds' December results show Ares's ASIF paid about 42% of requests (filed Dec 28) as withdrawal pressure eases; an Indian trade tally dated Dec 29 repeats that at least nine banks there reported cyber incidents in December, with Saraswat Co-operative Bank's full restoration not yet confirmed; Cambodia's $500 cap for personal accounts still runs to 8:00 AM Jan 8, and its central bank extended the interim administrator of one small commercial bank to Jan 31 (no withdrawal limit reported); the Federal Register list for Dec 29 has only routine Treasury, OFAC, FDIC and Fed notices, including a Fiscal Service form for requesting payment by check; no new FDIC bank failure (seven in 2026); Treasury, OFAC, the Fed, FDIC, OCC, SEC, CFPB, CFTC and the White House posted no new action on limits. Glenn Beck's Dec 28 show had a guest host and covered foreign policy, with no new claim about limits. Checked as of about 7:20 AM EST on Tuesday, Dec 29.",
+  "flags_lede": "What's new or changed since the previous report on Dec 28, 2026.",
   "flags": [
    {
-    "id": "intl-bank-cyberattack-shutdowns-2026-12",
-    "movement": "EXPANDED"
-   },
-   {
-    "id": "crypto-exchange-withdrawal-pauses-2026-11",
-    "movement": "EASED"
+    "id": "claim-2027-bank-account-limit-rumor-2026-12",
+    "movement": "NEW"
    }
   ],
-  "sources_checked_through": "2026-12-28T07:20:35-05:00",
-  "refreshed_at": "2026-12-28T06:21:55-06:00",
+  "sources_checked_through": "2026-12-29T07:20:00-05:00",
+  "refreshed_at": "2026-12-29T06:21:25-06:00",
   "plain": {
-   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Today's news came from other countries.",
-   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money, and nothing new today points toward one.",
+   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Today we checked a rumor about bank limits and found no proof.",
+   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money, and the new rumor about 2027 bank limits is not backed by any rule.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or caps on sending money between banks.",
     "Rules that keep people from their own savings for old age, or make those savings buy government bonds."
    ],
-   "changes_lede": "There are two changes. Another bank in India paused online banking after a hack. A crypto site in South Korea let people move some coins again."
+   "changes_lede": "There is one change. Videos asked about a new bank limit in 2027, and we found no rule like that."
   },
   "layout": "v2-plain-first"
  },
@@ -12005,6 +12103,12 @@
    "what": "Comments due on FinCEN's proposal to cut United Bank Limited UAE off from U.S. correspondent banking (docket FINCEN-2026-0331)",
    "item_id": "fincen-1506-AB79-ubl-uae",
    "url": "https://www.federalregister.gov/d/2026-24633"
+  },
+  {
+   "date": "2027-01-05",
+   "what": "Last of the private credit funds' fourth-quarter withdrawal offers closes (Carlyle); KKR closes Dec 30 and Blue Owl and Barings Dec 31",
+   "item_id": "private-credit-withdrawal-caps-2026-q4",
+   "url": "https://www.crowdfundedwealth.com/articles/private-credit-fund-redemptions-tracker-2026"
   },
   {
    "date": "2027-01-07",
@@ -12265,196 +12369,196 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Page reached; the list is offline until Dec 28 at 8:45 AM Eastern, after this run, so no new filings were visible.",
-   "last_success": "2026-12-28"
+   "note": "Dec 28 regular filing (121 documents, for Dec 29) reviewed: routine Treasury, OFAC, Fiscal Service, IRS, FDIC, Fed, NCUA and SEC notices and rules; nothing on limits. A Fiscal Service form for requesting federal payment by check is routine paperwork tied to the paper-check rule.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Dec 28 issue (135 documents) reviewed: Treasury items are routine notices (a CFIUS information collection, an OFAC sanctions notice, an IRS form); no FinCEN, Fed, FDIC or OCC rule on limits. The FinCEN/OFAC stablecoin rule still awaits publication.",
-   "last_success": "2026-12-28"
+   "note": "Site searches found no new FinCEN, Fed, FDIC or OCC rule on limits; the FinCEN/OFAC stablecoin rule still awaits publication.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
-   "note": "Review list reached but truncated; no new Treasury or banking-agency conclusions found since the Dec 17 FinCEN AML/CFT program rule. The FDIC's version (3064-AF34) was still pending.",
-   "last_success": "2026-12-28"
+   "note": "Review list reached but truncated; site search confirms Treasury's GENIUS Act state-regime rule concluded Dec 22 (already tracked); no new Treasury or banking-agency conclusions found.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "Landing page only; no new agenda edition.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
    "note": "Home page shows no new Treasury or banking-agency docket on limits.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "Newest is still the Dec 23 GENIUS Act final rule; nothing on limits.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "No change; the final COINS Act rule is due by Mar 13, 2027.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Newest listed action still Dec 18; nothing new.",
-   "last_success": "2026-12-28"
+   "note": "Newest listed action still Dec 18; a Dec 29 sanctions notice is routine.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Newest item still the Dec 23 beneficial ownership relief; nothing on limits.",
-   "last_success": "2026-12-28"
+   "note": "New Dec 28 FAQs on the service disruption (tracked item updated); nothing on limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "FSOC page not refreshed in the index; no FSOC release found since Dec 10.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "No new remarks on stablecoins, payments or capital flows.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Newest release Dec 21 (capital surcharge held at 2026 levels); nothing on limits.",
-   "last_success": "2026-12-28"
+   "note": "Newest release still Dec 21; nothing on limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
-   "note": "No new speeches after Dec 16; nothing on limits.",
-   "last_success": "2026-12-28"
+   "note": "No new speeches on payments, stablecoins or limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "November 2026 report is the latest.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
    "status": "Partial",
-   "note": "Release page cached (Nov 27); the holiday-week release could not be confirmed. No sign of emergency lending.",
-   "last_success": "2026-12-28"
+   "note": "Current release shown is Dec 17 (primary credit about $8.7 billion); the holiday-week release could not be confirmed. No sign of emergency lending.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Newest releases still Dec 10; nothing new.",
-   "last_success": "2026-12-28"
+   "note": "Dec 28: comment period extended on an IT-exam request for information and November enforcement actions; nothing on limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Partial",
-   "note": "List page cached; FDIC press releases show no failure after United Fidelity Bank (Nov 27). Seven failures in 2026.",
-   "last_success": "2026-12-28"
+   "note": "List page cached; press releases show no failure after United Fidelity Bank (Nov 27). Seven failures in 2026.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
    "note": "Newest is still FIL-82-2026 (Dec 18, disaster relief).",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
-   "note": "Home page shows no new bulletin after Bulletin 2026-67 (Dec 22); nothing on limits.",
-   "last_success": "2026-12-28"
+   "note": "Dec 28 bulletin on Community Reinvestment Act asset thresholds is routine; nothing on limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
    "note": "Newest is the Dec 21 fraud case; nothing on fund redemptions or liquidity.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
    "note": "No new release on limits.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
    "note": "Newest items Dec 22, already logged; nothing on limits.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
    "note": "Newest is still the Dec 24 offshoring memorandum (tracked); nothing limiting how people use or move money.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "No new bills on transfers abroad or capital controls; Congress is out until the 119th Congress ends Jan 3.",
-   "last_success": "2026-12-28"
+   "note": "No new bills on transfers abroad or capital controls; the 119th Congress ends Jan 3.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
    "note": "No hearings or markups after Dec 2.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Checked",
-   "note": "Home page shows no new hearing or release on limits.",
-   "last_success": "2026-12-28"
+   "note": "Recent releases cover export controls; nothing on money limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Checked",
-   "note": "No new reports on payments or banking.",
-   "last_success": "2026-12-28"
+   "note": "Dec 28 decisions on CFTC and CFPB rules are routine; no new reports on payments or banking limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
-   "status": "Partial",
-   "note": "Site returned no text; search found no new related reports.",
+   "status": "Not checked",
+   "note": "Site search returned no results; nothing could be confirmed today.",
    "last_success": "2026-12-28"
   },
   {
@@ -12462,146 +12566,146 @@
    "url": "https://legiscan.com/",
    "status": "Checked",
    "note": "New Jersey's crypto ATM ban (S2141) still awaits the governor; Texas prefiled bills unchanged; South Carolina's debanking law takes effect Dec 30.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
-   "note": "Publications page reached; searches found nothing new on capital flow measures since the Dec 9 financial repression podcast.",
-   "last_success": "2026-12-28"
+   "note": "Publications page cached; searches found no new paper on capital flow measures since earlier tracked work.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Partial",
-   "note": "Home page shows Dec 17-18 bulletins and a CPMI brief on tokenised wholesale money; nothing on limits for individuals.",
-   "last_success": "2026-12-28"
+   "note": "Home page cached; searches found only secondary explainers on tokenised money; nothing on limits for individuals.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
    "note": "No new items on limits for individuals.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Partial",
    "note": "Home page shows no new publication on payment transparency.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Partial",
    "note": "Page cached; no change to the holding-limit plan since the Dec 10 political deal.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
    "note": "Page cached; the promised 2026 decision still has not been announced.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "No new statement on cash demand; secondary reports say it saw withdrawals above normal holiday demand. Branch shortages item unchanged.",
-   "last_success": "2026-12-28"
+   "note": "Newest item is the Dec 23 summary of deliberations; no new statement on cash demand.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Partial",
    "note": "Page cached; nothing on withdrawal limits.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Checked",
    "note": "No new update found.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
-   "note": "Page cached; no new paper on capital controls or bank runs found.",
-   "last_success": "2026-12-28"
+   "note": "Papers page reached; no new paper on capital controls or bank runs found.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "No new posts on money limits.",
-   "last_success": "2026-12-28"
+   "note": "Newest posts Dec 23-24 cover taxes and trade; nothing on money limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Partial",
-   "note": "Center page cached; searches found no new work proposing limits.",
-   "last_success": "2026-12-28"
+   "note": "Center page cached; a Dec 22 piece on financing the U.S. current account deficit proposes no limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
-   "note": "Nothing new proposing capital controls.",
-   "last_success": "2026-12-28"
+   "note": "Dec 22-23 pieces on France and an AI bubble propose no capital controls.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
-   "note": "Home page reached; no related work found.",
-   "last_success": "2026-12-28"
+   "note": "Home page cached; no related work found.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "No related work found.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Nothing new proposing limits on holders.",
-   "last_success": "2026-12-28"
+   "note": "Dec 24 statement on the OCC's stablecoin operational backstop requirement concerns issuers, not limits on holders.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
    "note": "Nothing new on money limits.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Checked",
-   "note": "Recent alerts cover the GENIUS Act and customer due diligence rules; no circulating drafts on money limits.",
-   "last_success": "2026-12-28"
+   "note": "Recent alerts cover the GENIUS Act rules; no circulating drafts on money limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "Channel page cached Dec 21; podcast listings show Dec 25 holiday programming and a year-end predictions episode; no new specific claim about limits.",
-   "last_success": "2026-12-28"
+   "note": "Channel page cached; podcast listings show a Dec 28 guest-hosted show on foreign policy; no new specific claim about limits.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "glennbeck.com",
    "url": null,
    "status": "Not checked",
-   "note": "Site can't be read directly; the YouTube channel, podcast listings and searches were used instead.",
+   "note": "Site can't be read directly; podcast listings and searches were used instead.",
    "last_success": "2026-12-15"
   },
   {
@@ -12609,28 +12713,28 @@
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
    "note": "No final regulations found; the 1% tax on cash-funded transfers continues.",
-   "last_success": "2026-12-28"
+   "last_success": "2026-12-29"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "Searches found year-end explainers on bank cyberattacks and repeats of earlier capital-control segments; no new specific claim about U.S. limits.",
-   "last_success": "2026-12-28"
+   "note": "Viral videos asking about a 2027 bank account limit added as a claim (No proof); other episodes repeat earlier warnings about banks and cyberattacks with no new specific claim.",
+   "last_success": "2026-12-29"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "Saraswat Co-operative Bank (India) digital pause and Bank of Cyprus restoration added; Gopax reopening added; DeBank's small withdrawal pause noted but not added. No U.S. bank withdrawal limits.",
-   "last_success": "2026-12-28"
+   "note": "No U.S. bank withdrawal limits. Indian cyber-incident tally (Dec 29) added as a source; Saraswat's full restoration unconfirmed. Cambodia extended interim administration of one small bank to Jan 31 (not added; no withdrawal limit reported).",
+   "last_success": "2026-12-29"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "Central Bank of Iraq statement added as a source; no new currency measures. Cambodia's cap for personal accounts unchanged; Thailand's stablecoin rules not yet final.",
-   "last_success": "2026-12-28"
+   "note": "No new currency measures. Cambodia's cap for personal accounts unchanged to Jan 8; Iran searches found only earlier tracked steps.",
+   "last_success": "2026-12-29"
   }
  ],
  "raise_level_triggers": [
