@@ -1403,7 +1403,7 @@
    "headline": "GENIUS Act rules move forward: Treasury issues its final rule on state stablecoin regimes with a 12-month safe harbor, after the OCC and FDIC rules; the NCUA's final rule is still under White House review",
    "date": "2026-12-23",
    "org": "NCUA; FDIC; OCC; Federal Reserve Board; U.S. Treasury",
-   "what_changed": "Update, Dec 23: Treasury released its final GENIUS Act rule (RIN 1505-AC90 and 1505-AC95; press release sb0721) after White House review ended Dec 22. It sets broad principles for deciding when a state's stablecoin rules are 'substantially similar' to the federal framework, a route open only to issuers with up to $10 billion of coins outstanding, and gives existing state-licensed issuers a transitional safe harbor to keep operating for up to 12 months while their state seeks certification. Per a law-firm summary, states must match the federal rules on reserves, redemption, anti-money-laundering and sanctions, while capital, liquidity and risk rules may be set by the state if at least as strict. The rule is pending publication in the Federal Register. Separately, OIRA finished its review of the FinCEN/OFAC anti-money-laundering and sanctions final rule on Dec 16 (tracked separately); the NCUA's final rule and a FinCEN customer identification rule remain under review. Update, Dec 22: in Bulletin 2026-67 the OCC said it is considering revising the rule that payment stablecoin issuers hold 12 months of total expenses as an operational backstop, and will consider applicants' requests to modify that requirement; this concerns issuers' finances, not freeze powers or limits on coin holders. Update, Dec 14: the OCC published the GENIUS Act booklet of its Comptroller's Licensing Manual and began accepting license applications and waiver requests from payment stablecoin issuers (News Release 2026-115; Bulletins 2026-64 and 2026-65). From Jan 18, 2027, issuing a payment stablecoin in the U.S. without approval generally carries criminal penalties. The OCC expects current issuers to request waivers; approved waivers generally expire when the related application is approved, or 90 days after it is denied or returned. OIRA's Dec 15 list of rules under review still shows the NCUA's GENIUS Act standards rule (received Dec 4), Treasury's 'GENIUS Act Implementation' final rule (received Dec 7) and the FinCEN/OFAC stablecoin issuer compliance rule (received Nov 18) as pending. Update, Dec 14: the FDIC's final rule was published in the Federal Register as document 2026-25361 (91 FR 82356), effective Jan 18, 2027, as announced. No newer list of rules under White House review than Dec 11 could be read; the NCUA's and Treasury's final rules and the FinCEN/OFAC rule were last shown as pending. Update, Dec 11: the FDIC's final rule went on public inspection at the Federal Register as document 2026-25361, scheduled for publication on Dec 14. OIRA's Dec 11 list of rules under review shows the NCUA's GENIUS Act standards rule as received Dec 4 and Treasury's 'GENIUS Act Implementation' final rule as received Dec 7, later dates than shown earlier, which may mean revised versions were resubmitted. Update, Dec 10: the FDIC board approved its final GENIUS Act rule for stablecoin issuers that are subsidiaries of FDIC-supervised banks, effective Jan 18, 2027, the day the Act takes effect. The rule sets application procedures, reserve, capital and risk standards, and custody requirements. It requires issuers to redeem coins within two business days after a redemption request, once the customer is onboarded and legal requirements are met, unless the FDIC extends that timeframe under specified circumstances. If reserves fall below one-to-one, the FDIC can require an issuer to suspend issuance, restore reserves or carry out an orderly redemption of all outstanding coins. The rule confirms that bank deposits backing stablecoins are not insured to coin holders on a pass-through basis, and that tokenized deposits meeting the legal definition of a deposit are insured like other deposits. The FDIC also finalized weekly and quarterly reporting forms for these issuers, starting with the Jan 25, 2027 weekly report date. The FDIC rule no longer appears on OIRA's Dec 10 list of rules under review; that list shows the NCUA's final standards rule (RIN 3133-AG10) and Treasury's final 'GENIUS Act Implementation' rule (RIN 1505-AC90) as pending, the latter received Nov 25 rather than Dec 7 as trade press had reported. Also Dec 10, the Financial Stability Oversight Council approved its 2026 annual report, which supports carrying out the GENIUS Act. Earlier: the NCUA sent its final rule for review on Dec 4; the OCC adopted its final GENIUS rule on Oct 21, 2026; the Fed proposed reserve, capital and application rules on Sept 24, 2026; and Treasury's section 3 proposal (2026-16796) closed for comment on Oct 19, 2026.",
+   "what_changed": "Update, Dec 23: Treasury released its final GENIUS Act rule (RIN 1505-AC90 and 1505-AC95; press release sb0721) after White House review ended Dec 22. It sets broad principles for deciding when a state's stablecoin rules are 'substantially similar' to the federal framework, a route open only to issuers with up to $10 billion of coins outstanding, and gives existing state-licensed issuers a transitional safe harbor to keep operating for up to 12 months while their state seeks certification. Per a law-firm summary, states must match the federal rules on reserves, redemption, anti-money-laundering and sanctions, while capital, liquidity and risk rules may be set by the state if at least as strict. The rule was filed for public inspection on Dec 29 and is published in the Federal Register on Dec 30 (FR Doc. 2026-26548). Separately, OIRA finished its review of the FinCEN/OFAC anti-money-laundering and sanctions final rule on Dec 16 (tracked separately); the NCUA's final rule and a FinCEN customer identification rule remain under review. Update, Dec 22: in Bulletin 2026-67 the OCC said it is considering revising the rule that payment stablecoin issuers hold 12 months of total expenses as an operational backstop, and will consider applicants' requests to modify that requirement; this concerns issuers' finances, not freeze powers or limits on coin holders. Update, Dec 14: the OCC published the GENIUS Act booklet of its Comptroller's Licensing Manual and began accepting license applications and waiver requests from payment stablecoin issuers (News Release 2026-115; Bulletins 2026-64 and 2026-65). From Jan 18, 2027, issuing a payment stablecoin in the U.S. without approval generally carries criminal penalties. The OCC expects current issuers to request waivers; approved waivers generally expire when the related application is approved, or 90 days after it is denied or returned. OIRA's Dec 15 list of rules under review still shows the NCUA's GENIUS Act standards rule (received Dec 4), Treasury's 'GENIUS Act Implementation' final rule (received Dec 7) and the FinCEN/OFAC stablecoin issuer compliance rule (received Nov 18) as pending. Update, Dec 14: the FDIC's final rule was published in the Federal Register as document 2026-25361 (91 FR 82356), effective Jan 18, 2027, as announced. No newer list of rules under White House review than Dec 11 could be read; the NCUA's and Treasury's final rules and the FinCEN/OFAC rule were last shown as pending. Update, Dec 11: the FDIC's final rule went on public inspection at the Federal Register as document 2026-25361, scheduled for publication on Dec 14. OIRA's Dec 11 list of rules under review shows the NCUA's GENIUS Act standards rule as received Dec 4 and Treasury's 'GENIUS Act Implementation' final rule as received Dec 7, later dates than shown earlier, which may mean revised versions were resubmitted. Update, Dec 10: the FDIC board approved its final GENIUS Act rule for stablecoin issuers that are subsidiaries of FDIC-supervised banks, effective Jan 18, 2027, the day the Act takes effect. The rule sets application procedures, reserve, capital and risk standards, and custody requirements. It requires issuers to redeem coins within two business days after a redemption request, once the customer is onboarded and legal requirements are met, unless the FDIC extends that timeframe under specified circumstances. If reserves fall below one-to-one, the FDIC can require an issuer to suspend issuance, restore reserves or carry out an orderly redemption of all outstanding coins. The rule confirms that bank deposits backing stablecoins are not insured to coin holders on a pass-through basis, and that tokenized deposits meeting the legal definition of a deposit are insured like other deposits. The FDIC also finalized weekly and quarterly reporting forms for these issuers, starting with the Jan 25, 2027 weekly report date. The FDIC rule no longer appears on OIRA's Dec 10 list of rules under review; that list shows the NCUA's final standards rule (RIN 3133-AG10) and Treasury's final 'GENIUS Act Implementation' rule (RIN 1505-AC90) as pending, the latter received Nov 25 rather than Dec 7 as trade press had reported. Also Dec 10, the Financial Stability Oversight Council approved its 2026 annual report, which supports carrying out the GENIUS Act. Earlier: the NCUA sent its final rule for review on Dec 4; the OCC adopted its final GENIUS rule on Oct 21, 2026; the Fed proposed reserve, capital and application rules on Sept 24, 2026; and Treasury's section 3 proposal (2026-16796) closed for comment on Oct 19, 2026.",
    "summary": "From Jan 18, 2027, only licensed issuers may issue payment stablecoins in the U.S. Issuers must back coins fully with reserves such as short-term Treasury bills and meet redemption, capital and risk standards. The FDIC's final rule is largely consistent with the OCC's, FDIC Chairman Hill said. Its two-business-day redemption deadline gives holders a firm timeline, while the FDIC's power to extend it is a possible source of delay; the press materials don't list the circumstances for an extension. Starting July 18, 2028, digital-asset service providers may not offer U.S. persons stablecoins from issuers that are not permitted. Anti-money-laundering and sanctions rules, including the freeze capability, are in the separate FinCEN/OFAC final rule still under White House review (tracked). None of these rules limits ordinary bank deposits, withdrawals or transfers.",
    "control_type": "Permission",
    "affected": "Sector or group",
@@ -1421,6 +1421,13 @@
     "date": "2027-01-18"
    },
    "sources": [
+    {
+     "title": "Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework (public inspection)",
+     "url": "https://www.federalregister.gov/public-inspection/current",
+     "publisher": "Federal Register",
+     "date": "2026-12-30",
+     "primary": true
+    },
     {
      "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
      "url": "https://home.treasury.gov/news/press-releases/sb0721/",
@@ -1539,7 +1546,7 @@
      "stage": "Adopted"
     }
    ],
-   "updated_on": "2026-12-26",
+   "updated_on": "2026-12-30",
    "plain": "Treasury finished a rule on Dec 23 that sets how states can oversee stablecoin firms (companies that make digital dollars). The main rules start Jan 18, 2027. They don't limit bank accounts."
   },
   "h41-2026-10-29-discount-window": {
@@ -3521,11 +3528,11 @@
   "crypto-exchange-withdrawal-pauses-2026-11": {
    "id": "crypto-exchange-withdrawal-pauses-2026-11",
    "section": "banking_stress",
-   "headline": "South Korea's Gopax partly reopens crypto transfers and trading on Dec 28 after a 52-day halt; Binance ended its post-hack withdrawal pause on Nov 26",
-   "date": "2026-12-28",
-   "org": "Binance; Chainflip; Lighter; Gopax (South Korea); Mercado Bitcoin, Nubank and Mercado Pago (Brazil)",
+   "headline": "Brazil's Brasil Bitcoin suspends platform access on Dec 29 after a suspected $6.7 million hack; South Korea's Gopax partly reopened on Dec 28 after a 52-day halt",
+   "date": "2026-12-29",
+   "org": "Binance; Chainflip; Lighter; Gopax (South Korea); Mercado Bitcoin, Nubank and Mercado Pago (Brazil); Brasil Bitcoin (Brazil)",
    "who": "Private cryptocurrency exchanges and fintech apps",
-   "what_changed": "Update, Dec 28: South Korean exchange Gopax, which stopped deposits, app withdrawals and all trading on Nov 6 after a hacking threat (saying it acted on the financial authorities' recommendation), resumed deposits and withdrawals for some coins at 10:05 AM Korea time and let customers place sell orders again from 1:00 PM, reopening buy orders in batches. The Seoul Economic Daily reported that of 102 coins covered, 56 allow both deposits and withdrawals, 32 deposits only and 14 withdrawals only; Coinspeaker reported Gopax paused withdrawals of 38 other coins, including SOL and USDT, while it swaps their wallets, with no restart date, so those can only be withdrawn by manual request. Gopax published a Nov 30 audit showing won assets at 128.4% of customer money and coins matching about 100% of customer balances. Earlier: On Nov 26, 2026, Binance, the largest crypto exchange, said its 'withdrawal recovery work' was complete and that the withdrawal suspension from its Oct 29 security incident had been fully lifted; withdrawals are open on nearly all networks, and a small number of networks are paused for maintenance or planned upgrades that it says are unrelated. Reuters reported that Binance stopped all withdrawals for two days after the Oct 29 theft of about $6.3 billion, the largest crypto hack on record; it reopened them in stages from Nov 1, starting with bitcoin, and Binance said customers pulled a net $4.7 billion when withdrawals first reopened. Binance says it covered the stolen assets with about $6.34 billion of its own money, and Reuters reported that about $2.85 billion of the stolen funds have been frozen by the companies that issue them. Earlier: Chainflip Labs said in its Nov 23 incident report that it had begun returning liquidity providers' available balances to designated refund wallets on five networks (Solana, Arbitrum, Tron, BNB Chain and Polkadot Asset Hub), while assets in open positions may stay in their accounts; it gave no timetable for compensating losses, and we found no announcement that swaps had restarted. Chainflip's Nov 23 incident report said the Nov 21 thefts were authorized with valid vault signatures that its network never requested; it has replaced its signing keys, but swaps were still suspended with no restart date as of Nov 24, and it hasn't said how it will compensate those who lost funds. Binance, the largest crypto exchange, scheduled a pause of all crypto withdrawals for wallet maintenance starting 06:00 UTC on Nov 25 (12:00 AM CST), expected to last about an hour, with trading unaffected. Earlier: On Nov 21, Chainflip, a crypto exchange that swaps coins between blockchains, switched on its full safety mode, turning off deposits, withdrawals and swaps, after an attacker drained its vaults. Its Nov 23 incident report put the loss at about 133.3 bitcoin, 520 ether and about 4 million dollars in stablecoins, about $12.6 million and effectively the vaults' entire balance, and said the attacker appears to have exploited a memory-safety flaw in an outside networking library to take key shares from its validators; the investigation continues. Its offer to let the attacker keep 10% if the rest came back expired on Nov 23 with no return announced, and it had not announced a restart. On Nov 21, South Korean exchanges Upbit and Bithumb suspended deposits and withdrawals of one token, CYBER, after the Cyber network reported unexpected minting and about 5.21 million tokens left its bridge, most of them sold for about $968,000 in ether. On Nov 16, 2026, Lighter, an Ethereum-based crypto derivatives exchange, paused withdrawals and new liquidity pools after an attacker drained funds from one trader's account, then reopened deposits and withdrawals later that day once its Security Council turned off the 'Guardian' safety mode; Lighter said it returned about $5 million in USDC to the trader. Its postmortem blamed API keys leaked through the trader's own custom signing software, not Lighter's code, and on-chain analysts estimated the amount taken at about $10.4 million to $15.5 million. In South Korea, Gopax, which halted trading, deposits and withdrawals on Nov 6 after hacking threats, was still shut on Nov 19 with no restart date; the Seoul Economic Daily reported that holders of 24 tokens that, among South Korea's major exchanges, trade only on Gopax have no domestic venue to sell them, and some barely trade abroad; it postponed planned final trading of five tokens being delisted, and data a lawmaker obtained from the Financial Supervisory Service showed a separate Sept 8 data breach had exposed the personal information of 2,009 people, up from the 9 Gopax first reported. Earlier: Brazil's Nubank and Mercado Pago paused some crypto transfers on Nov 6 after problems at outside providers; Uphold said withdrawal delays that began around Nov 4 came from a disruption at an outside transaction-monitoring partner, and its status page showed them mostly resolved by Nov 10; Binance, hacked for about $6.3 billion on Oct 29, has reopened withdrawals in phases since Nov 1; and Brazil's Mercado Bitcoin halted withdrawals Nov 2 after about $40 million was drained.",
+   "what_changed": "New Dec 29: Brazilian exchange Brasil Bitcoin, which says it has more than 700,000 customers, suspended access to its platform after suspicious outflows from its hot wallets that began about 08:15 UTC. Blockchain security firm Scam Sniffer estimated about $6.7 million moved out across 15 blockchains, nearly half in USDT on Tron. The exchange said on X that it is investigating with industry partners and authorities but did not confirm losses or give a reopening date. Cointelegraph noted it came less than three weeks after the exchange's first court-ordered proof-of-reserves report. Earlier: Update, Dec 28: South Korean exchange Gopax, which stopped deposits, app withdrawals and all trading on Nov 6 after a hacking threat (saying it acted on the financial authorities' recommendation), resumed deposits and withdrawals for some coins at 10:05 AM Korea time and let customers place sell orders again from 1:00 PM, reopening buy orders in batches. The Seoul Economic Daily reported that of 102 coins covered, 56 allow both deposits and withdrawals, 32 deposits only and 14 withdrawals only; Coinspeaker reported Gopax paused withdrawals of 38 other coins, including SOL and USDT, while it swaps their wallets, with no restart date, so those can only be withdrawn by manual request. Gopax published a Nov 30 audit showing won assets at 128.4% of customer money and coins matching about 100% of customer balances. Earlier: On Nov 26, 2026, Binance, the largest crypto exchange, said its 'withdrawal recovery work' was complete and that the withdrawal suspension from its Oct 29 security incident had been fully lifted; withdrawals are open on nearly all networks, and a small number of networks are paused for maintenance or planned upgrades that it says are unrelated. Reuters reported that Binance stopped all withdrawals for two days after the Oct 29 theft of about $6.3 billion, the largest crypto hack on record; it reopened them in stages from Nov 1, starting with bitcoin, and Binance said customers pulled a net $4.7 billion when withdrawals first reopened. Binance says it covered the stolen assets with about $6.34 billion of its own money, and Reuters reported that about $2.85 billion of the stolen funds have been frozen by the companies that issue them. Earlier: Chainflip Labs said in its Nov 23 incident report that it had begun returning liquidity providers' available balances to designated refund wallets on five networks (Solana, Arbitrum, Tron, BNB Chain and Polkadot Asset Hub), while assets in open positions may stay in their accounts; it gave no timetable for compensating losses, and we found no announcement that swaps had restarted. Chainflip's Nov 23 incident report said the Nov 21 thefts were authorized with valid vault signatures that its network never requested; it has replaced its signing keys, but swaps were still suspended with no restart date as of Nov 24, and it hasn't said how it will compensate those who lost funds. Binance, the largest crypto exchange, scheduled a pause of all crypto withdrawals for wallet maintenance starting 06:00 UTC on Nov 25 (12:00 AM CST), expected to last about an hour, with trading unaffected. Earlier: On Nov 21, Chainflip, a crypto exchange that swaps coins between blockchains, switched on its full safety mode, turning off deposits, withdrawals and swaps, after an attacker drained its vaults. Its Nov 23 incident report put the loss at about 133.3 bitcoin, 520 ether and about 4 million dollars in stablecoins, about $12.6 million and effectively the vaults' entire balance, and said the attacker appears to have exploited a memory-safety flaw in an outside networking library to take key shares from its validators; the investigation continues. Its offer to let the attacker keep 10% if the rest came back expired on Nov 23 with no return announced, and it had not announced a restart. On Nov 21, South Korean exchanges Upbit and Bithumb suspended deposits and withdrawals of one token, CYBER, after the Cyber network reported unexpected minting and about 5.21 million tokens left its bridge, most of them sold for about $968,000 in ether. On Nov 16, 2026, Lighter, an Ethereum-based crypto derivatives exchange, paused withdrawals and new liquidity pools after an attacker drained funds from one trader's account, then reopened deposits and withdrawals later that day once its Security Council turned off the 'Guardian' safety mode; Lighter said it returned about $5 million in USDC to the trader. Its postmortem blamed API keys leaked through the trader's own custom signing software, not Lighter's code, and on-chain analysts estimated the amount taken at about $10.4 million to $15.5 million. In South Korea, Gopax, which halted trading, deposits and withdrawals on Nov 6 after hacking threats, was still shut on Nov 19 with no restart date; the Seoul Economic Daily reported that holders of 24 tokens that, among South Korea's major exchanges, trade only on Gopax have no domestic venue to sell them, and some barely trade abroad; it postponed planned final trading of five tokens being delisted, and data a lawmaker obtained from the Financial Supervisory Service showed a separate Sept 8 data breach had exposed the personal information of 2,009 people, up from the 9 Gopax first reported. Earlier: Brazil's Nubank and Mercado Pago paused some crypto transfers on Nov 6 after problems at outside providers; Uphold said withdrawal delays that began around Nov 4 came from a disruption at an outside transaction-monitoring partner, and its status page showed them mostly resolved by Nov 10; Binance, hacked for about $6.3 billion on Oct 29, has reopened withdrawals in phases since Nov 1; and Brazil's Mercado Bitcoin halted withdrawals Nov 2 after about $40 million was drained.",
    "summary": "These were company decisions after thefts, threats or vendor failures, not government limits on customers' money. Binance's pause after the October hack lasted about four weeks for some networks, while Lighter's lasted only part of a day; Binance said it would cover losses, and Binance is Gopax's majority shareholder. Stablecoin issuers Tether and Circle froze coins stolen from Binance (more than $1.56 billion and more than $800 million, CoinDesk reported), which shows the freeze ability that U.S. rules will require issuers to have for lawful orders. A BitOK study reported by CoinDesk on Nov 27 found such freezes are seldom reversed: of the USDT targeted for freezing on Ethereum in the study's second year (to May 2026), 1.2% was later released, and victims can wait years and pay fees to get funds back; Tether says it has frozen more than $7 billion linked to illicit activity and reissued $1.28 billion to victims and law enforcement. The Brazil and Uphold delays show that a failure at an outside data or compliance vendor can stop transfers even when the platform itself isn't hacked. Binance.US, a separate U.S. platform, said it was not affected by the Binance hack. Since the Lighter incident, the exchange requires a wallet signature for transfers into public pools. On Nov 20, South Korea's Financial Supervisory Service told all 28 registered crypto firms to apply its emergency security guideline, and on Nov 23 it issued a letter letting exchanges block deposits and withdrawals for up to 12 hours on a suspected hack (both tracked under Around the world); we found no report of a Gopax restart.",
    "control_type": "None",
    "affected": "Sector or group",
@@ -3539,10 +3546,24 @@
    "why_it_matters": "Withdrawal pauses at big platforms can spread fear and claims that capital controls are starting. The stablecoin freezes show how quickly issuers can block coins, an ability U.S. rules will soon require, and the Brazil cases show how one outside compliance vendor can halt transfers at several firms.",
    "why_it_might_not": "These were private platforms' own security or vendor problems, mostly short and now largely reversed; no government order limited customers' withdrawals, and Gopax said it paused on regulators' advice after threats against it, not under a legal limit.",
    "next_milestone": {
-    "what": "Gopax reopens withdrawals for the remaining 38 paused coins and all buy orders, in stages (no dates set)",
+    "what": "Brasil Bitcoin reopens and reports losses (no date given)",
     "date": null
    },
    "sources": [
+    {
+     "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+     "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+     "publisher": "Cointelegraph",
+     "date": "2026-12-29",
+     "primary": false
+    },
+    {
+     "title": "Brazilian crypto exchange Brasil Bitcoin halts operations after suspected $6.7 million hack",
+     "url": "https://cryptobriefing.com/brasil-bitcoin-halts-operations-suspected-hack/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-29",
+     "primary": false
+    },
     {
      "title": "Gopax partially resumes crypto transfers, trading still suspended",
      "url": "https://en.sedaily.com/finance/2026/12/28/gopax-partially-resumes-crypto-transfers-trading-still",
@@ -3731,8 +3752,8 @@
     "source_url": "https://www.channelnewsasia.com/business/binance-says-withdrawal-recovery-work-complete-after-63-billion-crypto-heist-6585911"
    },
    "first_seen": "2026-11-06",
-   "last_change": "2026-12-28",
-   "status": "EASED",
+   "last_change": "2026-12-29",
+   "status": "EXPANDED",
    "open": true,
    "status_history": [
     {
@@ -3769,10 +3790,15 @@
      "date": "2026-12-28",
      "status": "EASED",
      "stage": "In effect"
+    },
+    {
+     "date": "2026-12-30",
+     "status": "EXPANDED",
+     "stage": "In effect"
     }
    ],
-   "updated_on": "2026-12-28",
-   "plain": "Gopax, a crypto trading site in South Korea, let people move and sell some coins again on Dec 28 after a 52-day pause over hacking threats. Some coins still need a special request to take out."
+   "updated_on": "2026-12-30",
+   "plain": "Brasil Bitcoin, a crypto trading site in Brazil, shut its platform on Dec 29 after a suspected hack. This is a company step, not a government limit."
   },
   "h41-2026-11-05-discount-window": {
    "id": "h41-2026-11-05-discount-window",
@@ -8179,7 +8205,7 @@
    "headline": "FinCEN explains its November cyber intrusion in new FAQs and keeps the Dec 30 deadline for delayed bank reports; beneficial ownership reports are due Jan 15",
    "date": "2026-12-28",
    "org": "Financial Crimes Enforcement Network (FinCEN), U.S. Treasury; Federal Reserve, FDIC, OCC and NCUA",
-   "what_changed": "Update, Dec 28: FinCEN published FAQs on the service disruption. It said Treasury was notified of unusual activity in FinCEN's unclassified systems on Nov 18, that the threat actor is no longer in its systems, and that it found no evidence the access reached any law enforcement, regulatory or financial institution system. The bulk e-filing channel (SDTM) resumed on Dec 14; the Dec 30 deadline for delayed bank reports still stands; the BSA E-Filing website stayed secure throughout; and acknowledgments are delayed but filers need not resubmit. The ABA Banking Journal reported that the 314 portal, used for section 314(a) requests and geographic targeting order submissions, remained offline as of Dec 28. FinCEN said it does not intend to pursue enforcement against institutions acting in good faith over reasonable delays. Earlier: Update, Dec 23: FinCEN issued Order FIN-2026-R003, amending its earlier relief so that companies and individuals whose beneficial ownership reports or FinCEN ID updates fall due from Nov 18, 2026 through Jan 14, 2027 may file them by Jan 15, 2027; the Dec 30 deadline for banks' delayed Bank Secrecy Act reports is unchanged. Update, Dec 15: the ABA Banking Journal updated its report to say FinCEN's bulk e-filing channel is back online; the Dec 30 deadline for delayed filings is unchanged. Update, Dec 8: FinCEN said it is targeting Dec 14 to bring its bulk e-filing channel (Secure Direct Transfer Mode) back online, the ABA Banking Journal reported; the Dec 30 deadline for delayed filings is unchanged. On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
+   "what_changed": "Update, Dec 28: FinCEN published FAQs on the service disruption. Per the FAQs as summarized by a compliance publisher on Dec 29, section 314(a) responses, geographic targeting order reports and other submissions through its FI Portal that fall due from Nov 18, 2026 through Jan 7, 2027 are now due Jan 8, 2027, with no return date given for the portal. It said Treasury was notified of unusual activity in FinCEN's unclassified systems on Nov 18, that the threat actor is no longer in its systems, and that it found no evidence the access reached any law enforcement, regulatory or financial institution system. The bulk e-filing channel (SDTM) resumed on Dec 14; the Dec 30 deadline for delayed bank reports still stands; the BSA E-Filing website stayed secure throughout; and acknowledgments are delayed but filers need not resubmit. The ABA Banking Journal reported that the 314 portal, used for section 314(a) requests and geographic targeting order submissions, remained offline as of Dec 28. FinCEN said it does not intend to pursue enforcement against institutions acting in good faith over reasonable delays. Earlier: Update, Dec 23: FinCEN issued Order FIN-2026-R003, amending its earlier relief so that companies and individuals whose beneficial ownership reports or FinCEN ID updates fall due from Nov 18, 2026 through Jan 14, 2027 may file them by Jan 15, 2027; the Dec 30 deadline for banks' delayed Bank Secrecy Act reports is unchanged. Update, Dec 15: the ABA Banking Journal updated its report to say FinCEN's bulk e-filing channel is back online; the Dec 30 deadline for delayed filings is unchanged. Update, Dec 8: FinCEN said it is targeting Dec 14 to bring its bulk e-filing channel (Secure Direct Transfer Mode) back online, the ABA Banking Journal reported; the Dec 30 deadline for delayed filings is unchanged. On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
    "summary": "Neither the order nor the joint statement pauses anti-money-laundering duties: institutions must keep monitoring for suspicious transactions and can use FinCEN's hotline for urgent cases. FinCEN hasn't said when the intrusion began, who was behind it or whether any data was taken; forensic work continues, and FinCEN may modify or extend the order. News reports noted other recent intrusions at federal agencies, including an unclassified CIA and ODNI analysis system, but officials haven't linked them to FinCEN's incident. As of Nov 26, news reports said FinCEN's e-filing site still warned that some services may be unavailable, and FinCEN still hadn't said what was accessed.",
    "plain": "FinCEN, a Treasury office that gets bank reports, explained a hacking problem from November. It kept its new due dates. This does not limit anyone's money.",
    "control_type": "Visibility",
@@ -8192,8 +8218,8 @@
    "why_it_matters": "FinCEN receives the reports banks file about customers' large cash transactions and suspicious activity, the government's main window into how Americans move money. A breach could expose sensitive financial details, and the outage shows this reporting system can be interrupted.",
    "why_it_might_not": "It doesn't let anyone block or delay transactions: banks keep processing payments, and the relief only delays some filings until Dec 30. FinCEN hasn't said that any data was taken, and a person familiar with the matter said there was no evidence so far that its main report databases were breached.",
    "next_milestone": {
-    "what": "Delayed bank reports due Dec 30; delayed beneficial ownership reports and FinCEN ID updates due Jan 15, 2027 (FinCEN may extend)",
-    "date": "2026-12-30"
+    "what": "Delayed bank batch filings due Dec 30; FI Portal submissions (including 314(a) responses and geographic targeting order reports) due Jan 8, 2027; delayed beneficial ownership reports due Jan 15, 2027 (FinCEN may extend)",
+    "date": "2027-01-08"
    },
    "quote": {
     "text": "resulted in unauthorized access to a limited subset of its systems",
@@ -8212,6 +8238,13 @@
      "url": "https://bankingjournal.aba.com/2026/12/fincen-publishes-update-faqs-about-recent-system-outage/",
      "publisher": "ABA Banking Journal",
      "date": "2026-12-28",
+     "primary": false
+    },
+    {
+     "title": "FinCEN actor is out, FI Portal work is due January 8",
+     "url": "https://www.amldeck.com/blog/december-29-2026-fincen-actor-out-fi-portal-deadline-january-8",
+     "publisher": "AML Deck",
+     "date": "2026-12-29",
      "primary": false
     },
     {
@@ -8307,7 +8340,7 @@
     }
    ],
    "first_seen": "2026-11-25",
-   "updated_on": "2026-12-29",
+   "updated_on": "2026-12-30",
    "last_change": "2026-12-28",
    "status": "EASED",
    "status_history": [
@@ -10495,13 +10528,13 @@
    "id": "sc-act-257-guarantee-banking-act",
    "section": "counter_signal",
    "headline": "South Carolina's debanking law takes effect Dec 30: the largest banks and payment firms can't cut off customers for speech, religion or other non-risk reasons",
-   "date": "2026-06-30",
+   "date": "2026-12-30",
    "org": "State of South Carolina (Guarantee Banking Act, Act 257)",
-   "what_changed": "First recorded Dec 19 after a Dec 18 trade-group summary noted the law takes effect Dec 30, 2026. Signed June 30, 2026, it bars banks with more than $100 billion in assets and payment companies processing more than $100 billion a year from refusing, restricting or ending deposit, money-transmission or credit services for South Carolina residents and businesses based on protected religious exercise, speech or association, or other factors that aren't quantitative, impartial and risk-based. Customers can ask for reasons within 90 days and must get specific grounds within 30 days.",
+   "what_changed": "Update, Dec 30: the law took effect today as scheduled. First recorded Dec 19 after a Dec 18 trade-group summary noted the law takes effect Dec 30, 2026. Signed June 30, 2026, it bars banks with more than $100 billion in assets and payment companies processing more than $100 billion a year from refusing, restricting or ending deposit, money-transmission or credit services for South Carolina residents and businesses based on protected religious exercise, speech or association, or other factors that aren't quantitative, impartial and risk-based. Customers can ask for reasons within 90 days and must get specific grounds within 30 days.",
    "summary": "Banks may still act on default, inactivity, legal compliance, safety and soundness, profitability not driven by outside pressure, fraud or crime. Violations are treated as unfair or deceptive trade practices that the state Attorney General can pursue. The law adds to federal regulators' moves against 'reputation risk' debanking. The law's text was not read directly this run.",
    "control_type": "None",
    "affected": "Sector or group",
-   "stage": "Adopted",
+   "stage": "In effect",
    "tier": null,
    "signal_numbers": [],
    "direction": "Away from controls",
@@ -10509,8 +10542,8 @@
    "why_it_matters": "It limits big institutions' ability to cut people off from accounts and payments for non-financial reasons, a protection for access to money.",
    "why_it_might_not": "It covers only one state's residents and only the largest institutions, and banks keep broad grounds to close accounts for legal-compliance or risk reasons.",
    "next_milestone": {
-    "what": "Law takes effect",
-    "date": "2026-12-30"
+    "what": "First enforcement actions or court tests (none scheduled)",
+    "date": null
    },
    "sources": [
     {
@@ -10521,19 +10554,24 @@
      "primary": false
     }
    ],
-   "plain": "A new South Carolina law starts Dec 30. It stops the biggest banks and payment companies from closing people's accounts over their speech or religion.",
+   "plain": "A South Carolina law started Dec 30. It stops the biggest banks and payment companies from closing people's accounts over their speech or religion.",
    "first_seen": "2026-12-19",
-   "updated_on": "2026-12-19",
-   "status": "NEW",
+   "updated_on": "2026-12-30",
+   "status": "ADVANCED",
    "open": true,
    "status_history": [
     {
      "date": "2026-12-19",
      "status": "NEW",
      "stage": "Adopted"
+    },
+    {
+     "date": "2026-12-30",
+     "status": "ADVANCED",
+     "stage": "In effect"
     }
    ],
-   "last_change": "2026-06-30"
+   "last_change": "2026-12-30"
   },
   "intl-australia-metrics-redemption-limits-2026-12": {
    "id": "intl-australia-metrics-redemption-limits-2026-12",
@@ -11531,12 +11569,12 @@
   "intl-bank-cyberattack-shutdowns-2026-12": {
    "id": "intl-bank-cyberattack-shutdowns-2026-12",
    "section": "banking_stress",
-   "headline": "Cyberattacks shut digital banking at banks in Peru, Portugal, India and Cyprus; India's Saraswat Co-operative Bank pauses its digital channels on Dec 27 as Bank of Cyprus restores full service",
-   "date": "2026-12-28",
-   "org": "Interbank (Peru); Caixa Geral de Depósitos (Portugal); Bank of India; Bank of Cyprus; Saraswat Co-operative Bank (India)",
-   "what_changed": "New Dec 27-28: India's Saraswat Co-operative Bank, a Mumbai-based lender, put its digital channels on hold on Dec 27 after a cyber incident, covering retail and corporate mobile banking, internet banking and its website; PTI reported ATM withdrawals were also interrupted while branches kept operating, that the bank told the Reserve Bank of India and began a forensic audit, and that no customer accounts were affected. A senior official expected service back by the evening of Dec 28, and a Dec 28 Rediff headline reported digital services restored. Bank of Cyprus said on Dec 28 that all services suspended on Dec 27 were fully restored, that its investigation found no customer data breach or unauthorized transactions, and that the incident appeared to be part of a wider automated global attack campaign. An ETBFSI tally published Dec 28 counted at least nine Indian banks reporting cyber incidents in December, six of which temporarily suspended digital services; it also listed Karur Vysya Bank (Dec 26, mobile app briefly suspended) and Axis Bank (Dec 27, no disruption). Bank of India had still given no date to restore online fund transfers, new payee additions and QR payments as of Dec 27. Earlier: Bank of Cyprus suspended Web Banking, its Joey app and some insurance apps on Dec 27 after suspicious activity that may be linked to a cyberattack. From Dec 20, Peru's Interbank shut its channels after an attack, with transfers between banks back on Dec 22; Portugal's state-owned Caixa Geral de Depósitos suspended its website, app and online banking from Dec 19-20 and restored them on Dec 24; on Dec 24, Bank of India suspended online fund transfers, new payee additions and QR payments after a cyber incident involving some customers' credentials. India's CSB Bank also reported unauthorized transactions in some accounts on Dec 24 and has since restored its digital services.",
+   "headline": "Cyberattacks pause online banking at more banks abroad: Dutch public-sector lender BNG Bank goes offline from Dec 28, delaying some municipal welfare payments, and Maybank Singapore reports unauthorized transfers",
+   "date": "2026-12-29",
+   "org": "Interbank (Peru); Caixa Geral de Depósitos (Portugal); Bank of India; Bank of Cyprus; Saraswat Co-operative Bank (India); BNG Bank, NIBC and Ayvens Bank (Netherlands); Maybank Singapore",
+   "what_changed": "New Dec 28-29: In the Netherlands, BNG Bank, a public-sector bank whose customers are mainly municipalities, healthcare institutions and housing groups, took some systems offline on Dec 28 after a security incident, so customers could not enter or authorize payments in its online portal. Several municipalities said welfare benefits and living allowances were delayed, and Amsterdam found another way to pay. BNR reported on the evening of Dec 29 that BNG did not expect service back on Dec 30. Two other Dutch banks, NIBC and Ayvens Bank, restricted access to savings platforms after heightened cyber activity; NIBC restored most access on Dec 29. In Singapore, Maybank has restricted its web banking since Dec 25 after a cyber incident; it said about 1,160 customers were affected and 138 saw unauthorized transfers totaling about S$227,000 (CNA). India's Saraswat Co-operative Bank expected digital service back on Dec 28; full restoration still isn't confirmed. Earlier: New Dec 27-28: India's Saraswat Co-operative Bank, a Mumbai-based lender, put its digital channels on hold on Dec 27 after a cyber incident, covering retail and corporate mobile banking, internet banking and its website; PTI reported ATM withdrawals were also interrupted while branches kept operating, that the bank told the Reserve Bank of India and began a forensic audit, and that no customer accounts were affected. A senior official expected service back by the evening of Dec 28, and a Dec 28 Rediff headline reported digital services restored. Bank of Cyprus said on Dec 28 that all services suspended on Dec 27 were fully restored, that its investigation found no customer data breach or unauthorized transactions, and that the incident appeared to be part of a wider automated global attack campaign. An ETBFSI tally published Dec 28 counted at least nine Indian banks reporting cyber incidents in December, six of which temporarily suspended digital services; it also listed Karur Vysya Bank (Dec 26, mobile app briefly suspended) and Axis Bank (Dec 27, no disruption). Bank of India had still given no date to restore online fund transfers, new payee additions and QR payments as of Dec 27. Earlier: Bank of Cyprus suspended Web Banking, its Joey app and some insurance apps on Dec 27 after suspicious activity that may be linked to a cyberattack. From Dec 20, Peru's Interbank shut its channels after an attack, with transfers between banks back on Dec 22; Portugal's state-owned Caixa Geral de Depósitos suspended its website, app and online banking from Dec 19-20 and restored them on Dec 24; on Dec 24, Bank of India suspended online fund transfers, new payee additions and QR payments after a cyber incident involving some customers' credentials. India's CSB Bank also reported unauthorized transactions in some accounts on Dec 24 and has since restored its digital services.",
    "summary": "These are single-bank outages caused by attacks, not government limits: each bank paused some digital channels to protect accounts while branches, cards, ATMs or mobile apps largely kept working, and most services came back within hours to days. India has seen the most cases in December, including a reported fraud of 92.54 crore rupees (about $11 million) at Bank of Maharashtra through unauthorized corporate transfers. Portugal's central bank governor called the wave of attacks 'unprecedented' and, per local reporting, advised households to keep a small amount of cash at home, similar to Canada's Dec 15 preparedness advice. Cambodia's central bank has separately capped transfers between banks for two weeks over cyber risks (tracked).",
-   "plain": "Hackers caused banks in Peru, Portugal, India and Cyprus to pause some online banking. Another bank in India did the same on Dec 27. Cyprus fixed its service on Dec 28, and no government limit was set.",
+   "plain": "Hackers led more banks abroad to pause online banking. In the Netherlands, some welfare payments were late. These are bank safety steps, not government limits.",
    "control_type": "Friction",
    "affected": "Named parties",
    "stage": "In effect",
@@ -11552,6 +11590,34 @@
     "date": null
    },
    "sources": [
+    {
+     "title": "Problemen BNG Bank niet verholpen: ook woensdag geen herstel van dienstverlening verwacht",
+     "url": "https://www.bnr.nl/nieuws/economie/10617859/problemen-bng-bank-niet-verholpen-ook-woensdag-geen-herstel-van-dienstverlening-verwacht",
+     "publisher": "BNR Nieuwsradio",
+     "date": "2026-12-29",
+     "primary": false
+    },
+    {
+     "title": "Dutch Bank Security Incident Delays Welfare Payments",
+     "url": "https://insight.tmcnet.com/insight/dutch-bank-security-incident-delays-welfare-payments-280803",
+     "publisher": "TMC Insight",
+     "date": "2026-12-29",
+     "primary": false
+    },
+    {
+     "title": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
+     "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+     "publisher": "CNA",
+     "date": "2026-12-28",
+     "primary": false
+    },
+    {
+     "title": "Update on Temporary Banking Service Disruption and Restrictions",
+     "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+     "publisher": "Maybank Singapore",
+     "date": "2026-12-27",
+     "primary": true
+    },
     {
      "title": "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services",
      "url": "https://bfsi.economictimes.indiatimes.com/articles/at-least-9-banks-report-cyber-incidents-in-december-6-temporarily-suspend-digital-services/137104098",
@@ -11645,8 +11711,8 @@
     }
    ],
    "first_seen": "2026-12-26",
-   "updated_on": "2026-12-29",
-   "last_change": "2026-12-28",
+   "updated_on": "2026-12-30",
+   "last_change": "2026-12-29",
    "status": "EXPANDED",
    "open": true,
    "status_history": [
@@ -11662,6 +11728,11 @@
     },
     {
      "date": "2026-12-28",
+     "status": "EXPANDED",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-30",
      "status": "EXPANDED",
      "stage": "In effect"
     }
@@ -11783,6 +11854,75 @@
      "date": "2026-12-29",
      "status": "NEW",
      "stage": "Talk"
+    }
+   ],
+   "open": true
+  },
+  "cexio-withdrawal-pause-2026-12": {
+   "id": "cexio-withdrawal-pause-2026-12",
+   "section": "banking_stress",
+   "headline": "Crypto exchange CEX.IO, licensed in most U.S. states, pauses all withdrawals and deposits on Dec 29 after 'unusual activity' on one of its systems",
+   "date": "2026-12-29",
+   "org": "CEX.IO (private crypto exchange)",
+   "what_changed": "New Dec 29: CEX.IO's status page listed crypto and regular-money transactions as 'under maintenance' from about 3:23 AM Eastern. At 10:30 AM Eastern the company said it had detected unusual activity on one of its systems and, as a precaution, paused all processing on the platform, including withdrawals. Crypto and card deposits and withdrawals are paused; logins and trading stay open. Incoming deposits stay queued until processing restarts. Its help-center notice, updated Dec 30, says funds and personal data are safe and gives no restart date.",
+   "summary": "This is a company's own security pause, not a government order or rule. CEX.IO has not named the system involved, said whether anyone got in, or reported any losses; one news report found no independent confirmation of its statement that funds are safe. A consumer explainer notes its U.S. arm lists licenses in 38 states and Washington, D.C., and that crypto held there isn't covered by FDIC or SIPC insurance. It is one of several crypto platform pauses after hacks this season.",
+   "plain": "CEX.IO, a crypto trading site used in the U.S., paused all withdrawals on Dec 29 after spotting odd activity. This is a company safety step, not a government limit.",
+   "control_type": "None",
+   "affected": "Named parties",
+   "stage": "In effect",
+   "tier": null,
+   "signal_numbers": [],
+   "direction": "Neutral",
+   "evidence": "Credible reporting",
+   "why_it_matters": "It shows customers of a U.S.-licensed money platform can be cut off from their funds for an open-ended period by a security problem, and pauses like this can feed rumors of wider limits.",
+   "why_it_might_not": "No regulator ordered it, it covers one company's customers, banks are not involved, and similar exchange pauses this season (Binance, Gopax) ended once systems were secured.",
+   "next_milestone": {
+    "what": "CEX.IO restarts withdrawals and explains the incident (no date given)",
+    "date": null
+   },
+   "quote": {
+    "text": "As a precaution, we've paused all processing on the platform, including withdrawals",
+    "source_url": "https://crypto.news/cex-io-withdrawals-suspended-unusual-activity/"
+   },
+   "sources": [
+    {
+     "title": "Transactions are under maintenance (December 29, 2026)",
+     "url": "https://support.cex.io/en/articles/19293757-transactions-are-under-maintenance-december-29-2026",
+     "publisher": "CEX.IO Help Centre",
+     "date": "2026-12-30",
+     "primary": true
+    },
+    {
+     "title": "CEX.IO withdrawals suspended after exchange detects unusual activity",
+     "url": "https://crypto.news/cex-io-withdrawals-suspended-unusual-activity/",
+     "publisher": "crypto.news",
+     "date": "2026-12-29",
+     "primary": false
+    },
+    {
+     "title": "CEX.IO pauses all processing and withdrawals after detecting unusual system activity",
+     "url": "https://exchange.news/news/cexio-pauses-all-processing-and-withdrawals-unusual-activity-december-29-2026/",
+     "publisher": "exchange.news",
+     "date": "2026-12-29",
+     "primary": false
+    },
+    {
+     "title": "CEX.IO pauses withdrawals and deposits after unusual activity. What US customers should do",
+     "url": "https://thecryptoguide.org/blog/cex-io-withdrawals-paused-unusual-activity-what-us-customers-should-do/",
+     "publisher": "The Crypto Guide",
+     "date": "2026-12-29",
+     "primary": false
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "updated_on": "2026-12-30",
+   "last_change": "2026-12-29",
+   "status": "NEW",
+   "status_history": [
+    {
+     "date": "2026-12-30",
+     "status": "NEW",
+     "stage": "In effect"
     }
    ],
    "open": true
@@ -12012,35 +12152,51 @@
   {
    "date": "2026-12-29",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-30",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; today's only new item is a viral rumor of a 2027 bank account limit, which official rules do not support.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18, and the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders has cleared White House review (Dec 16) and still awaits publication; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment rule must be final by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so these count toward YELLOW, not ORANGE. Nothing raises it: today's Federal Register list has no rule on limits, FinCEN's Dec 28 FAQs only explain its own systems outage, no tracked bill on transfers abroad has moved, and the new bank-limit rumor is commentary, which can't raise the level.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. One item is flagged: viral videos asking whether a new limit on bank accounts, such as a '$500 IRS checking account limit,' starts in 2027 (new claim, rated No proof). Also checked: FinCEN's Dec 28 FAQs on its November cyber intrusion keep the Dec 30 deadline for delayed bank reports and say its 314 portal is still offline (no limits); private credit funds' December results show Ares's ASIF paid about 42% of requests (filed Dec 28) as withdrawal pressure eases; an Indian trade tally dated Dec 29 repeats that at least nine banks there reported cyber incidents in December, with Saraswat Co-operative Bank's full restoration not yet confirmed; Cambodia's $500 cap for personal accounts still runs to 8:00 AM Jan 8, and its central bank extended the interim administrator of one small commercial bank to Jan 31 (no withdrawal limit reported); the Federal Register list for Dec 29 has only routine Treasury, OFAC, FDIC and Fed notices, including a Fiscal Service form for requesting payment by check; no new FDIC bank failure (seven in 2026); Treasury, OFAC, the Fed, FDIC, OCC, SEC, CFPB, CFTC and the White House posted no new action on limits. Glenn Beck's Dec 28 show had a guest host and covered foreign policy, with no new claim about limits. Checked as of about 7:20 AM EST on Tuesday, Dec 29.",
-  "flags_lede": "What's new or changed since the previous report on Dec 28, 2026.",
+  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; today's new items are company security pauses at crypto exchanges, including the U.S.-licensed CEX.IO, and more bank cyber outages abroad, none ordered by a government.",
+  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18 (Treasury's state-regime rule is published today), and the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders has cleared White House review (Dec 16) and still awaits publication; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment rule must be final by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so these count toward YELLOW, not ORANGE. Nothing raises it: the Federal Register filing for Dec 30 has no rule on limits, CEX.IO's pause is one company's security step rather than a government order, no tracked bill on transfers abroad has moved, and no new commentary claim was found.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Four items are flagged: crypto exchange CEX.IO, licensed in most U.S. states, paused all withdrawals and deposits on Dec 29 after unusual activity (new, company step); Brazil's Brasil Bitcoin shut its platform after a suspected $6.7 million hack (expanded); Dutch public-sector lender BNG Bank went offline from Dec 28, delaying some municipal welfare payments, and Maybank Singapore reported unauthorized transfers (expanded); and South Carolina's law limiting debanking by the largest banks and payment firms took effect today (advanced, good news). Also checked: FinCEN's Dec 28 FAQs also move FI Portal submissions, including 314(a) responses and geographic targeting order reports, to Jan 8 (no limits); Treasury's GENIUS Act state-regime rule is published in the Federal Register today; the Dec 30 Federal Register filing otherwise has only routine items, including an OCC bank-appeals rule and an IRS Trump Accounts contribution rule; the Fed's Dec 28 balance sheet shows primary credit of about $9.1 billion with no emergency lending; no new FDIC bank failure (seven in 2026); Treasury, OFAC, the Fed, FDIC, SEC, CFPB, CFTC and the White House posted no new action on limits. Iran's central bank governor on Dec 29 described a new self-declaration system for foreign currency and settled cases for exporters who had not repatriated earnings (no new limit on individuals). Glenn Beck's Dec 29 show had a guest host and covered war powers and AI, with no new claim about limits. Checked as of about 7:25 AM EST on Wednesday, Dec 30.",
+  "flags_lede": "What's new or changed since the previous report on Dec 29, 2026.",
   "flags": [
    {
-    "id": "claim-2027-bank-account-limit-rumor-2026-12",
+    "id": "cexio-withdrawal-pause-2026-12",
     "movement": "NEW"
+   },
+   {
+    "id": "crypto-exchange-withdrawal-pauses-2026-11",
+    "movement": "EXPANDED"
+   },
+   {
+    "id": "intl-bank-cyberattack-shutdowns-2026-12",
+    "movement": "EXPANDED"
+   },
+   {
+    "id": "sc-act-257-guarantee-banking-act",
+    "movement": "ADVANCED"
    }
   ],
-  "sources_checked_through": "2026-12-29T07:20:00-05:00",
-  "refreshed_at": "2026-12-29T06:21:25-06:00",
+  "sources_checked_through": "2026-12-30T07:25:00-05:00",
+  "refreshed_at": "2026-12-30T06:22:21-06:00",
   "plain": {
-   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Today we checked a rumor about bank limits and found no proof.",
-   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money, and the new rumor about 2027 bank limits is not backed by any rule.",
+   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Today a crypto trading site paused withdrawals on its own after a safety scare.",
+   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money. The new pauses were safety steps by single companies.",
    "watch": [
     "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
     "Limits on how much cash people can take out of the bank, or caps on sending money between banks.",
     "Rules that keep people from their own savings for old age, or make those savings buy government bonds."
    ],
-   "changes_lede": "There is one change. Videos asked about a new bank limit in 2027, and we found no rule like that."
+   "changes_lede": "There are four changes. Two crypto sites and some banks abroad paused service after hacks. A new state law that helps bank customers started."
   },
   "layout": "v2-plain-first"
  },
@@ -12106,7 +12262,7 @@
   },
   {
    "date": "2027-01-05",
-   "what": "Last of the private credit funds' fourth-quarter withdrawal offers closes (Carlyle); KKR closes Dec 30 and Blue Owl and Barings Dec 31",
+   "what": "Last of the private credit funds' fourth-quarter withdrawal offers closes (Carlyle); Blue Owl and Barings close Dec 31",
    "item_id": "private-credit-withdrawal-caps-2026-q4",
    "url": "https://www.crowdfundedwealth.com/articles/private-credit-fund-redemptions-tracker-2026"
   },
@@ -12120,6 +12276,12 @@
    "what": "Cambodia's temporary cap on transfers between banks from personal accounts ends unless extended (computed: two weeks from Dec 25; business merchant accounts exempted Dec 26)",
    "item_id": "intl-cambodia-nbc-transfer-cap-2026-12",
    "url": "https://english.news.cn/asiapacific/20261224/28a89e08709746f094332033b248d03a/c.html"
+  },
+  {
+   "date": "2027-01-08",
+   "what": "Deadline for FinCEN FI Portal submissions delayed by its systems disruption, including 314(a) responses and geographic targeting order reports due Nov 18-Jan 7 (per Dec 28 FAQs)",
+   "item_id": "fincen-fin-2026-r002",
+   "url": "https://www.fincen.gov/news/news-releases/frequently-asked-questions-regarding-service-disruption"
   },
   {
    "date": "2027-01-09",
@@ -12369,337 +12531,337 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Dec 28 regular filing (121 documents, for Dec 29) reviewed: routine Treasury, OFAC, Fiscal Service, IRS, FDIC, Fed, NCUA and SEC notices and rules; nothing on limits. A Fiscal Service form for requesting federal payment by check is routine paperwork tied to the paper-check rule.",
-   "last_success": "2026-12-29"
+   "note": "Dec 29 regular filing (for Dec 30) reviewed: Treasury's GENIUS Act state-regime rule (tracked), an OCC bank-appeals rule, IRS Trump Accounts contribution and tax rules; nothing on limits. FederalRegister.gov said the Dec 30 issue was delayed.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
    "note": "Site searches found no new FinCEN, Fed, FDIC or OCC rule on limits; the FinCEN/OFAC stablecoin rule still awaits publication.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
-   "note": "Review list reached but truncated; site search confirms Treasury's GENIUS Act state-regime rule concluded Dec 22 (already tracked); no new Treasury or banking-agency conclusions found.",
-   "last_success": "2026-12-29"
+   "note": "Site search shows FinCEN's stablecoin customer identification rule (1506-AB74) still pending since Dec 15; no new Treasury or banking-agency conclusions found.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
-   "note": "Landing page only; no new agenda edition.",
-   "last_success": "2026-12-29"
+   "note": "No new agenda edition found.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
-   "note": "Home page shows no new Treasury or banking-agency docket on limits.",
-   "last_success": "2026-12-29"
+   "note": "No new Treasury or banking-agency docket on limits found.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "Newest is still the Dec 23 GENIUS Act final rule; nothing on limits.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "No change; the final COINS Act rule is due by Mar 13, 2027.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Newest listed action still Dec 18; a Dec 29 sanctions notice is routine.",
-   "last_success": "2026-12-29"
+   "note": "Newest listed action still Dec 18; Dec 28-29 Federal Register sanctions notices are routine.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "New Dec 28 FAQs on the service disruption (tracked item updated); nothing on limits.",
-   "last_success": "2026-12-29"
+   "note": "Newest item still the Dec 28 FAQs; their FI Portal deadline of Jan 8 added to the tracked outage item. Nothing on limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
-   "note": "FSOC page not refreshed in the index; no FSOC release found since Dec 10.",
-   "last_success": "2026-12-29"
+   "note": "No FSOC release found since the Dec 10 meeting readout.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "No new remarks on stablecoins, payments or capital flows.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
    "note": "Newest release still Dec 21; nothing on limits.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
    "note": "No new speeches on payments, stablecoins or limits.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "November 2026 report is the latest.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
-   "status": "Partial",
-   "note": "Current release shown is Dec 17 (primary credit about $8.7 billion); the holiday-week release could not be confirmed. No sign of emergency lending.",
-   "last_success": "2026-12-29"
+   "status": "Checked",
+   "note": "Dec 28 release: primary credit about $9.1 billion (week average), no emergency facility lending.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Dec 28: comment period extended on an IT-exam request for information and November enforcement actions; nothing on limits.",
-   "last_success": "2026-12-29"
+   "note": "Dec 29: annual CRA asset-size thresholds (routine); nothing on limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Partial",
-   "note": "List page cached; press releases show no failure after United Fidelity Bank (Nov 27). Seven failures in 2026.",
-   "last_success": "2026-12-29"
+   "note": "2026 failures page still shows seven failures; no failure after United Fidelity Bank (Nov 27).",
+   "last_success": "2026-12-30"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
-   "note": "Newest is still FIL-82-2026 (Dec 18, disaster relief).",
-   "last_success": "2026-12-29"
+   "note": "No new letter on limits found.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
-   "note": "Dec 28 bulletin on Community Reinvestment Act asset thresholds is routine; nothing on limits.",
-   "last_success": "2026-12-29"
+   "note": "Dec 29 bulletin 2026-69 finalizes the bank appeals process rule (routine); nothing on limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
    "note": "Newest is the Dec 21 fraud case; nothing on fund redemptions or liquidity.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "No new release on limits.",
-   "last_success": "2026-12-29"
+   "note": "Only a December mortgage-servicing rule in law-firm alerts; nothing on limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "Newest items Dec 22, already logged; nothing on limits.",
-   "last_success": "2026-12-29"
+   "note": "A court stayed CFTC approvals of single-stock perpetual futures on Dec 29 (not a limit on money); nothing on limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Newest is still the Dec 24 offshoring memorandum (tracked); nothing limiting how people use or move money.",
-   "last_success": "2026-12-29"
+   "note": "Newest is still the Dec 24 offshoring memorandum (tracked); Dec 29 actions concern veterans and Cuba military strikes, not money movement.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
    "note": "No new bills on transfers abroad or capital controls; the 119th Congress ends Jan 3.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
    "note": "No hearings or markups after Dec 2.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Checked",
-   "note": "Recent releases cover export controls; nothing on money limits.",
-   "last_success": "2026-12-29"
+   "note": "No hearings after Dec 17; nothing on money limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Checked",
-   "note": "Dec 28 decisions on CFTC and CFPB rules are routine; no new reports on payments or banking limits.",
-   "last_success": "2026-12-29"
+   "note": "No new reports on payments or banking limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Not checked",
-   "note": "Site search returned no results; nothing could be confirmed today.",
+   "note": "Site search returned only the September GENIUS Act report; nothing new could be confirmed.",
    "last_success": "2026-12-28"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Checked",
-   "note": "New Jersey's crypto ATM ban (S2141) still awaits the governor; Texas prefiled bills unchanged; South Carolina's debanking law takes effect Dec 30.",
-   "last_success": "2026-12-29"
+   "note": "South Carolina's debanking law took effect Dec 30; New Jersey's crypto ATM ban (S2141) still awaits the governor; Texas prefiled bills unchanged.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
-   "note": "Publications page cached; searches found no new paper on capital flow measures since earlier tracked work.",
-   "last_success": "2026-12-29"
+   "note": "Searches found only earlier 2026 working papers on capital flow measures and stablecoin flows; nothing new.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Partial",
-   "note": "Home page cached; searches found only secondary explainers on tokenised money; nothing on limits for individuals.",
-   "last_success": "2026-12-29"
+   "note": "Searches found only secondary explainers on tokenised money; nothing on limits for individuals.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
-   "note": "No new items on limits for individuals.",
-   "last_success": "2026-12-29"
+   "note": "Newest items are the Dec 9 tokenisation remarks; nothing on limits for individuals.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Partial",
-   "note": "Home page shows no new publication on payment transparency.",
-   "last_success": "2026-12-29"
+   "note": "No new publication on payment transparency found.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Partial",
-   "note": "Page cached; no change to the holding-limit plan since the Dec 10 political deal.",
-   "last_success": "2026-12-29"
+   "note": "No change to the holding-limit plan since the Dec 10 political deal.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
-   "note": "Page cached; the promised 2026 decision still has not been announced.",
-   "last_success": "2026-12-29"
+   "note": "The promised 2026 decision still has not been announced.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "Newest item is the Dec 23 summary of deliberations; no new statement on cash demand.",
-   "last_success": "2026-12-29"
+   "note": "No new statement on cash demand.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Partial",
-   "note": "Page cached; nothing on withdrawal limits.",
-   "last_success": "2026-12-29"
+   "note": "December domestic stability buffer note is routine; nothing on withdrawal limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Checked",
    "note": "No new update found.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
-   "note": "Papers page reached; no new paper on capital controls or bank runs found.",
-   "last_success": "2026-12-29"
+   "note": "No new paper on capital controls or bank runs found.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Newest posts Dec 23-24 cover taxes and trade; nothing on money limits.",
-   "last_success": "2026-12-29"
+   "note": "Newest related work is the Dec 15 piece on financial surveillance (already reviewed); nothing new on limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Partial",
-   "note": "Center page cached; a Dec 22 piece on financing the U.S. current account deficit proposes no limits.",
-   "last_success": "2026-12-29"
+   "note": "No new related work found.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
-   "note": "Dec 22-23 pieces on France and an AI bubble propose no capital controls.",
-   "last_success": "2026-12-29"
+   "note": "No new pieces proposing capital controls.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
-   "note": "Home page cached; no related work found.",
-   "last_success": "2026-12-29"
+   "note": "No related work found.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "No related work found.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "Dec 24 statement on the OCC's stablecoin operational backstop requirement concerns issuers, not limits on holders.",
-   "last_success": "2026-12-29"
+   "note": "No new statement on limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
-   "status": "Checked",
-   "note": "Nothing new on money limits.",
-   "last_success": "2026-12-29"
+   "status": "Partial",
+   "note": "Searches returned no new posts.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Checked",
-   "note": "Recent alerts cover the GENIUS Act rules; no circulating drafts on money limits.",
-   "last_success": "2026-12-29"
+   "note": "Dec 29 year-end BSA/AML and bank regulatory roundups cover known items; no circulating drafts on money limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "Channel page cached; podcast listings show a Dec 28 guest-hosted show on foreign policy; no new specific claim about limits.",
-   "last_success": "2026-12-29"
+   "note": "Podcast listings and transcript show a Dec 29 guest-hosted show on war powers and AI; no new specific claim about limits.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "glennbeck.com",
@@ -12713,28 +12875,28 @@
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
    "note": "No final regulations found; the 1% tax on cash-funded transfers continues.",
-   "last_success": "2026-12-29"
+   "last_success": "2026-12-30"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "Viral videos asking about a 2027 bank account limit added as a claim (No proof); other episodes repeat earlier warnings about banks and cyberattacks with no new specific claim.",
-   "last_success": "2026-12-29"
+   "note": "No new specific claim about U.S. limits; viral 2027 bank-limit videos already rated No proof.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No U.S. bank withdrawal limits. Indian cyber-incident tally (Dec 29) added as a source; Saraswat's full restoration unconfirmed. Cambodia extended interim administration of one small bank to Jan 31 (not added; no withdrawal limit reported).",
-   "last_success": "2026-12-29"
+   "note": "No U.S. bank withdrawal limits. New: CEX.IO paused withdrawals Dec 29 (new item); Brasil Bitcoin shut after a suspected hack; BNG Bank (Netherlands) and Maybank Singapore cyber outages added.",
+   "last_success": "2026-12-30"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "No new currency measures. Cambodia's cap for personal accounts unchanged to Jan 8; Iran searches found only earlier tracked steps.",
-   "last_success": "2026-12-29"
+   "note": "No new currency limits. Cambodia's cap for personal accounts unchanged to Jan 8; Iran's Dec 29 currency self-declaration system concerns exporters' earnings.",
+   "last_success": "2026-12-30"
   }
  ],
  "raise_level_triggers": [
@@ -12764,7 +12926,7 @@
   "A rule or law that makes receiving federal payments depend on government-run accounts or digital wallets with spending conditions, or that limits how federal payment recipients may withdraw or move those funds.",
   "A bill or proposal that caps or adds new limits on retirement-account balances, withdrawals or rollovers, going beyond the GAO's Dec 17 study of tax-break caps in other countries.",
   "A U.S. rule or bill that caps or delays the use of money received at night, on weekends or on holidays, as Brazil's central bank will from Mar 1, 2027, rather than case-by-case fraud holds.",
-  "A U.S. regulator or bank group capping or pausing ordinary transfers across many banks in response to cyberattacks, as Cambodia's central bank did from Dec 25, rather than case-by-case fraud holds at one firm.",
+  "A U.S. regulator or bank group capping or pausing ordinary transfers across many banks in response to cyberattacks, as Cambodia's central bank did from Dec 25, rather than one firm's own security pause such as CEX.IO's on Dec 29.",
   "U.S. banks or regulators limiting cash withdrawals across many branches after a cyber warning or outage, beyond brief local shortages of particular bills like those at some Canadian branches in December 2026.",
   "An executive order or rule following the Dec 24 offshoring memorandum that limits companies' or individuals' investments or transfers abroad, rather than only federal contractors' hiring.",
   "The published FinCEN/OFAC stablecoin rule allowing freezes without a lawful order tied to specific coins, or reaching ordinary holders' transfers broadly."
