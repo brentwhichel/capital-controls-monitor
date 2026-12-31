@@ -7,7 +7,7 @@
    "headline": "Stablecoin freeze power: White House review of FinCEN and OFAC's final rule requiring issuers to be able to block, freeze and reject transactions is finished; publication is next",
    "date": "2026-12-16",
    "org": "FinCEN and OFAC (Treasury)",
-   "what_changed": "The White House Office of Information and Regulatory Affairs (OIRA) concluded its review of FinCEN and OFAC's final rule on anti-money-laundering and sanctions compliance programs for permitted payment stablecoin issuers (RIN 1506-AB73) on Dec 16, 2026, marking it 'Consistent with Change', meaning the text was revised during review. The rule has not yet been published in the Federal Register and its final text is not public. Our reports from Dec 16 to Dec 25 wrongly said it was still under review; the conclusion is posted on reginfo.gov. Earlier: OIRA received the final rule on Nov 18, 2026. The April 2026 proposal (91 FR 18582; docket FINCEN-2026-0100), whose comment period closed June 9, would treat issuers as financial institutions under the Bank Secrecy Act and require AML and sanctions compliance programs, including the technical ability to block, freeze and reject transactions.",
+   "what_changed": "Note, Dec 31: the White House review list also shows the FDIC's own final rule on anti-money-laundering and sanctions standards for FDIC-supervised stablecoin issuers (RIN 3064-AG29) pending since Dec 15; the FinCEN/OFAC rule was still not published in the Federal Register as of Dec 31. The White House Office of Information and Regulatory Affairs (OIRA) concluded its review of FinCEN and OFAC's final rule on anti-money-laundering and sanctions compliance programs for permitted payment stablecoin issuers (RIN 1506-AB73) on Dec 16, 2026, marking it 'Consistent with Change', meaning the text was revised during review. The rule has not yet been published in the Federal Register and its final text is not public. Our reports from Dec 16 to Dec 25 wrongly said it was still under review; the conclusion is posted on reginfo.gov. Earlier: OIRA received the final rule on Nov 18, 2026. The April 2026 proposal (91 FR 18582; docket FINCEN-2026-0100), whose comment period closed June 9, would treat issuers as financial institutions under the Bank Secrecy Act and require AML and sanctions compliance programs, including the technical ability to block, freeze and reject transactions.",
    "summary": "Under the GENIUS Act (P.L. 119-27), an issuer may issue payment stablecoins only if it can technically comply with lawful orders to seize, freeze, burn or block its coins. The proposal would make that part of ongoing compliance programs: customer identification, suspicious-activity and currency-transaction reporting, sanctions screening, and the ability to block or freeze. OIRA review is normally the last step before a final rule is published. The Act set July 18, 2026 as the deadline for these rules, and because OIRA doesn't post the text under review, any changes from the proposal aren't known yet. Some industry write-ups said freezes would reach tokens traded between holders, but the Act exempts direct person-to-person and self-custody transfers, so that claim isn't supported. Coin Center separately objected (Aug 21) to applying customer-ID rules to secondary-market transactions. On Nov 2, Tether, which issues the USDT stablecoin, said it froze more than $1.5 billion in USDT within 30 minutes of an Oct 29 exchange hack that it said the FBI tied to North Korea; that was the company's own anti-theft step, not a government order, but it shows how fast an issuer can freeze coins. The FDIC's final GENIUS Act rule for the issuers it supervises reached OIRA the same day (tracked separately).",
    "control_type": "Prohibition",
    "affected": "Named parties",
@@ -107,7 +107,7 @@
      "stage": "Proposal"
     }
    ],
-   "updated_on": "2026-12-26",
+   "updated_on": "2026-12-31",
    "plain": "A Treasury rule would make stablecoin firms (companies that make digital dollars) able to freeze coins when the law says so. The White House finished its review on Dec 16. The rule comes out next."
   },
   "2026-16365": {
@@ -3528,11 +3528,11 @@
   "crypto-exchange-withdrawal-pauses-2026-11": {
    "id": "crypto-exchange-withdrawal-pauses-2026-11",
    "section": "banking_stress",
-   "headline": "Brazil's Brasil Bitcoin suspends platform access on Dec 29 after a suspected $6.7 million hack; South Korea's Gopax partly reopened on Dec 28 after a 52-day halt",
-   "date": "2026-12-29",
+   "headline": "Coinbase says a Dec 25 Solana deposit bug cost it $87.5 million of its own money and briefly paused Solana transfers; Brazil's Brasil Bitcoin stays offline after a suspected $6.7 million hack",
+   "date": "2026-12-30",
    "org": "Binance; Chainflip; Lighter; Gopax (South Korea); Mercado Bitcoin, Nubank and Mercado Pago (Brazil); Brasil Bitcoin (Brazil)",
    "who": "Private cryptocurrency exchanges and fintech apps",
-   "what_changed": "New Dec 29: Brazilian exchange Brasil Bitcoin, which says it has more than 700,000 customers, suspended access to its platform after suspicious outflows from its hot wallets that began about 08:15 UTC. Blockchain security firm Scam Sniffer estimated about $6.7 million moved out across 15 blockchains, nearly half in USDT on Tron. The exchange said on X that it is investigating with industry partners and authorities but did not confirm losses or give a reopening date. Cointelegraph noted it came less than three weeks after the exchange's first court-ordered proof-of-reserves report. Earlier: Update, Dec 28: South Korean exchange Gopax, which stopped deposits, app withdrawals and all trading on Nov 6 after a hacking threat (saying it acted on the financial authorities' recommendation), resumed deposits and withdrawals for some coins at 10:05 AM Korea time and let customers place sell orders again from 1:00 PM, reopening buy orders in batches. The Seoul Economic Daily reported that of 102 coins covered, 56 allow both deposits and withdrawals, 32 deposits only and 14 withdrawals only; Coinspeaker reported Gopax paused withdrawals of 38 other coins, including SOL and USDT, while it swaps their wallets, with no restart date, so those can only be withdrawn by manual request. Gopax published a Nov 30 audit showing won assets at 128.4% of customer money and coins matching about 100% of customer balances. Earlier: On Nov 26, 2026, Binance, the largest crypto exchange, said its 'withdrawal recovery work' was complete and that the withdrawal suspension from its Oct 29 security incident had been fully lifted; withdrawals are open on nearly all networks, and a small number of networks are paused for maintenance or planned upgrades that it says are unrelated. Reuters reported that Binance stopped all withdrawals for two days after the Oct 29 theft of about $6.3 billion, the largest crypto hack on record; it reopened them in stages from Nov 1, starting with bitcoin, and Binance said customers pulled a net $4.7 billion when withdrawals first reopened. Binance says it covered the stolen assets with about $6.34 billion of its own money, and Reuters reported that about $2.85 billion of the stolen funds have been frozen by the companies that issue them. Earlier: Chainflip Labs said in its Nov 23 incident report that it had begun returning liquidity providers' available balances to designated refund wallets on five networks (Solana, Arbitrum, Tron, BNB Chain and Polkadot Asset Hub), while assets in open positions may stay in their accounts; it gave no timetable for compensating losses, and we found no announcement that swaps had restarted. Chainflip's Nov 23 incident report said the Nov 21 thefts were authorized with valid vault signatures that its network never requested; it has replaced its signing keys, but swaps were still suspended with no restart date as of Nov 24, and it hasn't said how it will compensate those who lost funds. Binance, the largest crypto exchange, scheduled a pause of all crypto withdrawals for wallet maintenance starting 06:00 UTC on Nov 25 (12:00 AM CST), expected to last about an hour, with trading unaffected. Earlier: On Nov 21, Chainflip, a crypto exchange that swaps coins between blockchains, switched on its full safety mode, turning off deposits, withdrawals and swaps, after an attacker drained its vaults. Its Nov 23 incident report put the loss at about 133.3 bitcoin, 520 ether and about 4 million dollars in stablecoins, about $12.6 million and effectively the vaults' entire balance, and said the attacker appears to have exploited a memory-safety flaw in an outside networking library to take key shares from its validators; the investigation continues. Its offer to let the attacker keep 10% if the rest came back expired on Nov 23 with no return announced, and it had not announced a restart. On Nov 21, South Korean exchanges Upbit and Bithumb suspended deposits and withdrawals of one token, CYBER, after the Cyber network reported unexpected minting and about 5.21 million tokens left its bridge, most of them sold for about $968,000 in ether. On Nov 16, 2026, Lighter, an Ethereum-based crypto derivatives exchange, paused withdrawals and new liquidity pools after an attacker drained funds from one trader's account, then reopened deposits and withdrawals later that day once its Security Council turned off the 'Guardian' safety mode; Lighter said it returned about $5 million in USDC to the trader. Its postmortem blamed API keys leaked through the trader's own custom signing software, not Lighter's code, and on-chain analysts estimated the amount taken at about $10.4 million to $15.5 million. In South Korea, Gopax, which halted trading, deposits and withdrawals on Nov 6 after hacking threats, was still shut on Nov 19 with no restart date; the Seoul Economic Daily reported that holders of 24 tokens that, among South Korea's major exchanges, trade only on Gopax have no domestic venue to sell them, and some barely trade abroad; it postponed planned final trading of five tokens being delisted, and data a lawmaker obtained from the Financial Supervisory Service showed a separate Sept 8 data breach had exposed the personal information of 2,009 people, up from the 9 Gopax first reported. Earlier: Brazil's Nubank and Mercado Pago paused some crypto transfers on Nov 6 after problems at outside providers; Uphold said withdrawal delays that began around Nov 4 came from a disruption at an outside transaction-monitoring partner, and its status page showed them mostly resolved by Nov 10; Binance, hacked for about $6.3 billion on Oct 29, has reopened withdrawals in phases since Nov 1; and Brazil's Mercado Bitcoin halted withdrawals Nov 2 after about $40 million was drained.",
+   "what_changed": "Update, Dec 29-30: Coinbase, the largest U.S. crypto exchange, said attackers exploited a bug in how it processed Solana deposits on Dec 25, crediting fake deposits and withdrawing about $87.5 million of Coinbase's own funds. It paused Solana processing for about two hours (08:16 to 10:24 UTC), so customers' Solana sends and receives were delayed; it said no customer funds or accounts were affected and the bug is fixed. Brasil Bitcoin remained offline on Dec 30, with the stolen coins reported unmoved. New Dec 29: Brazilian exchange Brasil Bitcoin, which says it has more than 700,000 customers, suspended access to its platform after suspicious outflows from its hot wallets that began about 08:15 UTC. Blockchain security firm Scam Sniffer estimated about $6.7 million moved out across 15 blockchains, nearly half in USDT on Tron. The exchange said on X that it is investigating with industry partners and authorities but did not confirm losses or give a reopening date. Cointelegraph noted it came less than three weeks after the exchange's first court-ordered proof-of-reserves report. Earlier: Update, Dec 28: South Korean exchange Gopax, which stopped deposits, app withdrawals and all trading on Nov 6 after a hacking threat (saying it acted on the financial authorities' recommendation), resumed deposits and withdrawals for some coins at 10:05 AM Korea time and let customers place sell orders again from 1:00 PM, reopening buy orders in batches. The Seoul Economic Daily reported that of 102 coins covered, 56 allow both deposits and withdrawals, 32 deposits only and 14 withdrawals only; Coinspeaker reported Gopax paused withdrawals of 38 other coins, including SOL and USDT, while it swaps their wallets, with no restart date, so those can only be withdrawn by manual request. Gopax published a Nov 30 audit showing won assets at 128.4% of customer money and coins matching about 100% of customer balances. Earlier: On Nov 26, 2026, Binance, the largest crypto exchange, said its 'withdrawal recovery work' was complete and that the withdrawal suspension from its Oct 29 security incident had been fully lifted; withdrawals are open on nearly all networks, and a small number of networks are paused for maintenance or planned upgrades that it says are unrelated. Reuters reported that Binance stopped all withdrawals for two days after the Oct 29 theft of about $6.3 billion, the largest crypto hack on record; it reopened them in stages from Nov 1, starting with bitcoin, and Binance said customers pulled a net $4.7 billion when withdrawals first reopened. Binance says it covered the stolen assets with about $6.34 billion of its own money, and Reuters reported that about $2.85 billion of the stolen funds have been frozen by the companies that issue them. Earlier: Chainflip Labs said in its Nov 23 incident report that it had begun returning liquidity providers' available balances to designated refund wallets on five networks (Solana, Arbitrum, Tron, BNB Chain and Polkadot Asset Hub), while assets in open positions may stay in their accounts; it gave no timetable for compensating losses, and we found no announcement that swaps had restarted. Chainflip's Nov 23 incident report said the Nov 21 thefts were authorized with valid vault signatures that its network never requested; it has replaced its signing keys, but swaps were still suspended with no restart date as of Nov 24, and it hasn't said how it will compensate those who lost funds. Binance, the largest crypto exchange, scheduled a pause of all crypto withdrawals for wallet maintenance starting 06:00 UTC on Nov 25 (12:00 AM CST), expected to last about an hour, with trading unaffected. Earlier: On Nov 21, Chainflip, a crypto exchange that swaps coins between blockchains, switched on its full safety mode, turning off deposits, withdrawals and swaps, after an attacker drained its vaults. Its Nov 23 incident report put the loss at about 133.3 bitcoin, 520 ether and about 4 million dollars in stablecoins, about $12.6 million and effectively the vaults' entire balance, and said the attacker appears to have exploited a memory-safety flaw in an outside networking library to take key shares from its validators; the investigation continues. Its offer to let the attacker keep 10% if the rest came back expired on Nov 23 with no return announced, and it had not announced a restart. On Nov 21, South Korean exchanges Upbit and Bithumb suspended deposits and withdrawals of one token, CYBER, after the Cyber network reported unexpected minting and about 5.21 million tokens left its bridge, most of them sold for about $968,000 in ether. On Nov 16, 2026, Lighter, an Ethereum-based crypto derivatives exchange, paused withdrawals and new liquidity pools after an attacker drained funds from one trader's account, then reopened deposits and withdrawals later that day once its Security Council turned off the 'Guardian' safety mode; Lighter said it returned about $5 million in USDC to the trader. Its postmortem blamed API keys leaked through the trader's own custom signing software, not Lighter's code, and on-chain analysts estimated the amount taken at about $10.4 million to $15.5 million. In South Korea, Gopax, which halted trading, deposits and withdrawals on Nov 6 after hacking threats, was still shut on Nov 19 with no restart date; the Seoul Economic Daily reported that holders of 24 tokens that, among South Korea's major exchanges, trade only on Gopax have no domestic venue to sell them, and some barely trade abroad; it postponed planned final trading of five tokens being delisted, and data a lawmaker obtained from the Financial Supervisory Service showed a separate Sept 8 data breach had exposed the personal information of 2,009 people, up from the 9 Gopax first reported. Earlier: Brazil's Nubank and Mercado Pago paused some crypto transfers on Nov 6 after problems at outside providers; Uphold said withdrawal delays that began around Nov 4 came from a disruption at an outside transaction-monitoring partner, and its status page showed them mostly resolved by Nov 10; Binance, hacked for about $6.3 billion on Oct 29, has reopened withdrawals in phases since Nov 1; and Brazil's Mercado Bitcoin halted withdrawals Nov 2 after about $40 million was drained.",
    "summary": "These were company decisions after thefts, threats or vendor failures, not government limits on customers' money. Binance's pause after the October hack lasted about four weeks for some networks, while Lighter's lasted only part of a day; Binance said it would cover losses, and Binance is Gopax's majority shareholder. Stablecoin issuers Tether and Circle froze coins stolen from Binance (more than $1.56 billion and more than $800 million, CoinDesk reported), which shows the freeze ability that U.S. rules will require issuers to have for lawful orders. A BitOK study reported by CoinDesk on Nov 27 found such freezes are seldom reversed: of the USDT targeted for freezing on Ethereum in the study's second year (to May 2026), 1.2% was later released, and victims can wait years and pay fees to get funds back; Tether says it has frozen more than $7 billion linked to illicit activity and reissued $1.28 billion to victims and law enforcement. The Brazil and Uphold delays show that a failure at an outside data or compliance vendor can stop transfers even when the platform itself isn't hacked. Binance.US, a separate U.S. platform, said it was not affected by the Binance hack. Since the Lighter incident, the exchange requires a wallet signature for transfers into public pools. On Nov 20, South Korea's Financial Supervisory Service told all 28 registered crypto firms to apply its emergency security guideline, and on Nov 23 it issued a letter letting exchanges block deposits and withdrawals for up to 12 hours on a suspected hack (both tracked under Around the world); we found no report of a Gopax restart.",
    "control_type": "None",
    "affected": "Sector or group",
@@ -3550,6 +3550,27 @@
     "date": null
    },
    "sources": [
+    {
+     "title": "Update on our December 25 2026 incident",
+     "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident",
+     "publisher": "Coinbase",
+     "date": "2026-12-29",
+     "primary": true
+    },
+    {
+     "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+     "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+     "publisher": "CoinDesk",
+     "date": "2026-12-30",
+     "primary": false
+    },
+    {
+     "title": "Brasil Bitcoin hack: stolen 29 BTC and 3,289 ETH still sit unmoved a day later",
+     "url": "https://www.tradingview.com/news/99Bitcoins:c0b99a82c094b:0-brasil-bitcoin-hack-stolen-29-btc-and-3-289-eth-still-sit-unmoved-a-day-later/",
+     "publisher": "99Bitcoins via TradingView",
+     "date": "2026-12-30",
+     "primary": false
+    },
     {
      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
@@ -3752,7 +3773,7 @@
     "source_url": "https://www.channelnewsasia.com/business/binance-says-withdrawal-recovery-work-complete-after-63-billion-crypto-heist-6585911"
    },
    "first_seen": "2026-11-06",
-   "last_change": "2026-12-29",
+   "last_change": "2026-12-30",
    "status": "EXPANDED",
    "open": true,
    "status_history": [
@@ -3795,10 +3816,15 @@
      "date": "2026-12-30",
      "status": "EXPANDED",
      "stage": "In effect"
+    },
+    {
+     "date": "2026-12-31",
+     "status": "EXPANDED",
+     "stage": "In effect"
     }
    ],
-   "updated_on": "2026-12-30",
-   "plain": "Brasil Bitcoin, a crypto trading site in Brazil, shut its platform on Dec 29 after a suspected hack. This is a company step, not a government limit."
+   "updated_on": "2026-12-31",
+   "plain": "Coinbase, a big U.S. crypto site, paused one type of coin for about two hours on Dec 25 after a hack of its own money. Brasil Bitcoin is still closed. These are company steps, not government limits."
   },
   "h41-2026-11-05-discount-window": {
    "id": "h41-2026-11-05-discount-window",
@@ -3944,10 +3970,10 @@
   "fincen-9714-mexc-global": {
    "id": "fincen-9714-mexc-global",
    "section": "official_us",
-   "headline": "FinCEN delays its order cutting off MEXC Global, a large offshore crypto exchange, by 30 days, to Jan 9, 2027",
-   "date": "2026-12-04",
+   "headline": "FinCEN delays its order cutting off MEXC Global, a large offshore crypto exchange, a second time, to Feb 8, 2027",
+   "date": "2026-12-30",
    "org": "FinCEN (Treasury)",
-   "what_changed": "Update, Dec 4: FinCEN amended its Nov 6 order to push the effective date back 30 days, from Dec 10, 2026, to Jan 9, 2027; all other terms are unchanged, and the amendment will be published in the Federal Register. FinCEN gave no reason and invited MEXC Global or others with relevant information to submit it. Earlier: the order was published Nov 10, 2026 (FR Doc 2026-22962, 91 FR 72420). Once in effect, covered U.S. financial institutions may not process transmittals of funds to or from MEXC Global, a Seychelles-incorporated crypto exchange that FinCEN found to be of primary money laundering concern in connection with Russian illicit finance under section 9714(a) of the Combating Russian Money Laundering Act.",
+   "what_changed": "Update, Dec 30: FinCEN amended its order again, moving the effective date from Jan 9 to Feb 8, 2027; the amendment has been sent to the Federal Register. As before, it gave no reason and invited MEXC Global or others with relevant information to contact it. Update, Dec 4: FinCEN amended its Nov 6 order to push the effective date back 30 days, from Dec 10, 2026, to Jan 9, 2027; all other terms are unchanged, and the amendment will be published in the Federal Register. FinCEN gave no reason and invited MEXC Global or others with relevant information to submit it. Earlier: the order was published Nov 10, 2026 (FR Doc 2026-22962, 91 FR 72420). Once in effect, covered U.S. financial institutions may not process transmittals of funds to or from MEXC Global, a Seychelles-incorporated crypto exchange that FinCEN found to be of primary money laundering concern in connection with Russian illicit finance under section 9714(a) of the Combating Russian Money Laundering Act.",
    "summary": "The published order says MEXC processed more than $1 billion a day as of June 2026 and operates in more than 170 countries through current or former affiliates in the Seychelles, Estonia, Switzerland, the United Kingdom and Singapore. Treasury says MEXC Global, one of the 20 largest crypto exchanges in the world, facilitated at least $16 billion in transactions tied to Iranian, North Korean and Russian sanctions evasion and to cybercrime between May 2021 and May 2026. The order covers MEXC's subsidiaries, branches, offices and successors outside the U.S., and it explains how covered institutions should handle crypto that arrives from MEXC when it can't be rejected. It doesn't change existing reporting or sanctions duties and has no end date. MEXC said its operations were normal and that it had started an independent review of its anti-money-laundering and sanctions controls. The order names one foreign company; it doesn't limit transfers to other platforms or ordinary transfers abroad. On Nov 18, MEXC shut down its Visa-linked Global Card, which let users outside the U.S. spend the USDT stablecoin; it had paused the card on Nov 14, citing changes at its outside card issuer, and didn't say whether FinCEN's order played a part. U.S. residents were already barred from the card. On Nov 20, bitbank, a Japanese crypto exchange, said that, citing FinCEN's order, it will block customers' crypto withdrawals to MEXC from Nov 24 and deposits from MEXC from Dec 10, may hold and review coins that arrive from MEXC indirectly, and may restrict or close accounts involved; it urged customers with coins at MEXC to act before those dates.",
    "control_type": "Prohibition",
    "affected": "Named parties",
@@ -3960,9 +3986,23 @@
    "why_it_might_not": "It covers one offshore exchange that Treasury ties to sanctions evasion and cybercrime. Ordinary transfers abroad and other platforms aren't affected, and FinCEN has used similar orders against other named foreign institutions.",
    "next_milestone": {
     "what": "The order takes effect, unless FinCEN delays or changes it again",
-    "date": "2027-01-09"
+    "date": "2027-02-08"
    },
    "sources": [
+    {
+     "title": "FinCEN Extends Effective Date of 9714 Order Prohibiting Certain Transmittals of Funds Involving MEXC Global",
+     "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-9714-order-prohibiting-certain-transmittals-funds-involving-mexc-global/",
+     "publisher": "FinCEN",
+     "date": "2026-12-30",
+     "primary": true
+    },
+    {
+     "title": "MEXC Extension of Effective Date (order, pending Federal Register publication)",
+     "url": "https://www.fincen.gov/sites/default/files/100/MEXC-Extension-of-Effective-Date.pdf",
+     "publisher": "FinCEN",
+     "date": "2026-12-30",
+     "primary": true
+    },
     {
      "title": "Imposition of Special Measure Prohibiting Certain Transmittal of Funds Involving MEXC Global; Extension of Effective Date (FR Doc. 2026-24887)",
      "url": "https://www.federalregister.gov/d/2026-24887",
@@ -4025,7 +4065,7 @@
     "source_url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/"
    },
    "first_seen": "2026-11-07",
-   "last_change": "2026-12-04",
+   "last_change": "2026-12-30",
    "status": "EASED",
    "open": true,
    "status_history": [
@@ -4043,10 +4083,15 @@
      "date": "2026-12-05",
      "status": "EASED",
      "stage": "Adopted"
+    },
+    {
+     "date": "2026-12-31",
+     "status": "EASED",
+     "stage": "Adopted"
     }
    ],
-   "updated_on": "2026-12-08",
-   "plain": "FinCEN (a Treasury office that fights money crimes) gave itself 30 more days, until Jan 9, before its ban on U.S. transfers to one offshore crypto exchange starts. It doesn't limit regular people's transfers."
+   "updated_on": "2026-12-31",
+   "plain": "FinCEN (a Treasury office that fights money crimes) again delayed its ban on U.S. transfers to one offshore crypto exchange, now to Feb 8. It doesn't limit regular people's transfers."
   },
   "intl-imf-stablecoin-flows-capital-controls": {
    "id": "intl-imf-stablecoin-flows-capital-controls",
@@ -8205,7 +8250,7 @@
    "headline": "FinCEN explains its November cyber intrusion in new FAQs and keeps the Dec 30 deadline for delayed bank reports; beneficial ownership reports are due Jan 15",
    "date": "2026-12-28",
    "org": "Financial Crimes Enforcement Network (FinCEN), U.S. Treasury; Federal Reserve, FDIC, OCC and NCUA",
-   "what_changed": "Update, Dec 28: FinCEN published FAQs on the service disruption. Per the FAQs as summarized by a compliance publisher on Dec 29, section 314(a) responses, geographic targeting order reports and other submissions through its FI Portal that fall due from Nov 18, 2026 through Jan 7, 2027 are now due Jan 8, 2027, with no return date given for the portal. It said Treasury was notified of unusual activity in FinCEN's unclassified systems on Nov 18, that the threat actor is no longer in its systems, and that it found no evidence the access reached any law enforcement, regulatory or financial institution system. The bulk e-filing channel (SDTM) resumed on Dec 14; the Dec 30 deadline for delayed bank reports still stands; the BSA E-Filing website stayed secure throughout; and acknowledgments are delayed but filers need not resubmit. The ABA Banking Journal reported that the 314 portal, used for section 314(a) requests and geographic targeting order submissions, remained offline as of Dec 28. FinCEN said it does not intend to pursue enforcement against institutions acting in good faith over reasonable delays. Earlier: Update, Dec 23: FinCEN issued Order FIN-2026-R003, amending its earlier relief so that companies and individuals whose beneficial ownership reports or FinCEN ID updates fall due from Nov 18, 2026 through Jan 14, 2027 may file them by Jan 15, 2027; the Dec 30 deadline for banks' delayed Bank Secrecy Act reports is unchanged. Update, Dec 15: the ABA Banking Journal updated its report to say FinCEN's bulk e-filing channel is back online; the Dec 30 deadline for delayed filings is unchanged. Update, Dec 8: FinCEN said it is targeting Dec 14 to bring its bulk e-filing channel (Secure Direct Transfer Mode) back online, the ABA Banking Journal reported; the Dec 30 deadline for delayed filings is unchanged. On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
+   "what_changed": "Update, Dec 30: FinCEN updated its service-disruption FAQs; the Dec 30 deadline for delayed batch filings arrived without a further extension found, and it says it will restore remaining systems after remediation. Update, Dec 28: FinCEN published FAQs on the service disruption. Per the FAQs as summarized by a compliance publisher on Dec 29, section 314(a) responses, geographic targeting order reports and other submissions through its FI Portal that fall due from Nov 18, 2026 through Jan 7, 2027 are now due Jan 8, 2027, with no return date given for the portal. It said Treasury was notified of unusual activity in FinCEN's unclassified systems on Nov 18, that the threat actor is no longer in its systems, and that it found no evidence the access reached any law enforcement, regulatory or financial institution system. The bulk e-filing channel (SDTM) resumed on Dec 14; the Dec 30 deadline for delayed bank reports still stands; the BSA E-Filing website stayed secure throughout; and acknowledgments are delayed but filers need not resubmit. The ABA Banking Journal reported that the 314 portal, used for section 314(a) requests and geographic targeting order submissions, remained offline as of Dec 28. FinCEN said it does not intend to pursue enforcement against institutions acting in good faith over reasonable delays. Earlier: Update, Dec 23: FinCEN issued Order FIN-2026-R003, amending its earlier relief so that companies and individuals whose beneficial ownership reports or FinCEN ID updates fall due from Nov 18, 2026 through Jan 14, 2027 may file them by Jan 15, 2027; the Dec 30 deadline for banks' delayed Bank Secrecy Act reports is unchanged. Update, Dec 15: the ABA Banking Journal updated its report to say FinCEN's bulk e-filing channel is back online; the Dec 30 deadline for delayed filings is unchanged. Update, Dec 8: FinCEN said it is targeting Dec 14 to bring its bulk e-filing channel (Secure Direct Transfer Mode) back online, the ABA Banking Journal reported; the Dec 30 deadline for delayed filings is unchanged. On Nov 25, 2026, the Federal Reserve, the FDIC, the OCC and the NCUA issued a joint statement (Fed SR 26-10; OCC Bulletin 2026-59; FDIC FIL-72-2026) saying they won't take supervisory or enforcement action, including citing a violation of law, against an institution that uses FinCEN's Secure Data Transfer Mode and files Bank Secrecy Act reports, including suspicious activity reports, late because of the service disruption; the statement also covers extension timeframes and the expedited delivery of suspicious activity information to law enforcement. The same day, a FinCEN official told Reuters that Treasury is working with the FBI, CISA (the federal cybersecurity agency) and outside forensic examiners to determine the scope and impact, and a person familiar with the matter said there was so far no evidence of any breach of the Bank Secrecy Act or beneficial ownership databases. Earlier: On Nov 24, FinCEN issued Order FIN-2026-R002, giving financial institutions that used its bulk-filing channel as of Nov 18 until Dec 30 to file Bank Secrecy Act reports due from Nov 18 through Dec 29, with the same extension for beneficial ownership reports and FinCEN ID updates; that evening, a notice on its BSA E-Filing website said it is investigating a cybersecurity incident that gave someone unauthorized access to a limited subset of its systems and that it had taken some systems offline as a precaution.",
    "summary": "Neither the order nor the joint statement pauses anti-money-laundering duties: institutions must keep monitoring for suspicious transactions and can use FinCEN's hotline for urgent cases. FinCEN hasn't said when the intrusion began, who was behind it or whether any data was taken; forensic work continues, and FinCEN may modify or extend the order. News reports noted other recent intrusions at federal agencies, including an unclassified CIA and ODNI analysis system, but officials haven't linked them to FinCEN's incident. As of Nov 26, news reports said FinCEN's e-filing site still warned that some services may be unavailable, and FinCEN still hadn't said what was accessed.",
    "plain": "FinCEN, a Treasury office that gets bank reports, explained a hacking problem from November. It kept its new due dates. This does not limit anyone's money.",
    "control_type": "Visibility",
@@ -8340,7 +8385,7 @@
     }
    ],
    "first_seen": "2026-11-25",
-   "updated_on": "2026-12-30",
+   "updated_on": "2026-12-31",
    "last_change": "2026-12-28",
    "status": "EASED",
    "status_history": [
@@ -11382,13 +11427,13 @@
   },
   "intl-canada-branch-cash-shortages-2026-12": {
    "section": "banking_stress",
-   "headline": "Some Canadian bank branches run short of cash, mostly small bills, after the federal government advises households to keep emergency cash for cyberattacks",
-   "date": "2026-12-24",
+   "headline": "Canadians draw a record amount of cash after government cyber-preparedness advice; some bank branches ran short of small bills",
+   "date": "2026-12-30",
    "org": "Canadian banks (branches of RBC and TD reported); Bank of Canada",
    "who": "Branches of Canada's largest banks, including an RBC branch and a TD branch in Ottawa and branches in Kelowna, B.C.; the Bank of Canada supplies bank notes to financial institutions",
-   "what_changed": "Global News reported on Dec 22, 2026 that some branches ran out of cash or of certain bills after the federal government's mid-December advice to keep a small amount of emergency cash in case cyberattacks disrupt digital payments. A teller said an Ottawa RBC branch ran out of cash the previous week, then raised its cash deliveries and stopped restricting withdrawals; one of five Ottawa TD branches visited had no $5 or $10 bills. On Dec 23 the Bank of Canada said demand for bank notes was above normal holiday levels, that it had enough cash and was working to meet the demand; BBC reporting on Dec 24 said some customers could not withdraw the exact amounts they wanted.",
+   "what_changed": "Update, Dec 30: Bank of Canada data show bank notes in circulation rose by C$3.3 billion to C$130.8 billion in the week to Dec 23, the largest weekly increase since records began in 1980, according to reporting that cites Bloomberg; the central bank has said supplies are adequate. No bank or regulator has announced withdrawal limits. Global News reported on Dec 22, 2026 that some branches ran out of cash or of certain bills after the federal government's mid-December advice to keep a small amount of emergency cash in case cyberattacks disrupt digital payments. A teller said an Ottawa RBC branch ran out of cash the previous week, then raised its cash deliveries and stopped restricting withdrawals; one of five Ottawa TD branches visited had no $5 or $10 bills. On Dec 23 the Bank of Canada said demand for bank notes was above normal holiday levels, that it had enough cash and was working to meet the demand; BBC reporting on Dec 24 said some customers could not withdraw the exact amounts they wanted.",
    "summary": "The government's advice, in a Canadian Centre for Cyber Security 'digital disruption checklist' dated Dec 15, suggests keeping a small amount of emergency cash in small bills alongside other preparedness steps; it was not a warning that an attack was imminent. The Canadian Bankers Association said banks have well-established processes to manage swings in cash demand, and an economist told Global News the shortages are temporary supply problems, not a bank run or a sign of weakness. No government or bank announced a policy limiting withdrawals; the limits customers met came from branches running low on notes. Canada's deposit insurer said on Dec 20 that eligible deposits stay protected if a member bank fails, including from a cyberattack.",
-   "plain": "Some banks in Canada ran low on cash, mostly small bills, after the government told people to keep a little cash for emergencies. Canada's central bank says it has enough cash and is sending more.",
+   "plain": "People in Canada took out a record amount of cash before Christmas after the government said to keep some on hand. Canada's central bank says it has enough cash, and no limits were set.",
    "control_type": "Friction",
    "affected": "Sector or group",
    "stage": "In effect",
@@ -11404,6 +11449,13 @@
     "date": null
    },
    "sources": [
+    {
+     "title": "Canada Cash Demand Surges C$3.3bn Amid Cyber Warnings",
+     "url": "https://www.fxbrokertrust.com/insights/canada-cash-demand-surges-c33bn-amid-cyber-warnings",
+     "publisher": "FXBrokerTrust",
+     "date": "2026-12-31",
+     "primary": false
+    },
     {
      "title": "Some bank branches running out of cash after Ottawa's cyberattack warning",
      "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/",
@@ -11435,14 +11487,19 @@
    ],
    "id": "intl-canada-branch-cash-shortages-2026-12",
    "first_seen": "2026-12-25",
-   "updated_on": "2026-12-25",
-   "status": "NEW",
+   "updated_on": "2026-12-31",
+   "status": "EXPANDED",
    "open": true,
-   "last_change": "2026-12-24",
+   "last_change": "2026-12-30",
    "status_history": [
     {
      "date": "2026-12-25",
      "status": "NEW",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-31",
+     "status": "EXPANDED",
      "stage": "In effect"
     }
    ],
@@ -11570,11 +11627,11 @@
    "id": "intl-bank-cyberattack-shutdowns-2026-12",
    "section": "banking_stress",
    "headline": "Cyberattacks pause online banking at more banks abroad: Dutch public-sector lender BNG Bank goes offline from Dec 28, delaying some municipal welfare payments, and Maybank Singapore reports unauthorized transfers",
-   "date": "2026-12-29",
+   "date": "2026-12-31",
    "org": "Interbank (Peru); Caixa Geral de Depósitos (Portugal); Bank of India; Bank of Cyprus; Saraswat Co-operative Bank (India); BNG Bank, NIBC and Ayvens Bank (Netherlands); Maybank Singapore",
-   "what_changed": "New Dec 28-29: In the Netherlands, BNG Bank, a public-sector bank whose customers are mainly municipalities, healthcare institutions and housing groups, took some systems offline on Dec 28 after a security incident, so customers could not enter or authorize payments in its online portal. Several municipalities said welfare benefits and living allowances were delayed, and Amsterdam found another way to pay. BNR reported on the evening of Dec 29 that BNG did not expect service back on Dec 30. Two other Dutch banks, NIBC and Ayvens Bank, restricted access to savings platforms after heightened cyber activity; NIBC restored most access on Dec 29. In Singapore, Maybank has restricted its web banking since Dec 25 after a cyber incident; it said about 1,160 customers were affected and 138 saw unauthorized transfers totaling about S$227,000 (CNA). India's Saraswat Co-operative Bank expected digital service back on Dec 28; full restoration still isn't confirmed. Earlier: New Dec 27-28: India's Saraswat Co-operative Bank, a Mumbai-based lender, put its digital channels on hold on Dec 27 after a cyber incident, covering retail and corporate mobile banking, internet banking and its website; PTI reported ATM withdrawals were also interrupted while branches kept operating, that the bank told the Reserve Bank of India and began a forensic audit, and that no customer accounts were affected. A senior official expected service back by the evening of Dec 28, and a Dec 28 Rediff headline reported digital services restored. Bank of Cyprus said on Dec 28 that all services suspended on Dec 27 were fully restored, that its investigation found no customer data breach or unauthorized transactions, and that the incident appeared to be part of a wider automated global attack campaign. An ETBFSI tally published Dec 28 counted at least nine Indian banks reporting cyber incidents in December, six of which temporarily suspended digital services; it also listed Karur Vysya Bank (Dec 26, mobile app briefly suspended) and Axis Bank (Dec 27, no disruption). Bank of India had still given no date to restore online fund transfers, new payee additions and QR payments as of Dec 27. Earlier: Bank of Cyprus suspended Web Banking, its Joey app and some insurance apps on Dec 27 after suspicious activity that may be linked to a cyberattack. From Dec 20, Peru's Interbank shut its channels after an attack, with transfers between banks back on Dec 22; Portugal's state-owned Caixa Geral de Depósitos suspended its website, app and online banking from Dec 19-20 and restored them on Dec 24; on Dec 24, Bank of India suspended online fund transfers, new payee additions and QR payments after a cyber incident involving some customers' credentials. India's CSB Bank also reported unauthorized transactions in some accounts on Dec 24 and has since restored its digital services.",
+   "what_changed": "Update, Dec 30-31: BNG Bank said its online portal Mijn BNG remains unavailable on Dec 31, so customers cannot enter or authorize new payments online, while its other banking services keep running. Maybank Singapore said on Dec 30 that attackers exploited two weaknesses in its web-banking login and second-factor checks; it has reimbursed affected customers and fixed both weaknesses, but its web banking stays suspended and online transfer limits stay lowered while testing continues. New Dec 28-29: In the Netherlands, BNG Bank, a public-sector bank whose customers are mainly municipalities, healthcare institutions and housing groups, took some systems offline on Dec 28 after a security incident, so customers could not enter or authorize payments in its online portal. Several municipalities said welfare benefits and living allowances were delayed, and Amsterdam found another way to pay. BNR reported on the evening of Dec 29 that BNG did not expect service back on Dec 30. Two other Dutch banks, NIBC and Ayvens Bank, restricted access to savings platforms after heightened cyber activity; NIBC restored most access on Dec 29. In Singapore, Maybank has restricted its web banking since Dec 25 after a cyber incident; it said about 1,160 customers were affected and 138 saw unauthorized transfers totaling about S$227,000 (CNA). India's Saraswat Co-operative Bank expected digital service back on Dec 28; full restoration still isn't confirmed. Earlier: New Dec 27-28: India's Saraswat Co-operative Bank, a Mumbai-based lender, put its digital channels on hold on Dec 27 after a cyber incident, covering retail and corporate mobile banking, internet banking and its website; PTI reported ATM withdrawals were also interrupted while branches kept operating, that the bank told the Reserve Bank of India and began a forensic audit, and that no customer accounts were affected. A senior official expected service back by the evening of Dec 28, and a Dec 28 Rediff headline reported digital services restored. Bank of Cyprus said on Dec 28 that all services suspended on Dec 27 were fully restored, that its investigation found no customer data breach or unauthorized transactions, and that the incident appeared to be part of a wider automated global attack campaign. An ETBFSI tally published Dec 28 counted at least nine Indian banks reporting cyber incidents in December, six of which temporarily suspended digital services; it also listed Karur Vysya Bank (Dec 26, mobile app briefly suspended) and Axis Bank (Dec 27, no disruption). Bank of India had still given no date to restore online fund transfers, new payee additions and QR payments as of Dec 27. Earlier: Bank of Cyprus suspended Web Banking, its Joey app and some insurance apps on Dec 27 after suspicious activity that may be linked to a cyberattack. From Dec 20, Peru's Interbank shut its channels after an attack, with transfers between banks back on Dec 22; Portugal's state-owned Caixa Geral de Depósitos suspended its website, app and online banking from Dec 19-20 and restored them on Dec 24; on Dec 24, Bank of India suspended online fund transfers, new payee additions and QR payments after a cyber incident involving some customers' credentials. India's CSB Bank also reported unauthorized transactions in some accounts on Dec 24 and has since restored its digital services.",
    "summary": "These are single-bank outages caused by attacks, not government limits: each bank paused some digital channels to protect accounts while branches, cards, ATMs or mobile apps largely kept working, and most services came back within hours to days. India has seen the most cases in December, including a reported fraud of 92.54 crore rupees (about $11 million) at Bank of Maharashtra through unauthorized corporate transfers. Portugal's central bank governor called the wave of attacks 'unprecedented' and, per local reporting, advised households to keep a small amount of cash at home, similar to Canada's Dec 15 preparedness advice. Cambodia's central bank has separately capped transfers between banks for two weeks over cyber risks (tracked).",
-   "plain": "Hackers led more banks abroad to pause online banking. In the Netherlands, some welfare payments were late. These are bank safety steps, not government limits.",
+   "plain": "Some banks abroad still have online banking turned off after hacks. A Dutch bank that pays many town welfare benefits is still offline. These are bank safety steps, not government limits.",
    "control_type": "Friction",
    "affected": "Named parties",
    "stage": "In effect",
@@ -11590,6 +11647,20 @@
     "date": null
    },
    "sources": [
+    {
+     "title": "Updates security incident 28 December 2026",
+     "url": "https://www.bngbank.nl/en/news/update-on-the-security-incident-of-28-december-2026",
+     "publisher": "BNG Bank",
+     "date": "2026-12-31",
+     "primary": true
+    },
+    {
+     "title": "30 December 2026: Update on cybersecurity incident",
+     "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-on-cybersecurity-incident-30dec2026.page",
+     "publisher": "Maybank Singapore",
+     "date": "2026-12-30",
+     "primary": true
+    },
     {
      "title": "Problemen BNG Bank niet verholpen: ook woensdag geen herstel van dienstverlening verwacht",
      "url": "https://www.bnr.nl/nieuws/economie/10617859/problemen-bng-bank-niet-verholpen-ook-woensdag-geen-herstel-van-dienstverlening-verwacht",
@@ -11711,8 +11782,8 @@
     }
    ],
    "first_seen": "2026-12-26",
-   "updated_on": "2026-12-30",
-   "last_change": "2026-12-29",
+   "updated_on": "2026-12-31",
+   "last_change": "2026-12-31",
    "status": "EXPANDED",
    "open": true,
    "status_history": [
@@ -11733,6 +11804,11 @@
     },
     {
      "date": "2026-12-30",
+     "status": "EXPANDED",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-31",
      "status": "EXPANDED",
      "stage": "In effect"
     }
@@ -11861,12 +11937,12 @@
   "cexio-withdrawal-pause-2026-12": {
    "id": "cexio-withdrawal-pause-2026-12",
    "section": "banking_stress",
-   "headline": "Crypto exchange CEX.IO, licensed in most U.S. states, pauses all withdrawals and deposits on Dec 29 after 'unusual activity' on one of its systems",
-   "date": "2026-12-29",
+   "headline": "Crypto exchange CEX.IO, licensed in most U.S. states, restores withdrawals and deposits on Dec 30 after a 27-hour pause it blames on a targeted attack",
+   "date": "2026-12-30",
    "org": "CEX.IO (private crypto exchange)",
-   "what_changed": "New Dec 29: CEX.IO's status page listed crypto and regular-money transactions as 'under maintenance' from about 3:23 AM Eastern. At 10:30 AM Eastern the company said it had detected unusual activity on one of its systems and, as a precaution, paused all processing on the platform, including withdrawals. Crypto and card deposits and withdrawals are paused; logins and trading stay open. Incoming deposits stay queued until processing restarts. Its help-center notice, updated Dec 30, says funds and personal data are safe and gives no restart date.",
+   "what_changed": "Update, Dec 30: CEX.IO restored crypto and regular-money deposits and withdrawals in stages, ending a pause of about 27 hours. Its blog said a targeted attack on internal systems, combining a denial-of-service attack with methods that likely involved AI tools, triggered the pause; queued deposits and withdrawals were processed, it found no evidence that customer funds were affected, and its post-incident review continues. New Dec 29: CEX.IO's status page listed crypto and regular-money transactions as 'under maintenance' from about 3:23 AM Eastern. At 10:30 AM Eastern the company said it had detected unusual activity on one of its systems and, as a precaution, paused all processing on the platform, including withdrawals. Crypto and card deposits and withdrawals are paused; logins and trading stay open. Incoming deposits stay queued until processing restarts. Its help-center notice, updated Dec 30, says funds and personal data are safe and gives no restart date.",
    "summary": "This is a company's own security pause, not a government order or rule. CEX.IO has not named the system involved, said whether anyone got in, or reported any losses; one news report found no independent confirmation of its statement that funds are safe. A consumer explainer notes its U.S. arm lists licenses in 38 states and Washington, D.C., and that crypto held there isn't covered by FDIC or SIPC insurance. It is one of several crypto platform pauses after hacks this season.",
-   "plain": "CEX.IO, a crypto trading site used in the U.S., paused all withdrawals on Dec 29 after spotting odd activity. This is a company safety step, not a government limit.",
+   "plain": "CEX.IO, a crypto trading site used in the U.S., turned withdrawals back on Dec 30 after a pause of about a day. It was a company safety step, not a government limit.",
    "control_type": "None",
    "affected": "Named parties",
    "stage": "In effect",
@@ -11877,7 +11953,7 @@
    "why_it_matters": "It shows customers of a U.S.-licensed money platform can be cut off from their funds for an open-ended period by a security problem, and pauses like this can feed rumors of wider limits.",
    "why_it_might_not": "No regulator ordered it, it covers one company's customers, banks are not involved, and similar exchange pauses this season (Binance, Gopax) ended once systems were secured.",
    "next_milestone": {
-    "what": "CEX.IO restarts withdrawals and explains the incident (no date given)",
+    "what": "CEX.IO's post-incident review (no date given)",
     "date": null
    },
    "quote": {
@@ -11885,6 +11961,20 @@
     "source_url": "https://crypto.news/cex-io-withdrawals-suspended-unusual-activity/"
    },
    "sources": [
+    {
+     "title": "CEX.IO Resumes Deposits and Withdrawals After Targeted Attack",
+     "url": "https://blog.cex.io/news/cex-io-resumes-deposits-and-withdrawals-after-targeted-attack-35869",
+     "publisher": "CEX.IO Blog",
+     "date": "2026-12-30",
+     "primary": true
+    },
+    {
+     "title": "CEX.IO restores deposits and withdrawals after 27-hour precautionary pause",
+     "url": "https://exchange.news/news/cexio-restores-deposits-withdrawals-after-27-hour-pause-december-30-2026/",
+     "publisher": "exchange.news",
+     "date": "2026-12-30",
+     "primary": false
+    },
     {
      "title": "Transactions are under maintenance (December 29, 2026)",
      "url": "https://support.cex.io/en/articles/19293757-transactions-are-under-maintenance-december-29-2026",
@@ -11915,12 +12005,110 @@
     }
    ],
    "first_seen": "2026-12-30",
-   "updated_on": "2026-12-30",
-   "last_change": "2026-12-29",
-   "status": "NEW",
+   "updated_on": "2026-12-31",
+   "last_change": "2026-12-30",
+   "status": "EASED",
    "status_history": [
     {
      "date": "2026-12-30",
+     "status": "NEW",
+     "stage": "In effect"
+    },
+    {
+     "date": "2026-12-31",
+     "status": "EASED",
+     "stage": "In effect"
+    }
+   ],
+   "open": true
+  },
+  "eo-2026-12-30-somalia-transfers": {
+   "id": "eo-2026-12-30-somalia-transfers",
+   "section": "official_us",
+   "headline": "President bans nearly all money transfers to Somalia from or through the U.S., or by any U.S. person anywhere, under emergency economic powers (IEEPA)",
+   "date": "2026-12-30",
+   "org": "The White House; U.S. Treasury (OFAC)",
+   "what_changed": "New Dec 30: the President signed the executive order 'Addressing Threats to the United States Posed by the Situation in Somalia' under the International Emergency Economic Powers Act (IEEPA), building on the Somalia national emergency declared in 2010 and expanded in 2012. Section 2 prohibits any payment or transfer of funds, directly or indirectly, to Somalia from or through the United States, or by a U.S. person wherever located, including under contracts signed earlier, and bans attempts to evade it. Exceptions cover official U.S. government business and humanitarian aid or commercial activity that Treasury authorizes in consultation with the State Department; Treasury may also issue licenses and rules. The same day, OFAC issued Somalia General License 1, which authorizes transactions initiated on or before Dec 30 and, per reporting, commercial transactions until 12:01 a.m. Eastern on Mar 3, 2027. New personal family remittances are not covered by the license. The President first announced the plan on Dec 27; this monitor did not log that announcement until today. The order had not yet been published in the Federal Register as of this check.",
+   "summary": "This is the first U.S. order in this monitor's tracking that bans ordinary people's personal transfers abroad to a whole country, rather than to named sanctioned people, firms or banks. The White House says Somalia receives over $3 billion a year in family remittances and that the militant group al-Shabaab intercepts part of them; Reuters and rights groups note it gave no specific evidence. Somalia's central bank warned that blocking licensed channels would push money into informal networks that are harder to monitor. It applies to all U.S. citizens, permanent residents and anyone in the U.S., and to banks, money-transfer firms and payment apps that must stop Somalia-bound transfers. It does not limit transfers to any other country, withdrawals or domestic payments. It uses the same legal tool long used for country embargoes such as Iran and Cuba, and was issued on top of an existing sanctions emergency.",
+   "plain": "The President banned almost all money sent from the U.S. to Somalia, including money families send home. It does not limit sending money to other countries or taking money out of the bank.",
+   "control_type": "Prohibition",
+   "affected": "Sector or group",
+   "stage": "In effect",
+   "tier": 2,
+   "signal_numbers": [
+    7,
+    18
+   ],
+   "direction": "Toward controls",
+   "evidence": "Official document",
+   "why_it_matters": "It is a government ban on a broad class of personal transfers abroad by ordinary U.S. residents, justified by terrorist-financing risk in remittances. Using emergency powers against a diaspora's family transfers sets a precedent that could be applied to other countries.",
+   "why_it_might_not": "It names one country already under a sanctions emergency since 2010, and comprehensive country embargoes (Iran, Cuba, North Korea) already bar most transfers by U.S. persons. Treasury can license humanitarian and commercial payments, and the order may face legal challenge.",
+   "next_milestone": {
+    "what": "Publication in the Federal Register; OFAC guidance or further licenses; end of the general license's commercial wind-down (Mar 3, 2027)",
+    "date": "2027-03-03"
+   },
+   "quote": {
+    "text": "Any payment or transfer of funds, directly or indirectly, to Somalia",
+    "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+   },
+   "sources": [
+    {
+     "title": "Addressing Threats to the United States Posed by the Situation in Somalia (executive order)",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+     "publisher": "The White House",
+     "date": "2026-12-30",
+     "primary": true
+    },
+    {
+     "title": "Fact Sheet: President Donald J. Trump Protects U.S. National Security by Ending Money Transfers to Somalia",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia",
+     "publisher": "The White House",
+     "date": "2026-12-30",
+     "primary": true
+    },
+    {
+     "title": "Issuance of Executive Order Addressing Threats to the United States Posed by the Situation in Somalia; Issuance of Somalia General License",
+     "url": "https://ofac.treasury.gov/recent-actions/20261230/",
+     "publisher": "OFAC, U.S. Treasury",
+     "date": "2026-12-30",
+     "primary": true
+    },
+    {
+     "title": "Somalia General License No. 1",
+     "url": "https://ofac.treasury.gov/system/files/100/somalia_gl1.pdf",
+     "publisher": "OFAC, U.S. Treasury",
+     "date": "2026-12-30",
+     "primary": true
+    },
+    {
+     "title": "Trump signs order banning money transfers to Somalia from or through US",
+     "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us",
+     "publisher": "Al Jazeera",
+     "date": "2026-12-31",
+     "primary": false
+    },
+    {
+     "title": "Trump signs order to end money transfers to Somalia from US",
+     "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/",
+     "publisher": "Reuters",
+     "date": "2026-12-31",
+     "primary": false
+    },
+    {
+     "title": "Somali central bank urges protection of remittance channels following Trump’s proposed ban",
+     "url": "https://hiiraan.com/news4/2026/Dec/207129/somali_central_bank_urges_protection_of_remittance_channels_following_trumps_proposed_ban.aspx",
+     "publisher": "Hiiraan Online",
+     "date": "2026-12-30",
+     "primary": false
+    }
+   ],
+   "first_seen": "2026-12-31",
+   "updated_on": "2026-12-31",
+   "last_change": "2026-12-30",
+   "status": "NEW",
+   "status_history": [
+    {
+     "date": "2026-12-31",
      "status": "NEW",
      "stage": "In effect"
     }
@@ -12156,22 +12344,34 @@
   {
    "date": "2026-12-30",
    "level": "YELLOW"
+  },
+  {
+   "date": "2026-12-31",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "level": "YELLOW",
-  "bottom_line": "No limits on withdrawals or transfers for Americans in general are in effect or moving forward; today's new items are company security pauses at crypto exchanges, including the U.S.-licensed CEX.IO, and more bank cyber outages abroad, none ordered by a government.",
-  "level_reason": "The level stays YELLOW because official Tier 1 steps remain in play with dates inside the next 90 days: the GENIUS Act takes effect Jan 18 (Treasury's state-regime rule is published today), and the FinCEN/OFAC rule requiring stablecoin issuers to be able to freeze coins on lawful orders has cleared White House review (Dec 16) and still awaits publication; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open for comment until Jan 19; Treasury's wider outbound-investment rule must be final by Mar 13; and FinCEN's Minnesota transfer-reporting order runs until Feb 6 unless renewed. FinCEN's MEXC transfer ban (effective Jan 9) and its United Bank Limited UAE proposal (comments due Jan 4) each name one foreign institution, and the FDIC provisional-hold proposal (comments due Feb 3) applies only after a bank fails, so these count toward YELLOW, not ORANGE. Nothing raises it: the Federal Register filing for Dec 30 has no rule on limits, CEX.IO's pause is one company's security step rather than a government order, no tracked bill on transfers abroad has moved, and no new commentary claim was found.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Four items are flagged: crypto exchange CEX.IO, licensed in most U.S. states, paused all withdrawals and deposits on Dec 29 after unusual activity (new, company step); Brazil's Brasil Bitcoin shut its platform after a suspected $6.7 million hack (expanded); Dutch public-sector lender BNG Bank went offline from Dec 28, delaying some municipal welfare payments, and Maybank Singapore reported unauthorized transfers (expanded); and South Carolina's law limiting debanking by the largest banks and payment firms took effect today (advanced, good news). Also checked: FinCEN's Dec 28 FAQs also move FI Portal submissions, including 314(a) responses and geographic targeting order reports, to Jan 8 (no limits); Treasury's GENIUS Act state-regime rule is published in the Federal Register today; the Dec 30 Federal Register filing otherwise has only routine items, including an OCC bank-appeals rule and an IRS Trump Accounts contribution rule; the Fed's Dec 28 balance sheet shows primary credit of about $9.1 billion with no emergency lending; no new FDIC bank failure (seven in 2026); Treasury, OFAC, the Fed, FDIC, SEC, CFPB, CFTC and the White House posted no new action on limits. Iran's central bank governor on Dec 29 described a new self-declaration system for foreign currency and settled cases for exporters who had not repatriated earnings (no new limit on individuals). Glenn Beck's Dec 29 show had a guest host and covered war powers and AI, with no new claim about limits. Checked as of about 7:25 AM EST on Wednesday, Dec 30.",
-  "flags_lede": "What's new or changed since the previous report on Dec 29, 2026.",
+  "bottom_line": "The biggest step yet in this monitor's tracking: on Dec 30 the President used emergency economic powers to ban nearly all money transfers to Somalia, including family remittances, but it names one country under a long-standing sanctions emergency, so nothing limits Americans' transfers in general, withdrawals or domestic payments.",
+  "level_reason": "The level stays YELLOW, but this is the closest call so far. The Somalia order is a Tier 2 prohibition on a broad class of personal transfers abroad, issued through an IEEPA emergency; under this monitor's rules, measures limited to a named country count toward YELLOW, not ORANGE, and it adds one country to the kind of embargo long in place for Iran, Cuba and North Korea. It would move to ORANGE if the same approach reached other countries, a group of people rather than a destination, or ordinary transfers abroad generally. Other official Tier 1 steps keep YELLOW in place with dates inside 90 days: the GENIUS Act takes effect Jan 18 and the FinCEN/OFAC stablecoin freeze-capability rule still awaits publication; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open until Jan 19; Treasury's wider outbound-investment rule is due by Mar 13; and the Minnesota transfer-reporting order runs to Feb 6. FinCEN's MEXC ban (now delayed to Feb 8), its United Bank Limited UAE proposal (comments due Jan 4) and the FDIC provisional-hold proposal (comments due Feb 3) also count toward YELLOW. Company pauses at CEX.IO and Coinbase were short and not ordered by any government.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Six items are flagged: the President's Dec 30 order banning nearly all money transfers to Somalia from or through the U.S., with an OFAC general license for transfers started by Dec 30 and commercial payments until Mar 3 (new; announced Dec 27, which earlier reports missed); FinCEN delayed its MEXC Global transfer ban again, to Feb 8 (eased); CEX.IO restored withdrawals on Dec 30 after a 27-hour pause (eased); Coinbase disclosed a brief Dec 25 pause in Solana transfers after an $87.5 million loss of its own funds, and Brasil Bitcoin stayed offline (expanded); Dutch BNG Bank's portal is still down on Dec 31 and Maybank Singapore keeps web banking suspended and transfer limits lowered (expanded); and Canadians drew a record C$3.3 billion in bank notes in the week to Dec 23, with no limits set (expanded). Also checked: the Dec 31 Federal Register has only routine items; the FinCEN/OFAC stablecoin rule is still unpublished, and the FDIC's own stablecoin sanctions-compliance rule is under White House review since Dec 15; FinCEN updated its outage FAQs; Treasury, the Fed, FDIC, OCC, SEC, CFPB and CFTC posted nothing on limits (the Fed's December minutes concern interest rates); other Dec 30 presidential actions covered copper tariffs, trade preferences and a Chinese-car ban law. Glenn Beck's Dec 30 show had a guest host and covered AI and fraud, with no new claim about limits. Checked as of about 7:45 AM EST on Thursday, Dec 31.",
+  "flags_lede": "What's new or changed since the previous report on Dec 30, 2026.",
   "flags": [
    {
-    "id": "cexio-withdrawal-pause-2026-12",
+    "id": "eo-2026-12-30-somalia-transfers",
     "movement": "NEW"
+   },
+   {
+    "id": "fincen-9714-mexc-global",
+    "movement": "EASED"
+   },
+   {
+    "id": "cexio-withdrawal-pause-2026-12",
+    "movement": "EASED"
    },
    {
     "id": "crypto-exchange-withdrawal-pauses-2026-11",
@@ -12182,36 +12382,25 @@
     "movement": "EXPANDED"
    },
    {
-    "id": "sc-act-257-guarantee-banking-act",
-    "movement": "ADVANCED"
+    "id": "intl-canada-branch-cash-shortages-2026-12",
+    "movement": "EXPANDED"
    }
   ],
-  "sources_checked_through": "2026-12-30T07:25:00-05:00",
-  "refreshed_at": "2026-12-30T06:22:21-06:00",
+  "sources_checked_through": "2026-12-31T07:45:00-05:00",
+  "refreshed_at": "2026-12-31T06:23:45-06:00",
   "plain": {
-   "today": "No government rule stops people in the U.S. from taking out, moving or saving their money. Today a crypto trading site paused withdrawals on its own after a safety scare.",
-   "worry": "Not about government limits. No U.S. rule stops most people from taking out or moving their money. The new pauses were safety steps by single companies.",
+   "today": "Most people in the U.S. can still take out, move and save their money. One new rule stops almost all money sent to Somalia.",
+   "worry": "Not for most people. The new rule covers money sent to one country, Somalia. No rule limits taking cash out of the bank or sending money to other places.",
    "watch": [
-    "A cap on how much money people can send to other countries, or a vote on bills that would set one.",
+    "A ban like the Somalia one for more countries, or for money sent abroad in general.",
     "Limits on how much cash people can take out of the bank, or caps on sending money between banks.",
     "Rules that keep people from their own savings for old age, or make those savings buy government bonds."
    ],
-   "changes_lede": "There are four changes. Two crypto sites and some banks abroad paused service after hacks. A new state law that helps bank customers started."
+   "changes_lede": "There are six changes. The biggest is a new ban on sending money to Somalia. Two crypto sites turned withdrawals back on or fixed problems."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
-  {
-   "date": "2026-12-30",
-   "what": "Deadline for Bank Secrecy Act and beneficial ownership filings delayed by FinCEN's systems disruption (Order FIN-2026-R002), unless FinCEN extends it",
-   "item_id": "fincen-fin-2026-r002",
-   "url": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf"
-  },
-  {
-   "date": "2026-12-30",
-   "what": "South Carolina's Guarantee Banking Act (debanking limits for the largest banks and payment firms) takes effect",
-   "url": "https://www.acainternational.org/news/south-carolinas-debanking-ban-takes-effect-dec-30/"
-  },
   {
    "date": "2026-12-31",
    "what": "Bank of England decision on whether to proceed with a digital pound (stated as 2026; exact date unconfirmed)",
@@ -12282,12 +12471,6 @@
    "what": "Deadline for FinCEN FI Portal submissions delayed by its systems disruption, including 314(a) responses and geographic targeting order reports due Nov 18-Jan 7 (per Dec 28 FAQs)",
    "item_id": "fincen-fin-2026-r002",
    "url": "https://www.fincen.gov/news/news-releases/frequently-asked-questions-regarding-service-disruption"
-  },
-  {
-   "date": "2027-01-09",
-   "what": "FinCEN's order barring U.S. transfers to or from MEXC Global takes effect (delayed from Dec 10)",
-   "item_id": "fincen-9714-mexc-global",
-   "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global/"
   },
   {
    "date": "2027-01-12",
@@ -12376,6 +12559,11 @@
    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
   },
   {
+   "date": "2027-02-08",
+   "what": "FinCEN's order barring U.S. transfers to or from MEXC Global takes effect (delayed again on Dec 30 from Jan 9)",
+   "url": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-9714-order-prohibiting-certain-transmittals-funds-involving-mexc-global/"
+  },
+  {
    "date": "2027-02-16",
    "what": "Labor Department's final 401(k) investment-selection rule takes effect",
    "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25049/fiduciary-duties-in-selecting-designated-investment-alternatives"
@@ -12419,6 +12607,11 @@
    "what": "Brazil's limits on using money received at night, on weekends or on holidays become mandatory (R$7,000 for individuals, R$30,000 for companies)",
    "item_id": "intl-brazil-bcb-639-night-weekend-limits-2026-12",
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=639&tipo=Resolu%C3%A7%C3%A3o+BCB"
+  },
+  {
+   "date": "2027-03-03",
+   "what": "End of OFAC Somalia General License 1's authorization for commercial transactions under the Dec 30 transfer ban (12:01 a.m. Eastern, per reporting)",
+   "url": "https://ofac.treasury.gov/system/files/100/somalia_gl1.pdf"
   },
   {
    "date": "2027-03-13",
@@ -12531,337 +12724,337 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Dec 29 regular filing (for Dec 30) reviewed: Treasury's GENIUS Act state-regime rule (tracked), an OCC bank-appeals rule, IRS Trump Accounts contribution and tax rules; nothing on limits. FederalRegister.gov said the Dec 30 issue was delayed.",
-   "last_success": "2026-12-30"
+   "note": "Dec 30 filings (for Dec 31 and Jan 4) reviewed: only routine items, including CRA asset-size thresholds and IRS interest-deduction rules; the Somalia order and the MEXC delay are not yet on file.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Site searches found no new FinCEN, Fed, FDIC or OCC rule on limits; the FinCEN/OFAC stablecoin rule still awaits publication.",
-   "last_success": "2026-12-30"
+   "note": "Dec 31 issue has only routine items; the FinCEN/OFAC stablecoin rule is still unpublished.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
-   "note": "Site search shows FinCEN's stablecoin customer identification rule (1506-AB74) still pending since Dec 15; no new Treasury or banking-agency conclusions found.",
-   "last_success": "2026-12-30"
+   "note": "Review list shows the FDIC's stablecoin anti-money-laundering and sanctions rule (3064-AG29, since Dec 15) and the NCUA GENIUS rule pending; nothing new on limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "No new agenda edition found.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
    "note": "No new Treasury or banking-agency docket on limits found.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Newest is still the Dec 23 GENIUS Act final rule; nothing on limits.",
-   "last_success": "2026-12-30"
+   "note": "Dec 30 year-end summary and Dec 29 fiscal-sponsorship proposal; nothing on limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "No change; the final COINS Act rule is due by Mar 13, 2027.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Newest listed action still Dec 18; Dec 28-29 Federal Register sanctions notices are routine.",
-   "last_success": "2026-12-30"
+   "note": "Dec 30: Somalia executive order and Somalia General License 1 (new tracked item).",
+   "last_success": "2026-12-31"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
-   "note": "Newest item still the Dec 28 FAQs; their FI Portal deadline of Jan 8 added to the tracked outage item. Nothing on limits.",
-   "last_success": "2026-12-30"
+   "note": "Dec 30: MEXC order delayed to Feb 8 (tracked) and outage FAQs updated.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
    "note": "No FSOC release found since the Dec 10 meeting readout.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
    "note": "No new remarks on stablecoins, payments or capital flows.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
-   "note": "Newest release still Dec 21; nothing on limits.",
-   "last_success": "2026-12-30"
+   "note": "Newest release still Dec 21; Dec 30 FOMC minutes concern interest rates.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
-   "note": "No new speeches on payments, stablecoins or limits.",
-   "last_success": "2026-12-30"
+   "note": "No new speeches since Dec 18.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "November 2026 report is the latest.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
-   "status": "Checked",
-   "note": "Dec 28 release: primary credit about $9.1 billion (week average), no emergency facility lending.",
-   "last_success": "2026-12-30"
+   "status": "Partial",
+   "note": "No new weekly release since the Dec 28 data (about $9.1 billion primary credit, no emergency lending); next release expected around Dec 31.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
-   "note": "Dec 29: annual CRA asset-size thresholds (routine); nothing on limits.",
-   "last_success": "2026-12-30"
+   "note": "Newest still Dec 29 CRA thresholds; nothing on limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Partial",
-   "note": "2026 failures page still shows seven failures; no failure after United Fidelity Bank (Nov 27).",
-   "last_success": "2026-12-30"
+   "note": "Still seven failures in 2026; none after United Fidelity Bank (Nov 27).",
+   "last_success": "2026-12-31"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
-   "note": "No new letter on limits found.",
-   "last_success": "2026-12-30"
+   "note": "Dec 30 FIL-83 on marketing pre-failure loan pools to asset buyers (routine); nothing on deposits or withdrawals.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Checked",
-   "note": "Dec 29 bulletin 2026-69 finalizes the bank appeals process rule (routine); nothing on limits.",
-   "last_success": "2026-12-30"
+   "note": "Dec 30 trading-revenue report (routine); nothing on limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
-   "note": "Newest is the Dec 21 fraud case; nothing on fund redemptions or liquidity.",
-   "last_success": "2026-12-30"
+   "note": "Newest is still Dec 21; nothing on fund redemptions or liquidity.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "Only a December mortgage-servicing rule in law-firm alerts; nothing on limits.",
-   "last_success": "2026-12-30"
+   "note": "No new release since Dec 10; nothing on limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
-   "note": "A court stayed CFTC approvals of single-stock perpetual futures on Dec 29 (not a limit on money); nothing on limits.",
-   "last_success": "2026-12-30"
+   "note": "Newest is Dec 22; nothing on limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Newest is still the Dec 24 offshoring memorandum (tracked); Dec 29 actions concern veterans and Cuba military strikes, not money movement.",
-   "last_success": "2026-12-30"
+   "note": "Dec 30: Somalia transfer-ban order (tracked); copper tariffs, AGOA trade proclamation and a Cuba declaration are not about money movement.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "No new bills on transfers abroad or capital controls; the 119th Congress ends Jan 3.",
-   "last_success": "2026-12-30"
+   "note": "Lame-duck bill signings on Dec 30 include no limits on transfers or withdrawals; the 119th Congress ends Jan 3.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Checked",
    "note": "No hearings or markups after Dec 2.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Checked",
    "note": "No hearings after Dec 17; nothing on money limits.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
    "status": "Checked",
-   "note": "No new reports on payments or banking limits.",
-   "last_success": "2026-12-30"
+   "note": "Dec 29 reports on rail noise and the terrorist watchlist; nothing on payments.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Not checked",
-   "note": "Site search returned only the September GENIUS Act report; nothing new could be confirmed.",
+   "note": "Not searched this run; last confirmed check Dec 28.",
    "last_success": "2026-12-28"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Checked",
-   "note": "South Carolina's debanking law took effect Dec 30; New Jersey's crypto ATM ban (S2141) still awaits the governor; Texas prefiled bills unchanged.",
-   "last_success": "2026-12-30"
+   "note": "New Jersey's crypto ATM ban (S2141) still awaits the governor; new Jan 1 state laws cover crypto ATM limits and consumer protection, not ordinary withdrawals.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
-   "note": "Searches found only earlier 2026 working papers on capital flow measures and stablecoin flows; nothing new.",
-   "last_success": "2026-12-30"
+   "note": "No new paper on capital flow measures found.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
-   "status": "Partial",
-   "note": "Searches found only secondary explainers on tokenised money; nothing on limits for individuals.",
-   "last_success": "2026-12-30"
+   "status": "Checked",
+   "note": "Newest items are the Dec 21 stablecoin paper and Dec 18 exchange-rate bulletin; nothing on limits for individuals.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
-   "note": "Newest items are the Dec 9 tokenisation remarks; nothing on limits for individuals.",
-   "last_success": "2026-12-30"
+   "note": "No new item on limits for individuals.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Partial",
    "note": "No new publication on payment transparency found.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Partial",
    "note": "No change to the holding-limit plan since the Dec 10 political deal.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
    "note": "The promised 2026 decision still has not been announced.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Checked",
-   "note": "No new statement on cash demand.",
-   "last_success": "2026-12-30"
+   "note": "Bank note data show a record weekly rise to Dec 23 (tracked); the bank says supplies are adequate.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Partial",
-   "note": "December domestic stability buffer note is routine; nothing on withdrawal limits.",
-   "last_success": "2026-12-30"
+   "note": "Nothing new on withdrawal limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Checked",
-   "note": "No new update found.",
-   "last_success": "2026-12-30"
+   "note": "Last updated May 2026; no new update.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
    "note": "No new paper on capital controls or bank runs found.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Newest related work is the Dec 15 piece on financial surveillance (already reviewed); nothing new on limits.",
-   "last_success": "2026-12-30"
+   "note": "Newest posts (Dec 23-24) concern taxes and shipping law; nothing on limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
-   "status": "Partial",
-   "note": "No new related work found.",
-   "last_success": "2026-12-30"
+   "status": "Checked",
+   "note": "Dec 22 piece on financing the U.S. current account deficit; no limits proposed.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
    "status": "Checked",
    "note": "No new pieces proposing capital controls.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "AEI",
    "url": "https://www.aei.org/",
    "status": "Partial",
    "note": "No related work found.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Checked",
    "note": "No related work found.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
-   "note": "No new statement on limits.",
-   "last_success": "2026-12-30"
+   "note": "No new statement on limits since the Dec 8 AI-agent principles.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Partial",
-   "note": "Searches returned no new posts.",
-   "last_success": "2026-12-30"
+   "note": "No new posts since Dec 17.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Checked",
-   "note": "Dec 29 year-end BSA/AML and bank regulatory roundups cover known items; no circulating drafts on money limits.",
-   "last_success": "2026-12-30"
+   "note": "Year-end BSA/AML roundups cover known items; no circulating drafts on money limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "Podcast listings and transcript show a Dec 29 guest-hosted show on war powers and AI; no new specific claim about limits.",
-   "last_success": "2026-12-30"
+   "note": "Dec 30 show had a guest host and covered AI and fraud; no new specific claim about limits.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "glennbeck.com",
@@ -12875,31 +13068,32 @@
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
    "note": "No final regulations found; the 1% tax on cash-funded transfers continues.",
-   "last_success": "2026-12-30"
+   "last_success": "2026-12-31"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
-   "note": "No new specific claim about U.S. limits; viral 2027 bank-limit videos already rated No proof.",
-   "last_success": "2026-12-30"
+   "note": "No new specific claim about U.S. limits found; Somalia order coverage is factual news, not commentary claims.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No U.S. bank withdrawal limits. New: CEX.IO paused withdrawals Dec 29 (new item); Brasil Bitcoin shut after a suspected hack; BNG Bank (Netherlands) and Maybank Singapore cyber outages added.",
-   "last_success": "2026-12-30"
+   "note": "No U.S. bank withdrawal limits. CEX.IO resumed Dec 30; Coinbase disclosed a two-hour Solana pause on Dec 25; BNG and Maybank Singapore still restricted.",
+   "last_success": "2026-12-31"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "No new currency limits. Cambodia's cap for personal accounts unchanged to Jan 8; Iran's Dec 29 currency self-declaration system concerns exporters' earnings.",
-   "last_success": "2026-12-30"
+   "note": "No new currency limits abroad found; Cambodia's cap for personal accounts unchanged to Jan 8.",
+   "last_success": "2026-12-31"
   }
  ],
  "raise_level_triggers": [
+  "The Somalia transfer-ban approach extended to other countries, to groups of people (for example by immigration status or benefits) rather than one destination, to cash carried abroad, or to ordinary transfers abroad in general; or Treasury rules adding caps or approval steps for personal transfers to more countries.",
   "A cap on, or a government approval requirement for, individual transfers abroad, beyond sanctions and national-security investment screening.",
   "H.R. 8995, or any similar bill raising the remittance tax or extending it to bank- and card-funded transfers, getting a hearing, a markup or a ride on a must-pass bill.",
   "S. 3746, H.R. 7097, H.R. 8172 or any similar bill that bars or caps transfers abroad by people on public assistance getting a hearing, a markup, a companion bill or a ride on a must-pass bill.",
