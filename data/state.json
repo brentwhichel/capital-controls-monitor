@@ -8692,11 +8692,11 @@
    "id": "intl-iran-rial-fx-rationing-2026-11",
    "section": "international",
    "headline": "Iran's central bank blocks online rial withdrawals to bank accounts at eight crypto exchanges, Dec 5-8, as the rial trades past 3 million per dollar",
-   "date": "2026-12-03",
+   "date": "2026-12-30",
    "org": "Central Bank of Iran",
-   "what_changed": "Dec 15 check: still no report confirming whether online rial withdrawals at the eight platforms resumed after Dec 8 or were extended. Dec 13 check: no report confirms whether online rial withdrawals at the eight platforms resumed after the scheduled Dec 8 end. A Dec 7 Tasnim News Agency report (found this run) said the central bank plans to restore online payment-gateway access for three unnamed exchanges that met its real-time transaction-monitoring rules, once a joint working group on digital assets confirms they meet general requirements; access had not been restored and no date was given. Dec 8 check: the block was scheduled to end at noon Tehran time on Dec 8 (3:30 AM EST); as of about 7:35 AM EST, no report of an extension or of the end had been published. Update, Dec 5: the three-day restriction began Saturday, Dec 5, and is scheduled to end at noon Tuesday, Dec 8. CoinDesk reported that it covers online bank (rial) withdrawals from the exchanges, the route people use to turn stablecoins back into rials in a bank account, rather than crypto balances. Iran International, citing Fars News Agency, named the eight platforms as AbanTether, Exonix, BitBarg, ArzPlus, Ramzinex, Nipoto, Affex and Iran Exchange; AbanTether said rial deposits and withdrawals would remain available after talks with authorities, though with possible delays. The central bank hasn't published the order or said whether it aims to curb capital flight. Earlier (Dec 3): the central bank announced the block, citing breaches of its rules, including what it called arbitrary stablecoin pricing. It follows a Nov 28 move limiting six exchanges' access to their bank accounts and a cap of 2,000 USDT (a dollar stablecoin) per user per day imposed in September and October, according to crypto trade press.",
+   "what_changed": "Update, Dec 30: The Central Bank of Iran said the cabinet approved a resolution formalizing its authority over crypto trading platforms: new and existing exchanges must get central bank licenses through the national licensing portal, and its remit covers stablecoins and gold-backed tokens. Existing platforms may keep operating under current law, and no deadline for permits was set. Dec 15 check: still no report confirming whether online rial withdrawals at the eight platforms resumed after Dec 8 or were extended. Dec 13 check: no report confirms whether online rial withdrawals at the eight platforms resumed after the scheduled Dec 8 end. A Dec 7 Tasnim News Agency report (found this run) said the central bank plans to restore online payment-gateway access for three unnamed exchanges that met its real-time transaction-monitoring rules, once a joint working group on digital assets confirms they meet general requirements; access had not been restored and no date was given. Dec 8 check: the block was scheduled to end at noon Tehran time on Dec 8 (3:30 AM EST); as of about 7:35 AM EST, no report of an extension or of the end had been published. Update, Dec 5: the three-day restriction began Saturday, Dec 5, and is scheduled to end at noon Tuesday, Dec 8. CoinDesk reported that it covers online bank (rial) withdrawals from the exchanges, the route people use to turn stablecoins back into rials in a bank account, rather than crypto balances. Iran International, citing Fars News Agency, named the eight platforms as AbanTether, Exonix, BitBarg, ArzPlus, Ramzinex, Nipoto, Affex and Iran Exchange; AbanTether said rial deposits and withdrawals would remain available after talks with authorities, though with possible delays. The central bank hasn't published the order or said whether it aims to curb capital flight. Earlier (Dec 3): the central bank announced the block, citing breaches of its rules, including what it called arbitrary stablecoin pricing. It follows a Nov 28 move limiting six exchanges' access to their bank accounts and a cap of 2,000 USDT (a dollar stablecoin) per user per day imposed in September and October, according to crypto trade press.",
    "summary": "Iran has long run a system in which the central bank decides who gets foreign currency at official rates, mainly importers of essential goods, while ordinary people trade at a much weaker open-market rate. Many Iranians use dollar stablecoins on local crypto exchanges to protect savings from inflation above 100% a year, and the stablecoin price on those exchanges acts as a live reading of the rial's value. The new step stops people from cashing out to their bank accounts from eight platforms for three days. It is a temporary, government-imposed withdrawal block on one type of platform, not on bank accounts themselves; the dollar traded at about 3.03 million rials on Dec 4, according to CoinDesk, and inflation was 74.5% in November. On Dec 2 Treasury said its Iran sanctions campaign has hit over 280 targets; those measures target Iran and named parties, not Americans' ordinary transfers.",
-   "plain": "Iran's central bank stopped people from moving money from eight crypto apps into their bank accounts from Dec 5 to 8, as Iran's money stays very weak. This is in Iran, not the U.S.",
+   "plain": "Iran's central bank has limited how people swap Iran's money through crypto sites as its money loses value. Now those sites need a central bank license.",
    "quote": {
     "text": "",
     "source_url": ""
@@ -8719,6 +8719,13 @@
     "date": null
    },
    "sources": [
+    {
+     "title": "Iran requires crypto exchanges to get central bank licenses",
+     "url": "https://en.cryptonomist.ch/2027/01/01/iran-crypto-licensing/",
+     "publisher": "The Cryptonomist",
+     "date": "2027-01-01",
+     "primary": false
+    },
     {
      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
@@ -8777,8 +8784,8 @@
     }
    ],
    "first_seen": "2026-11-29",
-   "updated_on": "2026-12-15",
-   "last_change": "2026-12-03",
+   "updated_on": "2027-01-02",
+   "last_change": "2026-12-30",
    "status": "EXPANDED",
    "open": true,
    "status_history": [
@@ -8789,6 +8796,11 @@
     },
     {
      "date": "2026-12-04",
+     "status": "EXPANDED",
+     "stage": "In effect"
+    },
+    {
+     "date": "2027-01-02",
      "status": "EXPANDED",
      "stage": "In effect"
     }
@@ -11633,12 +11645,12 @@
   "intl-bank-cyberattack-shutdowns-2026-12": {
    "id": "intl-bank-cyberattack-shutdowns-2026-12",
    "section": "banking_stress",
-   "headline": "Cyberattacks pause online banking at more banks abroad: Dutch public-sector lender BNG Bank goes offline from Dec 28, delaying some municipal welfare payments, and Maybank Singapore reports unauthorized transfers",
-   "date": "2026-12-31",
-   "org": "Interbank (Peru); Caixa Geral de Depósitos (Portugal); Bank of India; Bank of Cyprus; Saraswat Co-operative Bank (India); BNG Bank, NIBC and Ayvens Bank (Netherlands); Maybank Singapore",
-   "what_changed": "Update, Dec 31: BNG Bank said at 3:00 PM local time on Dec 31 that its online portal Mijn BNG will stay unavailable until at least Monday, Jan 4, so customers still cannot enter or authorize payments online; it is restoring payment services step by step and will give its next update on Jan 4. Its other services, including incoming payments, keep running, and it is helping customers such as municipalities make urgent payments like living allowances another way. Update, Dec 30-31: BNG Bank said its online portal Mijn BNG remains unavailable on Dec 31, so customers cannot enter or authorize new payments online, while its other banking services keep running. Maybank Singapore said on Dec 30 that attackers exploited two weaknesses in its web-banking login and second-factor checks; it has reimbursed affected customers and fixed both weaknesses, but its web banking stays suspended and online transfer limits stay lowered while testing continues. New Dec 28-29: In the Netherlands, BNG Bank, a public-sector bank whose customers are mainly municipalities, healthcare institutions and housing groups, took some systems offline on Dec 28 after a security incident, so customers could not enter or authorize payments in its online portal. Several municipalities said welfare benefits and living allowances were delayed, and Amsterdam found another way to pay. BNR reported on the evening of Dec 29 that BNG did not expect service back on Dec 30. Two other Dutch banks, NIBC and Ayvens Bank, restricted access to savings platforms after heightened cyber activity; NIBC restored most access on Dec 29. In Singapore, Maybank has restricted its web banking since Dec 25 after a cyber incident; it said about 1,160 customers were affected and 138 saw unauthorized transfers totaling about S$227,000 (CNA). India's Saraswat Co-operative Bank expected digital service back on Dec 28; full restoration still isn't confirmed. Earlier: New Dec 27-28: India's Saraswat Co-operative Bank, a Mumbai-based lender, put its digital channels on hold on Dec 27 after a cyber incident, covering retail and corporate mobile banking, internet banking and its website; PTI reported ATM withdrawals were also interrupted while branches kept operating, that the bank told the Reserve Bank of India and began a forensic audit, and that no customer accounts were affected. A senior official expected service back by the evening of Dec 28, and a Dec 28 Rediff headline reported digital services restored. Bank of Cyprus said on Dec 28 that all services suspended on Dec 27 were fully restored, that its investigation found no customer data breach or unauthorized transactions, and that the incident appeared to be part of a wider automated global attack campaign. An ETBFSI tally published Dec 28 counted at least nine Indian banks reporting cyber incidents in December, six of which temporarily suspended digital services; it also listed Karur Vysya Bank (Dec 26, mobile app briefly suspended) and Axis Bank (Dec 27, no disruption). Bank of India had still given no date to restore online fund transfers, new payee additions and QR payments as of Dec 27. Earlier: Bank of Cyprus suspended Web Banking, its Joey app and some insurance apps on Dec 27 after suspicious activity that may be linked to a cyberattack. From Dec 20, Peru's Interbank shut its channels after an attack, with transfers between banks back on Dec 22; Portugal's state-owned Caixa Geral de Depósitos suspended its website, app and online banking from Dec 19-20 and restored them on Dec 24; on Dec 24, Bank of India suspended online fund transfers, new payee additions and QR payments after a cyber incident involving some customers' credentials. India's CSB Bank also reported unauthorized transactions in some accounts on Dec 24 and has since restored its digital services.",
+   "headline": "Cyberattacks pause online banking at more banks abroad: Italy's CSE, which runs systems for more than 200 banks, takes online banking offline from Dec 31 to Jan 4, and Dutch BNG Bank's payment portal stays down",
+   "date": "2027-01-02",
+   "org": "CSE consortium (Italy); BNG Bank (Netherlands); TJSB Sahakari Bank, Suryoday Small Finance Bank and ICICI Bank (India); Maybank Singapore; earlier Interbank (Peru), Caixa Geral de Depósitos (Portugal), Bank of India, Bank of Cyprus, Saraswat Co-operative Bank",
+   "what_changed": "Update, Dec 31-Jan 2: In Italy, CSE, a Bologna-based consortium that runs core IT systems for more than 200 banks with about five million online users, switched off internet and mobile banking at 6 p.m. on Dec 31 and plans to restore it at 7 a.m. on Monday, Jan 4 (about 85 hours), its second shutdown after an attack it detected on Dec 25; per reporting, several member banks kept ATMs and card payments working while online transfers and apps were off. One report counts at least 18 banks and banking providers in six European countries that restricted online services in the past two weeks. In India, TJSB Sahakari Bank disclosed a cyber incident on Jan 1 and suspended NEFT and RTGS transfers, internet and mobile banking pending a review, saying no funds were lost and branches stay open; Suryoday Small Finance Bank suspended internet banking on Jan 2 after a cyber incident, with mobile banking and payments still working; and ICICI Bank's digital services were disrupted on Dec 31-Jan 1, which the bank blamed on an internal technical issue, not a breach. BNG Bank's Mijn BNG portal remains unavailable until at least Jan 4, with its next update due that day at 12:00. Update, Dec 31: BNG Bank said at 3:00 PM local time on Dec 31 that its online portal Mijn BNG will stay unavailable until at least Monday, Jan 4, so customers still cannot enter or authorize payments online; it is restoring payment services step by step and will give its next update on Jan 4. Its other services, including incoming payments, keep running, and it is helping customers such as municipalities make urgent payments like living allowances another way. Update, Dec 30-31: BNG Bank said its online portal Mijn BNG remains unavailable on Dec 31, so customers cannot enter or authorize new payments online, while its other banking services keep running. Maybank Singapore said on Dec 30 that attackers exploited two weaknesses in its web-banking login and second-factor checks; it has reimbursed affected customers and fixed both weaknesses, but its web banking stays suspended and online transfer limits stay lowered while testing continues. New Dec 28-29: In the Netherlands, BNG Bank, a public-sector bank whose customers are mainly municipalities, healthcare institutions and housing groups, took some systems offline on Dec 28 after a security incident, so customers could not enter or authorize payments in its online portal. Several municipalities said welfare benefits and living allowances were delayed, and Amsterdam found another way to pay. BNR reported on the evening of Dec 29 that BNG did not expect service back on Dec 30. Two other Dutch banks, NIBC and Ayvens Bank, restricted access to savings platforms after heightened cyber activity; NIBC restored most access on Dec 29. In Singapore, Maybank has restricted its web banking since Dec 25 after a cyber incident; it said about 1,160 customers were affected and 138 saw unauthorized transfers totaling about S$227,000 (CNA). India's Saraswat Co-operative Bank expected digital service back on Dec 28; full restoration still isn't confirmed. Earlier: New Dec 27-28: India's Saraswat Co-operative Bank, a Mumbai-based lender, put its digital channels on hold on Dec 27 after a cyber incident, covering retail and corporate mobile banking, internet banking and its website; PTI reported ATM withdrawals were also interrupted while branches kept operating, that the bank told the Reserve Bank of India and began a forensic audit, and that no customer accounts were affected. A senior official expected service back by the evening of Dec 28, and a Dec 28 Rediff headline reported digital services restored. Bank of Cyprus said on Dec 28 that all services suspended on Dec 27 were fully restored, that its investigation found no customer data breach or unauthorized transactions, and that the incident appeared to be part of a wider automated global attack campaign. An ETBFSI tally published Dec 28 counted at least nine Indian banks reporting cyber incidents in December, six of which temporarily suspended digital services; it also listed Karur Vysya Bank (Dec 26, mobile app briefly suspended) and Axis Bank (Dec 27, no disruption). Bank of India had still given no date to restore online fund transfers, new payee additions and QR payments as of Dec 27. Earlier: Bank of Cyprus suspended Web Banking, its Joey app and some insurance apps on Dec 27 after suspicious activity that may be linked to a cyberattack. From Dec 20, Peru's Interbank shut its channels after an attack, with transfers between banks back on Dec 22; Portugal's state-owned Caixa Geral de Depósitos suspended its website, app and online banking from Dec 19-20 and restored them on Dec 24; on Dec 24, Bank of India suspended online fund transfers, new payee additions and QR payments after a cyber incident involving some customers' credentials. India's CSB Bank also reported unauthorized transactions in some accounts on Dec 24 and has since restored its digital services.",
    "summary": "These are single-bank outages caused by attacks, not government limits: each bank paused some digital channels to protect accounts while branches, cards, ATMs or mobile apps largely kept working, and most services came back within hours to days. India has seen the most cases in December, including a reported fraud of 92.54 crore rupees (about $11 million) at Bank of Maharashtra through unauthorized corporate transfers. Portugal's central bank governor called the wave of attacks 'unprecedented' and, per local reporting, advised households to keep a small amount of cash at home, similar to Canada's Dec 15 preparedness advice. Cambodia's central bank has separately capped transfers between banks for two weeks over cyber risks (tracked).",
-   "plain": "Some banks abroad still have online banking turned off after hacks. A Dutch bank that pays many town welfare benefits says its portal stays down until at least Jan 4. These are bank safety steps, not government limits.",
+   "plain": "More banks abroad turned off online banking after hacks, including over 200 Italian banks until Jan 4. These are bank safety steps, not government limits, and cards and cash machines mostly work.",
    "control_type": "Friction",
    "affected": "Named parties",
    "stage": "In effect",
@@ -11650,10 +11662,52 @@
    "why_it_matters": "Customers at these banks could not use some online services for hours to days, and officials are advising people to keep some cash on hand, the kind of access friction this tracker watches.",
    "why_it_might_not": "Each pause was a bank's own security step at one institution, mostly short, with branches, cards, ATMs or mobile apps largely working; none was a government order limiting withdrawals or transfers.",
    "next_milestone": {
-    "what": "BNG Bank's next update on restoring its payment portal; Bank of India and Saraswat Co-operative Bank confirm full restoration",
+    "what": "CSE restores online banking for Italian member banks (7 a.m. Jan 4) and BNG Bank's next update (12:00 Jan 4)",
     "date": "2027-01-04"
    },
    "sources": [
+    {
+     "title": "Italian Banks Suspend Online Banking for 85 Hours Over Cyber Risk",
+     "url": "https://insight.tmcnet.com/insight/italian-banks-suspend-online-banking-for-85-hours-over-cyber-risk-249367",
+     "publisher": "TMC Insight",
+     "date": "2027-01-01",
+     "primary": false
+    },
+    {
+     "title": "Italian Banks' Apps Stay Offline Until January 4 as Cyberattacks Push 18 European Lenders to Restrict Online Services",
+     "url": "https://asumetech.com/2027/01/02/european-banks-restrict-online-banking-cyberattacks-cse-italy/",
+     "publisher": "Asumetech",
+     "date": "2027-01-02",
+     "primary": false
+    },
+    {
+     "title": "Suryoday Small Finance Bank suspends internet banking after detecting cyber incident",
+     "url": "https://www.cnbctv18.com/personal-finance/suryoday-small-finance-bank-suspends-internet-banking-cyber-incident-20064450.htm",
+     "publisher": "CNBC TV18",
+     "date": "2027-01-02",
+     "primary": false
+    },
+    {
+     "title": "TJSB Sahakari Bank Suspends NEFT, RTGS, Internet, and Mobile Banking Following Cyber Incident",
+     "url": "https://neononsecurity.com/article/tjsb-sahakari-bank-cyber-incident-neft-rtgs-digital-banking-suspended",
+     "publisher": "Neon on Security",
+     "date": "2027-01-01",
+     "primary": false
+    },
+    {
+     "title": "ICICI Bank goes offline for 20 hours. Disruption raises questions amid a mystery",
+     "url": "https://www.indiatoday.in/business/story/icici-bank-outage-cyber-attack-data-breach-digital-services-december-cyber-incidents-itspc-3073074-2027-01-01",
+     "publisher": "India Today",
+     "date": "2027-01-01",
+     "primary": false
+    },
+    {
+     "title": "BNG Bank news: Mijn BNG will remain unavailable until at least next Monday",
+     "url": "https://www.bngbank.nl/en/news",
+     "publisher": "BNG Bank",
+     "date": "2026-12-31",
+     "primary": true
+    },
     {
      "title": "Update on the security incident of 30 December 2026",
      "url": "https://www.bngbank.nl/en/news/update-on-the-security-incident-of-30-December-2026",
@@ -11796,8 +11850,8 @@
     }
    ],
    "first_seen": "2026-12-26",
-   "updated_on": "2027-01-01",
-   "last_change": "2026-12-31",
+   "updated_on": "2027-01-02",
+   "last_change": "2027-01-02",
    "status": "EXPANDED",
    "open": true,
    "status_history": [
@@ -11828,6 +11882,11 @@
     },
     {
      "date": "2027-01-01",
+     "status": "EXPANDED",
+     "stage": "In effect"
+    },
+    {
+     "date": "2027-01-02",
      "status": "EXPANDED",
      "stage": "In effect"
     }
@@ -12044,12 +12103,12 @@
   "eo-2026-12-30-somalia-transfers": {
    "id": "eo-2026-12-30-somalia-transfers",
    "section": "official_us",
-   "headline": "President bans nearly all money transfers to Somalia from or through the U.S., or by any U.S. person anywhere, under emergency economic powers (IEEPA)",
-   "date": "2026-12-30",
+   "headline": "President bans nearly all money transfers to Somalia from or through the U.S., or by any U.S. person anywhere, under emergency economic powers (IEEPA); transfer firms stop U.S.-to-Somalia service",
+   "date": "2027-01-01",
    "org": "The White House; U.S. Treasury (OFAC)",
-   "what_changed": "New Dec 30: the President signed the executive order 'Addressing Threats to the United States Posed by the Situation in Somalia' under the International Emergency Economic Powers Act (IEEPA), building on the Somalia national emergency declared in 2010 and expanded in 2012. Section 2 prohibits any payment or transfer of funds, directly or indirectly, to Somalia from or through the United States, or by a U.S. person wherever located, including under contracts signed earlier, and bans attempts to evade it. Exceptions cover official U.S. government business and humanitarian aid or commercial activity that Treasury authorizes in consultation with the State Department; Treasury may also issue licenses and rules. The same day, OFAC issued Somalia General License 1, which authorizes transactions initiated on or before Dec 30 and, per reporting, commercial transactions until 12:01 a.m. Eastern on Mar 3, 2027. New personal family remittances are not covered by the license. The President first announced the plan on Dec 27; this monitor did not log that announcement until today. The order had not yet been published in the Federal Register as of this check.",
+   "what_changed": "Update, Jan 1-2: Money-transfer firms began carrying out the ban. Dahabshiil, one of Somalia's largest transfer companies, posted a notice on Jan 1 that U.S.-to-Somalia transfers are temporarily unavailable, with no date to resume; PaySii halted personal transfers between the two countries; and WorldRemit customers told Al Jazeera the company said it would stop processing transfers to Somalia from any country and refund pending payments. Somalia's government sought urgent talks with Washington, with a state minister telling Reuters the order 'makes no exception for families.' As of Jan 2 the order is still not published in the Federal Register, and OFAC has issued no new Somalia guidance beyond General License 1. New Dec 30: the President signed the executive order 'Addressing Threats to the United States Posed by the Situation in Somalia' under the International Emergency Economic Powers Act (IEEPA), building on the Somalia national emergency declared in 2010 and expanded in 2012. Section 2 prohibits any payment or transfer of funds, directly or indirectly, to Somalia from or through the United States, or by a U.S. person wherever located, including under contracts signed earlier, and bans attempts to evade it. Exceptions cover official U.S. government business and humanitarian aid or commercial activity that Treasury authorizes in consultation with the State Department; Treasury may also issue licenses and rules. The same day, OFAC issued Somalia General License 1, which authorizes transactions initiated on or before Dec 30 and, per reporting, commercial transactions until 12:01 a.m. Eastern on Mar 3, 2027. New personal family remittances are not covered by the license. The President first announced the plan on Dec 27; this monitor did not log that announcement until today. The order had not yet been published in the Federal Register as of this check.",
    "summary": "This is the first U.S. order in this monitor's tracking that bans ordinary people's personal transfers abroad to a whole country, rather than to named sanctioned people, firms or banks. The White House says Somalia receives over $3 billion a year in family remittances and that the militant group al-Shabaab intercepts part of them; Reuters and rights groups note it gave no specific evidence. Somalia's central bank warned that blocking licensed channels would push money into informal networks that are harder to monitor. It applies to all U.S. citizens, permanent residents and anyone in the U.S., and to banks, money-transfer firms and payment apps that must stop Somalia-bound transfers. It does not limit transfers to any other country, withdrawals or domestic payments. It uses the same legal tool long used for country embargoes such as Iran and Cuba, and was issued on top of an existing sanctions emergency.",
-   "plain": "The President banned almost all money sent from the U.S. to Somalia, including money families send home. It does not limit sending money to other countries or taking money out of the bank.",
+   "plain": "The President banned almost all money sent from the U.S. to Somalia, and transfer companies have now stopped these payments. The ban does not cover other countries or taking money out of the bank.",
    "control_type": "Prohibition",
    "affected": "Sector or group",
    "stage": "In effect",
@@ -12071,6 +12130,20 @@
     "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
    },
    "sources": [
+    {
+     "title": "Dahabshiil suspends U.S.-to-Somalia money transfers following Trump's executive order",
+     "url": "https://hiiraan.com/news4/2027/Jan/207159/dahabshiil_suspends_ustosomalia_money_transfers_following_trumps_executive_order.aspx",
+     "publisher": "Hiiraan Online",
+     "date": "2027-01-02",
+     "primary": false
+    },
+    {
+     "title": "Somalia seeks urgent talks as Trump's remittance ban cuts off family support",
+     "url": "https://www.eziguide.com/news/world/somalia-seeks-urgent-talks-as-trumps-remittance-ban-cuts-off-family-support/",
+     "publisher": "Eziguide (citing Reuters and Al Jazeera)",
+     "date": "2027-01-01",
+     "primary": false
+    },
     {
      "title": "Addressing Threats to the United States Posed by the Situation in Somalia (executive order)",
      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
@@ -12122,13 +12195,18 @@
     }
    ],
    "first_seen": "2026-12-31",
-   "updated_on": "2026-12-31",
-   "last_change": "2026-12-30",
-   "status": "NEW",
+   "updated_on": "2027-01-02",
+   "last_change": "2027-01-01",
+   "status": "EXPANDED",
    "status_history": [
     {
      "date": "2026-12-31",
      "status": "NEW",
+     "stage": "In effect"
+    },
+    {
+     "date": "2027-01-02",
+     "status": "EXPANDED",
      "stage": "In effect"
     }
    ],
@@ -12179,6 +12257,114 @@
    "status_history": [
     {
      "date": "2027-01-01",
+     "status": "NEW",
+     "stage": "In effect"
+    }
+   ],
+   "open": true
+  },
+  "intl-china-pboc-law-digital-yuan-2026-12": {
+   "id": "intl-china-pboc-law-digital-yuan-2026-12",
+   "section": "international",
+   "headline": "China writes the digital yuan into its central bank law; the change takes effect Apr 1, 2027",
+   "date": "2026-12-31",
+   "org": "National People's Congress Standing Committee; People's Bank of China",
+   "what_changed": "New Dec 31: China's top legislature adopted amendments to the People's Bank of China Law. Amended Article 15 defines the renminbi as including both physical and digital forms, and keeps the rule that no organization or individual in China may refuse renminbi offered to settle debts. The revised law takes effect Apr 1, 2027.",
+   "summary": "The change gives the digital yuan (e-CNY), China's central bank digital currency, explicit legal status as national currency. The refusal ban already existed for renminbi; it now plainly covers the digital form too. Per reporting, the amendment is part of a wider reform of China's financial regulatory framework. It does not by itself set new holding or spending limits.",
+   "plain": "China made its digital money, run by its central bank, part of its money law from April 1, so people in China cannot refuse it. This does not affect the U.S.",
+   "control_type": "Visibility",
+   "affected": "Sector or group",
+   "stage": "Adopted",
+   "tier": 1,
+   "signal_numbers": [
+    6
+   ],
+   "direction": "Toward controls",
+   "evidence": "Credible reporting",
+   "us_link": "None direct. U.S. law bars the Fed from issuing a retail digital dollar through 2030; this shows a major economy deepening the legal role of a CBDC.",
+   "why_it_matters": "A CBDC that merchants cannot refuse gives the central bank a payment channel it can see into and program, which is the kind of infrastructure this tracker watches.",
+   "why_it_might_not": "It confirms the legal status of a currency China has piloted for years; it adds no new limits, and the U.S. has taken the opposite path.",
+   "next_milestone": {
+    "what": "Amended central bank law takes effect",
+    "date": "2027-04-01"
+   },
+   "sources": [
+    {
+     "title": "China Writes Digital Yuan Into Law, Legal Status from April 1",
+     "url": "https://thedailycpec.com/china-digital-yuan-legal-status-april-2027/",
+     "publisher": "The Daily CPEC",
+     "date": "2027-01-01",
+     "primary": false
+    }
+   ],
+   "first_seen": "2027-01-02",
+   "updated_on": "2027-01-02",
+   "last_change": "2026-12-31",
+   "status": "NEW",
+   "status_history": [
+    {
+     "date": "2027-01-02",
+     "status": "NEW",
+     "stage": "Adopted"
+    }
+   ],
+   "open": true
+  },
+  "intl-uganda-cash-withdrawal-caps-2027": {
+   "id": "intl-uganda-cash-withdrawal-caps-2027",
+   "section": "international",
+   "headline": "Uganda's central bank caps over-the-counter cash withdrawals from Jan 1, 2027: 50 million shillings (about $11,600) a day for individuals",
+   "date": "2027-01-01",
+   "org": "Bank of Uganda",
+   "what_changed": "In effect Jan 1, 2027: Under rules the Bank of Uganda announced in June 2026, individuals may withdraw at most UGX 50 million a day and UGX 250 million a week in cash over bank counters, per account; business accounts are capped at UGX 500 million a day and UGX 2.5 billion a week, with waivers for cash-heavy sectors. Interbank cheque limits are halved, from UGX 10 million to UGX 5 million. Electronic channels are exempt, per reporting.",
+   "summary": "The central bank says the caps support its e-payments strategy and a 'cash-lite' economy, not a banking or currency crisis. They limit only physical cash taken over the counter; people can still move larger amounts electronically. This monitor found the measure on Jan 2, the day after it took effect.",
+   "plain": "Uganda now limits how much cash a person can take out over a bank counter, to about $11,600 a day. People can still move more money online, since the goal is more digital payments.",
+   "control_type": "Prohibition",
+   "affected": "Sector or group",
+   "stage": "In effect",
+   "tier": 3,
+   "signal_numbers": [
+    13
+   ],
+   "direction": "Toward controls",
+   "evidence": "Credible reporting",
+   "us_link": "None direct. It is a government cap on everyday cash withdrawals, a Tier 3 type of measure, used abroad to push digital payments rather than to stop a bank run; no U.S. agency has proposed anything similar.",
+   "why_it_matters": "It is a standing, government-set cap on how much cash ordinary bank customers may withdraw, justified by a policy goal (less cash) rather than an emergency.",
+   "why_it_might_not": "The cap is high by local standards, applies only to over-the-counter cash, leaves electronic transfers free and is in a country with no link to U.S. policy.",
+   "next_milestone": {
+    "what": "Any change to the caps or the waiver rules",
+    "date": null
+   },
+   "sources": [
+    {
+     "title": "Uganda Caps Daily Bank Cash Withdrawals From January",
+     "url": "https://khusoko.com/2026/12/30/uganda-caps-daily-bank-cash-withdrawals-from-january/",
+     "publisher": "Kenyan Wall Street (Khusoko)",
+     "date": "2026-12-30",
+     "primary": false
+    },
+    {
+     "title": "BOU sets cash, cheque withdrawal limits for individuals and businesses",
+     "url": "https://dailyexpress.co.ug/2026/06/04/bou-sets-cash-cheque-withdrawal-limits-for-individuals-and-businesses/",
+     "publisher": "Daily Express (Uganda)",
+     "date": "2026-06-04",
+     "primary": false
+    },
+    {
+     "title": "Uganda to cap cash withdrawals from banks starting Jan 1, 2027",
+     "url": "https://kenya-today.com/report-uganda-to-cap-cash-withdrawals-from-banks-starting-jan-1-2027-49146/",
+     "publisher": "Kenya Today",
+     "date": "2026-12-30",
+     "primary": false
+    }
+   ],
+   "first_seen": "2027-01-02",
+   "updated_on": "2027-01-02",
+   "last_change": "2027-01-01",
+   "status": "NEW",
+   "status_history": [
+    {
+     "date": "2027-01-02",
      "status": "NEW",
      "stage": "In effect"
     }
@@ -12422,49 +12608,59 @@
   {
    "date": "2027-01-01",
    "level": "YELLOW"
+  },
+  {
+   "date": "2027-01-02",
+   "level": "YELLOW"
   }
  ],
  "github_user": "brentwhichel",
  "repo": "capital-controls-monitor",
  "monitor": "Capital Controls Early-Warning Monitor",
  "report": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "level": "YELLOW",
-  "bottom_line": "A quiet holiday stretch: no new federal step toward limits since the Dec 30 Somalia transfer ban, which remains the biggest item; Florida's daily caps on crypto ATM purchases took effect today, and a Dutch public-sector bank's payment portal stays down after a cyberattack.",
-  "level_reason": "The level stays YELLOW. The Somalia order (a Tier 2 ban on transfers to one named country under a long-standing sanctions emergency) counts toward YELLOW, not ORANGE, under this monitor's rules, and it has not yet appeared in the Federal Register or been followed by new OFAC guidance. Other official Tier 1 steps with dates inside 90 days keep YELLOW in place: the GENIUS Act takes effect Jan 18 while the FinCEN/OFAC stablecoin freeze-capability rule still awaits publication; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open until Jan 19; the Minnesota transfer-reporting order runs to Feb 6; the MEXC transfer ban starts Feb 8; and Treasury's wider outbound-investment rule is due by Mar 13. Florida's crypto ATM caps are a state anti-fraud rule on one kind of machine and do not raise the level; the BNG outage is a single bank's security step abroad.",
-  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Two items are flagged: Florida's crypto ATM law took effect Jan 1, capping kiosk purchases at $2,000 a day for new customers and $10,000 for existing ones (new); and Dutch BNG Bank said its payment portal stays offline until at least Jan 4 (expanded). Also checked: the Jan 4 Federal Register issue has only routine items and the Somalia order is still unpublished there; OFAC, FinCEN, Treasury, the Fed, FDIC, SEC and CFTC posted nothing new on limits since Dec 30; the CFPB's new director was sworn in Dec 31; Dec 31 presidential actions covered auto tariffs and a Communist Control Act memo on Cuba, not money movement; Australia joined Canada in higher holiday cash demand, with no limits set. No new specific claim about U.S. limits from Glenn Beck or other commentators. Checked as of about 7:35 AM EST on Friday, Jan 1, 2027.",
-  "flags_lede": "What's new or changed since the previous report on Dec 31, 2026.",
+  "bottom_line": "Still YELLOW: the Somalia transfer ban is now being carried out, with major transfer firms stopping U.S.-to-Somalia payments, but no new federal step toward limits appeared over the holiday; abroad, Uganda's cash withdrawal caps took effect and a shared IT provider took more than 200 Italian banks' online banking offline until Jan 4.",
+  "level_reason": "The level stays YELLOW. The Somalia order remains a Tier 2 ban on transfers to one named country under an existing sanctions emergency, which counts toward YELLOW, not ORANGE, under this monitor's rules; companies stopping service is it taking effect, not a wider scope, and it is still unpublished in the Federal Register. Official Tier 1 steps with dates inside 90 days keep YELLOW in place: the GENIUS Act takes effect Jan 18 while the FinCEN/OFAC stablecoin freeze-capability rule awaits publication; Treasury's paper-check rule takes effect Jan 19; FinCEN's customer due diligence proposal is open until Jan 19; the Minnesota transfer-reporting order runs to Feb 6; the MEXC transfer ban starts Feb 8; and the final outbound-investment rule is due by Mar 13. Uganda's cash caps, China's digital-yuan law and the bank outages abroad are foreign or single-bank measures and do not raise the U.S. level.",
+  "change_text": "Yesterday: YELLOW. Today: YELLOW, unchanged. Five items are flagged: money-transfer firms Dahabshiil and PaySii stopped U.S.-to-Somalia transfers and WorldRemit told customers it would stop Somalia transfers from any country, while Somalia sought urgent talks (Somalia ban, expanded); Uganda's caps on over-the-counter cash withdrawals took effect Jan 1 (new); Italy's CSE took online banking for more than 200 banks offline from Dec 31 to Jan 4, and India's TJSB and Suryoday banks paused digital channels after cyber incidents (expanded); China wrote the digital yuan into its central bank law, effective Apr 1 (new); and Iran's cabinet required crypto exchanges to get central bank licenses (expanded). Also checked: the Jan 4 Federal Register issue holds only routine items and the Somalia order is still not on file; Treasury, OFAC, FinCEN, the Fed, FDIC, SEC, CFTC and CFPB posted nothing new on limits since Dec 31; the Fed's Dec 31 balance sheet shows primary credit averaging about $11.0 billion and no emergency lending; no U.S. bank failed in 2027 so far; North Carolina's crypto kiosk licensing law took effect Jan 1; the 119th Congress ends at noon Jan 3, so pending bills tracked here lapse unless reintroduced. No new specific claim about U.S. limits from Glenn Beck or other commentators. Checked as of about 7:25 AM EST on Saturday, Jan 2, 2027.",
+  "flags_lede": "What's new or changed since the previous report on Jan 1, 2027.",
   "flags": [
    {
-    "id": "fl-hb505-crypto-kiosk-limits",
+    "id": "eo-2026-12-30-somalia-transfers",
+    "movement": "EXPANDED"
+   },
+   {
+    "id": "intl-uganda-cash-withdrawal-caps-2027",
     "movement": "NEW"
    },
    {
     "id": "intl-bank-cyberattack-shutdowns-2026-12",
     "movement": "EXPANDED"
+   },
+   {
+    "id": "intl-china-pboc-law-digital-yuan-2026-12",
+    "movement": "NEW"
+   },
+   {
+    "id": "intl-iran-rial-fx-rationing-2026-11",
+    "movement": "EXPANDED"
    }
   ],
-  "sources_checked_through": "2027-01-01T07:35:00-05:00",
-  "refreshed_at": "2027-01-01T06:20:18-06:00",
+  "sources_checked_through": "2027-01-02T07:25:00-05:00",
+  "refreshed_at": "2027-01-02T06:23:32-06:00",
   "plain": {
-   "today": "Most people in the U.S. can still take out, move and save their money. The rule that stops almost all money sent to Somalia is still the biggest change.",
-   "worry": "Not for most people. The new rules cover money sent to one country, Somalia, and crypto machines in Florida. No rule limits taking cash out of the bank or sending money to other places.",
+   "today": "Most people in the U.S. can still take out, move and save their money. The ban on sending money to Somalia is now in force, and companies have stopped those payments.",
+   "worry": "Not for most people. The big U.S. change covers money sent to one country, Somalia. No U.S. rule limits taking cash out of the bank or sending money to other places.",
    "watch": [
     "A ban like the Somalia one for more countries, or for money sent abroad in general.",
-    "Limits on how much cash people can take out of the bank, or caps on sending money between banks.",
+    "Limits on how much cash people can take out of the bank, like the new ones in Uganda.",
     "Rules that keep people from their own savings for old age, or make those savings buy government bonds."
    ],
-   "changes_lede": "There are two changes. Florida now limits spending at crypto machines, and a Dutch bank's online payments are still down after a hack."
+   "changes_lede": "There are five changes. Companies stopped sending money to Somalia, Uganda now limits cash taken from banks, and more banks abroad shut online banking after hacks."
   },
   "layout": "v2-plain-first"
  },
  "upcoming_dates": [
-  {
-   "date": "2027-01-01",
-   "what": "Brazilian banks must start telling customers about the night, weekend and holiday limits and allow early adoption (Resolution BCB No. 639)",
-   "item_id": "intl-brazil-bcb-639-night-weekend-limits-2026-12",
-   "url": "https://www.bcb.gov.br/detalhenoticia/21369/nota"
-  },
   {
    "date": "2027-01-03",
    "what": "119th Congress ends and the 120th convenes; pending bills (H.R. 8995, S. 6023 and H.R. 11513 on real-time deposit access, H.R. 1799, H.R. 9331, the CLARITY Act, and S. 3746, H.R. 7097 and H.R. 8172 on transfers abroad by people on public assistance) expire unless enacted",
@@ -12472,8 +12668,8 @@
    "url": "https://www.congress.gov/119/bills/hr8995/BILLS-119hr8995ih.pdf"
   },
   {
-   "date": "2027-01-03",
-   "what": "Fed's FedNow intermediaries rule takes effect (30 days after Dec 4 publication; computed)",
+   "date": "2027-01-04",
+   "what": "Fed's FedNow intermediaries rule takes effect, opening FedNow to the U.S. leg of some cross-border payments (Jan 4 per reporting)",
    "item_id": "fed-fednow-intermediaries-2026-12-01",
    "url": "https://www.federalregister.gov/d/2026-24595"
   },
@@ -12485,8 +12681,9 @@
   },
   {
    "date": "2027-01-04",
-   "what": "BNG Bank's next update on restoring its Mijn BNG payment portal after the Dec 28 security incident",
-   "url": "https://www.bngbank.nl/en/news/update-on-the-security-incident-of-30-December-2026"
+   "what": "BNG Bank's next update (12:00 local) on restoring its Mijn BNG payment portal; Italy's CSE plans to restore online banking for more than 200 banks at 7 a.m.",
+   "url": "https://www.bngbank.nl/en/news/update-on-the-security-incident-of-30-December-2026",
+   "item_id": "intl-bank-cyberattack-shutdowns-2026-12"
   },
   {
    "date": "2027-01-05",
@@ -12550,6 +12747,12 @@
    "date": "2027-01-19",
    "what": "Treasury's final rule narrowing paper-check exceptions for federal payments takes effect (Fiscal Service, 2026-25864)",
    "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25864/management-of-federal-agency-disbursements"
+  },
+  {
+   "date": "2027-01-19",
+   "what": "Carlyle Credit Solutions' quarterly tender offer expires (11:59 p.m. Eastern), one of the private credit funds with capped withdrawals",
+   "item_id": "private-credit-withdrawal-caps-2026-q4",
+   "url": "https://www.crowdfundedwealth.com/articles/carlyle-credit-solutions-tender-offer-q1-2027-nav"
   },
   {
    "date": "2027-01-25",
@@ -12668,6 +12871,12 @@
    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
   },
   {
+   "date": "2027-04-01",
+   "what": "China's amended central bank law, naming the digital yuan as legal currency, takes effect",
+   "item_id": "intl-china-pboc-law-digital-yuan-2026-12",
+   "url": "https://thedailycpec.com/china-digital-yuan-legal-status-april-2027/"
+  },
+  {
    "date": "2027-04-09",
    "what": "Congo's ban on paying for goods and services with foreign-currency cash takes effect",
    "item_id": "intl-drc-foreign-cash-payment-ban-2027",
@@ -12768,294 +12977,294 @@
    "source": "Federal Register public inspection (current)",
    "url": "https://www.federalregister.gov/public-inspection/current",
    "status": "Checked",
-   "note": "Dec 31 filings reviewed for the Jan 4 issue: 46 routine documents (OCC privacy notice, Fed bank-control notices, SEC exchange filings); the Somalia order is not yet on file.",
-   "last_success": "2027-01-01"
+   "note": "Dec 31 regular and special filings for the Jan 4 issue: 47 routine documents (OCC privacy notice, FAA, EPA, Coast Guard); the Somalia order is still not on file.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Federal Register documents (via web search)",
    "url": "https://www.federalregister.gov/",
    "status": "Checked",
-   "note": "Jan 4 issue table of contents has only routine items; the Somalia order and the FinCEN/OFAC stablecoin rule are still unpublished.",
-   "last_success": "2027-01-01"
+   "note": "No new Treasury, FinCEN or banking-agency document on limits; the Somalia order and the FinCEN/OFAC stablecoin rule remain unpublished (an executive-action tracker also shows the order as not yet published).",
+   "last_success": "2027-01-02"
   },
   {
    "source": "OIRA rules under review",
    "url": "https://www.reginfo.gov/public/do/eoReviewSearch",
    "status": "Partial",
-   "note": "Dec 31 review list reviewed in part; nothing new on limits found, and the FDIC stablecoin sanctions-compliance rule remains pending.",
-   "last_success": "2027-01-01"
+   "note": "Review list read in part; nothing new on limits found; the FDIC stablecoin sanctions-compliance rule remains pending.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Unified Agenda",
    "url": "https://www.reginfo.gov/public/do/eAgendaMain",
    "status": "Partial",
    "note": "No new agenda edition found.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Regulations.gov",
    "url": "https://www.regulations.gov/",
    "status": "Partial",
    "note": "No new Treasury or banking-agency docket on limits found.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Treasury press releases",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "Newest release is still Dec 23 (GENIUS Act state-regime rule); nothing new on limits.",
-   "last_success": "2027-01-01"
+   "note": "Newest release is still Dec 23 (GENIUS Act state-regime rule); nothing new over the holiday.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Treasury Outbound Investment Security Program",
    "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
    "status": "Checked",
    "note": "No change; the final COINS Act rule is due by Mar 13, 2027.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "OFAC recent actions",
    "url": "https://ofac.treasury.gov/recent-actions",
    "status": "Checked",
-   "note": "Newest action is still the Dec 30 Somalia order and General License 1; no new Somalia guidance.",
-   "last_success": "2027-01-01"
+   "note": "Newest action is still the Dec 30 Somalia order and General License 1; the Somalia program page lists no new guidance.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "FinCEN news",
    "url": "https://www.fincen.gov/news",
    "status": "Checked",
    "note": "Newest item is still the Dec 30 MEXC delay; nothing new.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "FSOC",
    "url": "https://home.treasury.gov/policy-issues/financial-markets-financial-institutions-and-fiscal-service/fsoc",
    "status": "Partial",
-   "note": "No FSOC release found since the Dec 10 meeting readout.",
-   "last_success": "2027-01-01"
+   "note": "Page index not refreshed; no FSOC release found since the Dec 10 meeting readout.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Treasury officials' speeches",
    "url": "https://home.treasury.gov/news/press-releases",
    "status": "Checked",
-   "note": "No new remarks on stablecoins, payments or capital flows over the holiday.",
-   "last_success": "2027-01-01"
+   "note": "No new remarks on stablecoins, payments or capital flows; Treasury is planning G7 finance meetings under the 2027 U.S. presidency.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Fed press releases",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
    "status": "Checked",
    "note": "Newest release still Dec 21; nothing on limits.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Fed speeches and testimony",
    "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
    "status": "Checked",
-   "note": "No new speeches since Dec 18.",
-   "last_success": "2027-01-01"
+   "note": "No new speeches since Dec 18; no 2027 speeches yet.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Fed Financial Stability Report",
    "url": "https://www.federalreserve.gov/publications/financial-stability-report.htm",
    "status": "Checked",
    "note": "November 2026 report is the latest.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Fed H.4.1",
    "url": "https://www.federalreserve.gov/releases/h41/",
-   "status": "Partial",
-   "note": "The release page index was not refreshed; no newer weekly data read this run (last read: Dec 28 data, about $9.1 billion primary credit, no emergency lending).",
-   "last_success": "2027-01-01"
+   "status": "Checked",
+   "note": "Dec 31 release (week to Dec 30): primary credit averaged about $11.0 billion, up $1.8 billion; secondary credit and other credit extensions zero; no emergency lending.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "FDIC press releases",
    "url": "https://www.fdic.gov/news/press-releases",
    "status": "Checked",
    "note": "Newest still Dec 29 CRA thresholds; nothing on limits.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "FDIC failed bank list",
    "url": "https://www.fdic.gov/bank-failures/failed-bank-list",
    "status": "Checked",
-   "note": "2026 ended with seven failures; none after United Fidelity Bank (Nov 27).",
-   "last_success": "2027-01-01"
+   "note": "No failure since United Fidelity Bank (Nov 27); none in 2027.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "FDIC Financial Institution Letters",
    "url": "https://www.fdic.gov/news/financial-institution-letters",
    "status": "Checked",
-   "note": "Newest is still Dec 30 FIL-83 (routine).",
-   "last_success": "2027-01-01"
+   "note": "Newest is still Dec 30 FIL-83 (pre-failure loan pool marketing; routine).",
+   "last_success": "2027-01-02"
   },
   {
    "source": "OCC",
    "url": "https://www.occ.gov/",
    "status": "Partial",
    "note": "Only a routine Privacy Act notice in the Jan 4 Federal Register; no OCC news page read.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "SEC press releases",
    "url": "https://www.sec.gov/newsroom/press-releases",
    "status": "Checked",
    "note": "Newest is still Dec 21; nothing on fund redemptions or liquidity.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "CFPB newsroom",
    "url": "https://www.consumerfinance.gov/about-us/newsroom/",
    "status": "Checked",
-   "note": "Dec 31: new director sworn in; nothing on limits.",
-   "last_success": "2027-01-01"
+   "note": "Newest is the Dec 31 swearing-in of the new director; nothing on limits.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "CFTC press releases",
    "url": "https://www.cftc.gov/PressRoom/PressReleases",
    "status": "Checked",
    "note": "Newest is Dec 22; nothing on limits.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "White House presidential actions",
    "url": "https://www.whitehouse.gov/presidential-actions/",
    "status": "Checked",
-   "note": "Dec 31: auto-tariff proclamations, a memorandum on enforcing the Communist Control Act against people tied to Cuba's government, and seven bill signings; none limit money movement.",
-   "last_success": "2027-01-01"
+   "note": "No new actions since Dec 31 (auto tariffs, Cuba memo); no new money-movement orders.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Congress.gov",
    "url": "https://www.congress.gov/",
    "status": "Partial",
-   "note": "No new action on tracked bills; the 119th Congress ends Jan 3 and pending bills then lapse.",
-   "last_success": "2027-01-01"
+   "note": "No new action on tracked bills; the 119th Congress ends at noon Jan 3 and the 120th convenes the same day.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "House Financial Services calendar",
    "url": "https://financialservices.house.gov/calendar/",
    "status": "Partial",
-   "note": "No hearings or markups scheduled over the holiday.",
-   "last_success": "2027-01-01"
+   "note": "No hearings or markups scheduled.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Senate Banking Committee",
    "url": "https://www.banking.senate.gov/",
    "status": "Partial",
-   "note": "No hearings scheduled over the holiday.",
-   "last_success": "2027-01-01"
+   "note": "No hearings scheduled.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "GAO",
    "url": "https://www.gao.gov/",
-   "status": "Partial",
-   "note": "No new report on payments found.",
+   "status": "Not checked",
+   "note": "The reports page could not be read this run, and searches found no new GAO report on payments.",
    "last_success": "2027-01-01"
   },
   {
    "source": "CRS reports",
    "url": "https://crsreports.congress.gov/",
    "status": "Not checked",
-   "note": "Not searched this run; last confirmed check Dec 28.",
+   "note": "Site search returned nothing this run; last confirmed check Dec 28.",
    "last_success": "2026-12-28"
   },
   {
    "source": "State bills (LegiScan)",
    "url": "https://legiscan.com/",
    "status": "Checked",
-   "note": "Florida's crypto kiosk caps took effect Jan 1 (new item); Minnesota's kiosk removal deadline was Dec 31; New Jersey's ban (S2141) still awaits the governor.",
-   "last_success": "2027-01-01"
+   "note": "North Carolina's crypto kiosk licensing law (HB 920) took effect Jan 1; Florida's kiosk caps in effect; New Jersey's ban (S2141) still awaits the governor.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "IMF publications and eLibrary",
    "url": "https://www.elibrary.imf.org/",
    "status": "Partial",
    "note": "No new paper on capital flow measures found.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "BIS",
    "url": "https://www.bis.org/",
    "status": "Checked",
    "note": "Newest items are still Dec 18-21; nothing on limits for individuals.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "FSB",
    "url": "https://www.fsb.org/",
    "status": "Checked",
    "note": "No new item on limits for individuals.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "FATF",
    "url": "https://www.fatf-gafi.org/",
    "status": "Partial",
    "note": "No new publication on payment transparency found.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "ECB digital euro",
    "url": "https://www.ecb.europa.eu/euro/digital_euro/html/index.en.html",
    "status": "Partial",
    "note": "No change to the holding-limit plan since the Dec 10 political deal.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Bank of England digital pound",
    "url": "https://www.bankofengland.co.uk/the-digital-pound",
    "status": "Partial",
-   "note": "The promised 2026 decision was not announced by year-end.",
-   "last_success": "2027-01-01"
+   "note": "No decision announced.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Bank of Canada",
    "url": "https://www.bankofcanada.ca/",
    "status": "Partial",
-   "note": "No newer bank-note data since the week to Dec 23 (tracked).",
-   "last_success": "2027-01-01"
+   "note": "No newer bank-note data beyond the week to Dec 23; reports note December's C$4.7 billion rise was the largest since 1999.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "OSFI (Canada's bank regulator)",
    "url": "https://www.osfi-bsif.gc.ca/",
    "status": "Partial",
    "note": "Nothing new on withdrawal limits.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Atlantic Council CBDC Tracker",
    "url": "https://www.atlanticcouncil.org/cbdctracker/",
    "status": "Partial",
-   "note": "No update found.",
-   "last_success": "2027-01-01"
+   "note": "Last updated May 2026; no update.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "NBER",
    "url": "https://www.nber.org/papers",
    "status": "Partial",
    "note": "No new paper on capital controls or bank runs found.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Cato",
    "url": "https://www.cato.org/blog",
    "status": "Checked",
-   "note": "Dec 31 posts on government equity stakes, education accounts and immigration research; nothing on limits.",
-   "last_success": "2027-01-01"
+   "note": "Recent posts on taxes, trade and schooling; nothing on limits.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Brookings Hutchins Center",
    "url": "https://www.brookings.edu/centers/the-hutchins-center-on-fiscal-and-monetary-policy/",
    "status": "Partial",
    "note": "No new related work found.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "PIIE",
    "url": "https://www.piie.com/",
-   "status": "Partial",
-   "note": "No new pieces proposing capital controls found.",
+   "status": "Not checked",
+   "note": "The research page could not be read this run, and searches found no new PIIE piece on capital controls.",
    "last_success": "2027-01-01"
   },
   {
@@ -13063,42 +13272,42 @@
    "url": "https://www.aei.org/",
    "status": "Partial",
    "note": "No related work found.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Heritage",
    "url": "https://www.heritage.org/",
    "status": "Partial",
    "note": "No related work found.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Bank Policy Institute",
    "url": "https://bpi.com/",
    "status": "Checked",
    "note": "No new statement on limits.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Coin Center",
    "url": "https://www.coincenter.org/",
    "status": "Checked",
    "note": "No new posts since Dec 17.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "JD Supra",
    "url": "https://www.jdsupra.com/",
    "status": "Partial",
-   "note": "No circulating drafts on money limits found.",
-   "last_success": "2027-01-01"
+   "note": "Alerts on the Somalia order explain it but report no circulating drafts on wider limits.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "Glenn Beck YouTube",
    "url": "https://www.youtube.com/@glennbeck",
    "status": "Partial",
-   "note": "No new capital-controls segment found; his Dec 19 2027-predictions episode forecast cyberattacks on banks and a financial crisis, which a fact-check site rated as predictions that cannot be checked.",
-   "last_success": "2027-01-01"
+   "note": "Latest videos cover other topics; a Jan 1 'Follow the Money' best-of aired, with no new specific claim about U.S. limits found.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "glennbeck.com",
@@ -13112,28 +13321,28 @@
    "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill",
    "status": "Partial",
    "note": "No final regulations found; the 1% tax on cash-funded transfers continues.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "Other financial commentators (search)",
    "url": null,
    "status": "Checked",
    "note": "No new specific claim about U.S. limits found.",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "source": "News search: bank and platform withdrawal limits",
    "url": null,
    "status": "Checked",
-   "note": "No U.S. bank withdrawal limits. BNG Bank's portal stays down until at least Jan 4; Australia saw higher holiday cash demand with no limits.",
-   "last_success": "2027-01-01"
+   "note": "No U.S. bank withdrawal limits. Italy's CSE (200+ banks) offline to Jan 4; India's TJSB and Suryoday paused digital channels; Uganda's cash caps in effect.",
+   "last_success": "2027-01-02"
   },
   {
    "source": "News search: currency and market measures abroad",
    "url": null,
    "status": "Checked",
-   "note": "No new currency limits abroad found; Cambodia's cap for personal accounts unchanged to Jan 8.",
-   "last_success": "2027-01-01"
+   "note": "Uganda cash caps (new); China digital-yuan law (new); Iran crypto-exchange licensing (update); Cambodia's cap unchanged to Jan 8.",
+   "last_success": "2027-01-02"
   }
  ],
  "raise_level_triggers": [
@@ -13150,10 +13359,10 @@
   "Requirements for retirement accounts, money funds or banks to hold set shares of Treasury debt, or new limits on retirement withdrawals, rollovers, or foreign accounts and assets.",
   "Repeal or narrowing of the statutory CBDC bar, a retail CBDC pilot, or a digital euro holding cap cited by U.S. officials as a model.",
   "The final outbound-investment rule widening to publicly traded securities, index funds, or more countries or technologies.",
-  "FinCEN section 9714 or 311 orders reaching widely used U.S. payment apps, stablecoins, exchanges or banks that serve ordinary Americans, rather than named offshore firms tied to sanctions evasion such as MEXC Global (order effective Jan 9) and United Bank Limited UAE.",
+  "FinCEN section 9714 or 311 orders reaching widely used U.S. payment apps, stablecoins, exchanges or banks that serve ordinary Americans, rather than named offshore firms tied to sanctions evasion such as MEXC Global (order now effective Feb 8) and United Bank Limited UAE.",
   "Any U.S. order limiting ordinary investors' ability to sell stocks or fund shares during a market slide, beyond exchanges' automatic circuit breakers and short-sale curbs.",
   "A U.S. bill or rule that would ban or cap large cash payments, as Canada's Bill S-8 proposes, instead of only requiring businesses to report them.",
-  "A state law that caps or bans ordinary cash withdrawals, bank transfers or cash payments, going beyond bans or limits on crypto ATMs such as New Jersey's S2141, which awaits the governor.",
+  "A state law that caps or bans ordinary cash withdrawals, bank transfers or cash payments, going beyond bans or limits on crypto ATMs such as New Jersey's S2141, which awaits the governor, or Uganda-style caps on over-the-counter cash withdrawals.",
   "H.R. 9331 or a similar bill passing the House or riding on a must-pass bill, or any rule making bank holds mandatory or letting banks or agencies hold whole classes of payments rather than specific suspected-fraud cases.",
   "Officials proposing withdrawal delays, 'speed bumps' or caps on fast or automated (AI-driven) deposit outflows, rather than faster Fed lending to banks, in response to quicker bank runs.",
   "Any U.S. proposal to cap stablecoin transfers or to require approval to convert dollars into stablecoins or send them abroad, as Thailand and Nigeria have done.",
